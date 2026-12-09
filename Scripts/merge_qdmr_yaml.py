@@ -4,11 +4,14 @@
 
 Usage:
     python merge_qdmr_yaml.py INPUT_DIRECTORY [OUTPUT_FILE]
+    python merge_qdmr_yaml.py --files INPUT_FILE [INPUT_FILE ...] [--output OUTPUT_FILE]
 
 The default output is INPUT_DIRECTORY/combined_qdmr.yaml. That output file is
 excluded from future input scans, so the script can be run repeatedly.
 Input filenames are sorted alphabetically without regard to case; ties are
 ordered by the original filename. Entries retain their order within each file.
+With --files, only the specified files are merged in argument order; the
+default output is combined_qdmr.yaml beside the first selected file.
 DMR contacts and group lists with the same name and identical properties are
 merged, and references are redirected to the first definition. Same-name
 definitions with different properties are rejected.
@@ -219,6 +222,27 @@ def merge_directory(input_directory: Path, output_file: Path) -> dict[str, Any]:
     if not input_files:
         raise ValueError(f"no YAML input files found in {input_directory}")
 
+    return _merge_files(input_files, f"YAML files in {input_directory}")
+
+
+def merge_files(input_files: list[Path]) -> dict[str, Any]:
+    """Merge the specified YAML files in the order provided."""
+    resolved_files = [path.resolve() for path in input_files]
+    if not resolved_files:
+        raise ValueError("no YAML input files specified")
+    if len(set(resolved_files)) != len(resolved_files):
+        raise ValueError("the same input file was specified more than once")
+
+    for source in resolved_files:
+        if not source.is_file():
+            raise ValueError(f"input file does not exist: {source}")
+        if source.suffix.lower() not in {".yaml", ".yml"}:
+            raise ValueError(f"input file must have a .yaml or .yml extension: {source}")
+
+    return _merge_files(resolved_files, "the specified YAML files")
+
+
+def _merge_files(input_files: list[Path], source_description: str) -> dict[str, Any]:
     merged: dict[str, Any] = {}
     used_ids = {section: set() for section in ID_SECTIONS}
     known_names: dict[str, dict[str, tuple[dict[str, Any], Path]]] = {
@@ -254,24 +278,63 @@ def merge_directory(input_directory: Path, output_file: Path) -> dict[str, Any]:
                 )
 
     if not merged.get("channels"):
-        raise ValueError(f"no channels found in YAML files in {input_directory}")
+        raise ValueError(f"no channels found in {source_description}")
     return merged
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("input_directory", type=Path, help="directory of QDMR YAML files")
+    parser.add_argument(
+        "input_directory",
+        nargs="?",
+        type=Path,
+        help="directory of QDMR YAML files",
+    )
     parser.add_argument(
         "output_file",
         nargs="?",
         type=Path,
-        help="destination YAML file (default: INPUT_DIRECTORY/combined_qdmr.yaml)",
+        help="destination YAML file in directory mode",
+    )
+    parser.add_argument(
+        "--files",
+        nargs="+",
+        type=Path,
+        metavar="FILE",
+        help="merge only these YAML files, in the order specified",
+    )
+    parser.add_argument(
+        "-o",
+        "--output",
+        dest="output_option",
+        type=Path,
+        help="destination YAML file",
     )
     args = parser.parse_args()
-    output_file = args.output_file or args.input_directory / "combined_qdmr.yaml"
 
     try:
-        merged = merge_directory(args.input_directory, output_file)
+        if args.files is not None:
+            if args.input_directory is not None or args.output_file is not None:
+                parser.error("--files cannot be combined with positional arguments")
+            output_file = (
+                args.output_option
+                or args.files[0].parent / "combined_qdmr.yaml"
+            )
+            if output_file.resolve() in {path.resolve() for path in args.files}:
+                raise ValueError("output file must not be one of the selected input files")
+            merged = merge_files(args.files)
+        else:
+            if args.input_directory is None:
+                parser.error("provide INPUT_DIRECTORY or use --files")
+            if args.output_file is not None and args.output_option is not None:
+                parser.error("specify the output file either positionally or with --output")
+            output_file = (
+                args.output_option
+                or args.output_file
+                or args.input_directory / "combined_qdmr.yaml"
+            )
+            merged = merge_directory(args.input_directory, output_file)
+
         output_file.parent.mkdir(parents=True, exist_ok=True)
         output_file.write_text(
             yaml.safe_dump(merged, sort_keys=False, allow_unicode=True),

@@ -1,12 +1,15 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
+import io
 import tempfile
 import unittest
+from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 
 import yaml
 
-from merge_qdmr_yaml import merge_directory
+from merge_qdmr_yaml import main, merge_directory
 
 
 class MergeDirectoryTests(unittest.TestCase):
@@ -119,6 +122,56 @@ class MergeDirectoryTests(unittest.TestCase):
                 self.assertEqual(group["contacts"], [contact["dmr"]["id"]])
                 self.assertEqual(channel["digital"]["contact"], contact["dmr"]["id"])
                 self.assertEqual(channel["digital"]["groupList"], group["id"])
+
+    def test_cli_merges_only_selected_files_in_argument_order(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            first = root / "first.yaml"
+            second = root / "second.yaml"
+            omitted = root / "omitted.yaml"
+            for path, channel_id in (
+                (first, "first"),
+                (second, "second"),
+                (omitted, "omitted"),
+            ):
+                path.write_text(
+                    f"channels:\n  - analog: {{id: {channel_id}}}\n",
+                    encoding="utf-8",
+                )
+            output = root / "selected.yaml"
+
+            with patch(
+                "sys.argv",
+                [
+                    "merge_qdmr_yaml.py",
+                    "--files",
+                    str(second),
+                    str(first),
+                    "--output",
+                    str(output),
+                ],
+            ), redirect_stdout(io.StringIO()):
+                self.assertEqual(main(), 0)
+
+            merged = yaml.safe_load(output.read_text(encoding="utf-8"))
+            self.assertEqual(
+                [entry["analog"]["id"] for entry in merged["channels"]],
+                ["second", "first"],
+            )
+
+    def test_cli_rejects_output_that_overwrites_a_selected_file(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "input.yaml"
+            original = "channels:\n  - analog: {id: original}\n"
+            source.write_text(original, encoding="utf-8")
+
+            with patch(
+                "sys.argv",
+                ["merge_qdmr_yaml.py", "--files", str(source), "--output", str(source)],
+            ), redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+                self.assertEqual(main(), 1)
+
+            self.assertEqual(source.read_text(encoding="utf-8"), original)
 
 
 if __name__ == "__main__":

@@ -32,10 +32,22 @@ the second argument:
 python Scripts/merge_qdmr_yaml.py qDMR-Channels Scripts/merged.yaml
 ```
 
-The utility sorts input files by name, combines channel and zone entries,
-renames colliding IDs and updates their references. Identical DMR contacts and
-group lists are deduplicated; conflicting same-name definitions or settings
-are reported as errors. The output file is excluded from subsequent input
+To merge only selected files, pass them to `--files`. They are merged in the
+order provided; the default output is `combined_qdmr.yaml` beside the first
+selected file. Use `--output` to choose another destination:
+
+```sh
+python Scripts/merge_qdmr_yaml.py --files \
+  "qDMR-Channels/01 - pmr446.yaml" \
+  "qDMR-Channels/02 - dmr446.yaml" \
+  --output Scripts/selected.yaml
+```
+
+In directory mode, the utility sorts input files by name; selected-file mode
+uses the order provided. Both modes combine channel and zone entries, rename
+colliding IDs and update their references. Identical DMR contacts and group
+lists are deduplicated; conflicting same-name definitions or settings are
+reported as errors. The output file is excluded from subsequent directory
 scans, so rerunning the command does not merge the previous output back in.
 
 ## Run the tests
