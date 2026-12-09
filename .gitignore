@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# VS Code workspace state
+.vscode/*.code-workspace
+.vscode/.ropeproject/
+
+# Modernize runtime output
+.github/modernize/.runtime/
