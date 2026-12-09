@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # International VHF maritime channel plan (ITU Appendix 18) plus selected
 # European national channels. National assignments vary; check local regulations.
 # Receive-only to avoid enabling transmissions from a generic codeplug.

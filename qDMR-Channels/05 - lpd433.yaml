@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # Check local LPD433 power and antenna rules; radio power levels are model-specific.
 settings:
   power: Min

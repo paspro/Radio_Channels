@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # Generic qDMR simplex codeplug. Add your own radio ID if the target radio requires one.
 settings:
   power: Low

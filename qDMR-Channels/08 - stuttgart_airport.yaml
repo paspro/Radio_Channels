@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # Stuttgart (EDDS) published civil aviation voice services, receive-only.
 # Sources: https://aip.aero/de/en/ifr/?EDDS
 #          https://www.openaip.net/data/airports/62614ab25e9ded5710445959

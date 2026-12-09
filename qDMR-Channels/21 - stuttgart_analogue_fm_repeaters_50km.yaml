@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # Analogue FM repeaters within approximately 50 km of Stuttgart centre.
 # Stuttgart centre reference: 48.7758 N, 9.1829 E.
 # Entries use repeater output (RX) and input (TX) frequencies.

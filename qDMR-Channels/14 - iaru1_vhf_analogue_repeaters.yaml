@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # IARU Region 1 two-metre analogue FM repeater channels RV46-RV63.
 # Channel spacing is 12.5 kHz. Repeater output frequencies run from 145.575 MHz
 # to 145.7875 MHz with a -600 kHz offset to the input frequencies.

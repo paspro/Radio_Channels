@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # IARU Region 1 70 cm analogue FM repeater channels RU368-RU399.
 # Channel spacing is 12.5 kHz with a 1.6 MHz repeater shift.
 # Receiver frequencies are 434.600-434.9875 MHz and transmitter

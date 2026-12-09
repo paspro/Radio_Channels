@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # IARU Region 1 two-metre DMR simplex channels V16-V45.
 # This preserves the 145.200-145.5625 MHz VHF channel raster at 12.5 kHz spacing.
 # Follow national and local band plans; V16 is receive-only as a space downlink

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # IARU Region 1 70 cm U272-U286 channel raster, 12.5 kHz spacing.
 # Sources: https://gm5dna.github.io/anytone-dmr-wiki/operating/simplex-channel-frequency/
 # https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf

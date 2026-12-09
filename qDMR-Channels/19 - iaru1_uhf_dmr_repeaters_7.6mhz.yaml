@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # IARU Region 1 70 cm repeater raster RU692-RU767, all modes.
 # RX 438.650-439.5875 MHz; TX 431.050-431.9875 MHz (12.5 kHz raster,
 # -7.6 MHz offset). See the IARU Region 1 VHF Handbook, section 2.4:

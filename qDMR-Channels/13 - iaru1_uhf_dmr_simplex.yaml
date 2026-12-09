@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # IARU Region 1 70 cm DMR simplex channels U272-U286.
 # This preserves the 433.400-433.575 MHz channel raster at 12.5 kHz spacing.
 # U272 (433.400 MHz) is designated for SSTV, U276 (433.450 MHz) for digital

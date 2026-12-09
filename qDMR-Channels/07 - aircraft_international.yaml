@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # ICAO internationally designated civil VHF voice channels, receive-only.
 # Source: https://www.icao.int/sites/default/files/NACC/Documents/RFrequencies/List-3-rev-Feb-2025.pdf
 # Airport, ATC-sector and nationally assigned frequencies are not worldwide

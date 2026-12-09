@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
 # IARU Region 1 70 cm repeater raster RU368-RU399, digital voice.
 # RX 434.600-434.9875 MHz; TX 433.000-433.3875 MHz (12.5 kHz raster,
 # -1.6 MHz offset). See the IARU Region 1 VHF Handbook, section 2.4:
