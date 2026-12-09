@@ -1,0 +1,43 @@
+# European IARU Region 1 APRS frequencies.
+# APRS primary frequency: 144.800 MHz on 2 metres.
+# APRS 70 cm frequency: 432.500 MHz.
+# Amateur-radio transmission requires an appropriate licence.
+# Sources:
+# https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf
+# https://www.iaru-r1.org/wp-content/uploads/2021/03/UHF-Bandplan.pdf
+settings:
+  power: Low
+
+channels:
+  - analog:
+      {
+        id: iaru1_aprs_vhf,
+        name: IARU1-APRS-VHF,
+        rxFrequency: 144.8,
+        txFrequency: 144.8,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: iaru1_aprs_uhf,
+        name: IARU1-APRS-UHF,
+        rxFrequency: 432.5,
+        txFrequency: 432.5,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+zones:
+  - id: zone_iaru1_aprs
+    name: IARU1-APRS
+    A: [iaru1_aprs_vhf, iaru1_aprs_uhf]
+    B: []

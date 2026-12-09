@@ -1,0 +1,977 @@
+# Check local LPD433 power and antenna rules; radio power levels are model-specific.
+settings:
+  power: Min
+
+channels:
+  - analog:
+      {
+        id: lpd433_01,
+        name: LPD433-01,
+        rxFrequency: 433.075,
+        txFrequency: 433.075,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_02,
+        name: LPD433-02,
+        rxFrequency: 433.1,
+        txFrequency: 433.1,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_03,
+        name: LPD433-03,
+        rxFrequency: 433.125,
+        txFrequency: 433.125,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_04,
+        name: LPD433-04,
+        rxFrequency: 433.15,
+        txFrequency: 433.15,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_05,
+        name: LPD433-05,
+        rxFrequency: 433.175,
+        txFrequency: 433.175,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_06,
+        name: LPD433-06,
+        rxFrequency: 433.2,
+        txFrequency: 433.2,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_07,
+        name: LPD433-07,
+        rxFrequency: 433.225,
+        txFrequency: 433.225,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_08,
+        name: LPD433-08,
+        rxFrequency: 433.25,
+        txFrequency: 433.25,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_09,
+        name: LPD433-09,
+        rxFrequency: 433.275,
+        txFrequency: 433.275,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_10,
+        name: LPD433-10,
+        rxFrequency: 433.3,
+        txFrequency: 433.3,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_11,
+        name: LPD433-11,
+        rxFrequency: 433.325,
+        txFrequency: 433.325,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_12,
+        name: LPD433-12,
+        rxFrequency: 433.35,
+        txFrequency: 433.35,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_13,
+        name: LPD433-13,
+        rxFrequency: 433.375,
+        txFrequency: 433.375,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_14,
+        name: LPD433-14,
+        rxFrequency: 433.4,
+        txFrequency: 433.4,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_15,
+        name: LPD433-15,
+        rxFrequency: 433.425,
+        txFrequency: 433.425,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_16,
+        name: LPD433-16,
+        rxFrequency: 433.45,
+        txFrequency: 433.45,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_17,
+        name: LPD433-17,
+        rxFrequency: 433.475,
+        txFrequency: 433.475,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_18,
+        name: LPD433-18,
+        rxFrequency: 433.5,
+        txFrequency: 433.5,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_19,
+        name: LPD433-19,
+        rxFrequency: 433.525,
+        txFrequency: 433.525,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_20,
+        name: LPD433-20,
+        rxFrequency: 433.55,
+        txFrequency: 433.55,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_21,
+        name: LPD433-21,
+        rxFrequency: 433.575,
+        txFrequency: 433.575,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_22,
+        name: LPD433-22,
+        rxFrequency: 433.6,
+        txFrequency: 433.6,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_23,
+        name: LPD433-23,
+        rxFrequency: 433.625,
+        txFrequency: 433.625,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_24,
+        name: LPD433-24,
+        rxFrequency: 433.65,
+        txFrequency: 433.65,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_25,
+        name: LPD433-25,
+        rxFrequency: 433.675,
+        txFrequency: 433.675,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_26,
+        name: LPD433-26,
+        rxFrequency: 433.7,
+        txFrequency: 433.7,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_27,
+        name: LPD433-27,
+        rxFrequency: 433.725,
+        txFrequency: 433.725,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_28,
+        name: LPD433-28,
+        rxFrequency: 433.75,
+        txFrequency: 433.75,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_29,
+        name: LPD433-29,
+        rxFrequency: 433.775,
+        txFrequency: 433.775,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_30,
+        name: LPD433-30,
+        rxFrequency: 433.8,
+        txFrequency: 433.8,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_31,
+        name: LPD433-31,
+        rxFrequency: 433.825,
+        txFrequency: 433.825,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_32,
+        name: LPD433-32,
+        rxFrequency: 433.85,
+        txFrequency: 433.85,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_33,
+        name: LPD433-33,
+        rxFrequency: 433.875,
+        txFrequency: 433.875,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_34,
+        name: LPD433-34,
+        rxFrequency: 433.9,
+        txFrequency: 433.9,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_35,
+        name: LPD433-35,
+        rxFrequency: 433.925,
+        txFrequency: 433.925,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_36,
+        name: LPD433-36,
+        rxFrequency: 433.95,
+        txFrequency: 433.95,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_37,
+        name: LPD433-37,
+        rxFrequency: 433.975,
+        txFrequency: 433.975,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_38,
+        name: LPD433-38,
+        rxFrequency: 434.0,
+        txFrequency: 434.0,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_39,
+        name: LPD433-39,
+        rxFrequency: 434.025,
+        txFrequency: 434.025,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_40,
+        name: LPD433-40,
+        rxFrequency: 434.05,
+        txFrequency: 434.05,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_41,
+        name: LPD433-41,
+        rxFrequency: 434.075,
+        txFrequency: 434.075,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_42,
+        name: LPD433-42,
+        rxFrequency: 434.1,
+        txFrequency: 434.1,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_43,
+        name: LPD433-43,
+        rxFrequency: 434.125,
+        txFrequency: 434.125,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_44,
+        name: LPD433-44,
+        rxFrequency: 434.15,
+        txFrequency: 434.15,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_45,
+        name: LPD433-45,
+        rxFrequency: 434.175,
+        txFrequency: 434.175,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_46,
+        name: LPD433-46,
+        rxFrequency: 434.2,
+        txFrequency: 434.2,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_47,
+        name: LPD433-47,
+        rxFrequency: 434.225,
+        txFrequency: 434.225,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_48,
+        name: LPD433-48,
+        rxFrequency: 434.25,
+        txFrequency: 434.25,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_49,
+        name: LPD433-49,
+        rxFrequency: 434.275,
+        txFrequency: 434.275,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_50,
+        name: LPD433-50,
+        rxFrequency: 434.3,
+        txFrequency: 434.3,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_51,
+        name: LPD433-51,
+        rxFrequency: 434.325,
+        txFrequency: 434.325,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_52,
+        name: LPD433-52,
+        rxFrequency: 434.35,
+        txFrequency: 434.35,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_53,
+        name: LPD433-53,
+        rxFrequency: 434.375,
+        txFrequency: 434.375,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_54,
+        name: LPD433-54,
+        rxFrequency: 434.4,
+        txFrequency: 434.4,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_55,
+        name: LPD433-55,
+        rxFrequency: 434.425,
+        txFrequency: 434.425,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_56,
+        name: LPD433-56,
+        rxFrequency: 434.45,
+        txFrequency: 434.45,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_57,
+        name: LPD433-57,
+        rxFrequency: 434.475,
+        txFrequency: 434.475,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_58,
+        name: LPD433-58,
+        rxFrequency: 434.5,
+        txFrequency: 434.5,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_59,
+        name: LPD433-59,
+        rxFrequency: 434.525,
+        txFrequency: 434.525,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_60,
+        name: LPD433-60,
+        rxFrequency: 434.55,
+        txFrequency: 434.55,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_61,
+        name: LPD433-61,
+        rxFrequency: 434.575,
+        txFrequency: 434.575,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_62,
+        name: LPD433-62,
+        rxFrequency: 434.6,
+        txFrequency: 434.6,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_63,
+        name: LPD433-63,
+        rxFrequency: 434.625,
+        txFrequency: 434.625,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_64,
+        name: LPD433-64,
+        rxFrequency: 434.65,
+        txFrequency: 434.65,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_65,
+        name: LPD433-65,
+        rxFrequency: 434.675,
+        txFrequency: 434.675,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_66,
+        name: LPD433-66,
+        rxFrequency: 434.7,
+        txFrequency: 434.7,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_67,
+        name: LPD433-67,
+        rxFrequency: 434.725,
+        txFrequency: 434.725,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_68,
+        name: LPD433-68,
+        rxFrequency: 434.75,
+        txFrequency: 434.75,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: lpd433_69,
+        name: LPD433-69,
+        rxFrequency: 434.775,
+        txFrequency: 434.775,
+        power: Min,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+zones:
+  - id: zone_lpd433
+    name: LPD433
+    A:
+      - lpd433_01
+      - lpd433_02
+      - lpd433_03
+      - lpd433_04
+      - lpd433_05
+      - lpd433_06
+      - lpd433_07
+      - lpd433_08
+      - lpd433_09
+      - lpd433_10
+      - lpd433_11
+      - lpd433_12
+      - lpd433_13
+      - lpd433_14
+      - lpd433_15
+      - lpd433_16
+      - lpd433_17
+      - lpd433_18
+      - lpd433_19
+      - lpd433_20
+      - lpd433_21
+      - lpd433_22
+      - lpd433_23
+      - lpd433_24
+      - lpd433_25
+      - lpd433_26
+      - lpd433_27
+      - lpd433_28
+      - lpd433_29
+      - lpd433_30
+      - lpd433_31
+      - lpd433_32
+      - lpd433_33
+      - lpd433_34
+      - lpd433_35
+      - lpd433_36
+      - lpd433_37
+      - lpd433_38
+      - lpd433_39
+      - lpd433_40
+      - lpd433_41
+      - lpd433_42
+      - lpd433_43
+      - lpd433_44
+      - lpd433_45
+      - lpd433_46
+      - lpd433_47
+      - lpd433_48
+      - lpd433_49
+      - lpd433_50
+      - lpd433_51
+      - lpd433_52
+      - lpd433_53
+      - lpd433_54
+      - lpd433_55
+      - lpd433_56
+      - lpd433_57
+      - lpd433_58
+      - lpd433_59
+      - lpd433_60
+      - lpd433_61
+      - lpd433_62
+      - lpd433_63
+      - lpd433_64
+      - lpd433_65
+      - lpd433_66
+      - lpd433_67
+      - lpd433_68
+      - lpd433_69
+    B: []

@@ -1,0 +1,204 @@
+settings:
+  power: Low
+
+channels:
+  - analog:
+      id: pmr446_01
+      name: PMR446-01
+      rxFrequency: 446.00625
+      txFrequency: 446.00625
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_02
+      name: PMR446-02
+      rxFrequency: 446.01875
+      txFrequency: 446.01875
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_03
+      name: PMR446-03
+      rxFrequency: 446.03125
+      txFrequency: 446.03125
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_04
+      name: PMR446-04
+      rxFrequency: 446.04375
+      txFrequency: 446.04375
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_05
+      name: PMR446-05
+      rxFrequency: 446.05625
+      txFrequency: 446.05625
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_06
+      name: PMR446-06
+      rxFrequency: 446.06875
+      txFrequency: 446.06875
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_07
+      name: PMR446-07
+      rxFrequency: 446.08125
+      txFrequency: 446.08125
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_08
+      name: PMR446-08
+      rxFrequency: 446.09375
+      txFrequency: 446.09375
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_09
+      name: PMR446-09
+      rxFrequency: 446.10625
+      txFrequency: 446.10625
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_10
+      name: PMR446-10
+      rxFrequency: 446.11875
+      txFrequency: 446.11875
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_11
+      name: PMR446-11
+      rxFrequency: 446.13125
+      txFrequency: 446.13125
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_12
+      name: PMR446-12
+      rxFrequency: 446.14375
+      txFrequency: 446.14375
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_13
+      name: PMR446-13
+      rxFrequency: 446.15625
+      txFrequency: 446.15625
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_14
+      name: PMR446-14
+      rxFrequency: 446.16875
+      txFrequency: 446.16875
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_15
+      name: PMR446-15
+      rxFrequency: 446.18125
+      txFrequency: 446.18125
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: pmr446_16
+      name: PMR446-16
+      rxFrequency: 446.19375
+      txFrequency: 446.19375
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+
+zones:
+  - id: zone_pmr446
+    name: PMR446
+    A:
+      [
+        pmr446_01,
+        pmr446_02,
+        pmr446_03,
+        pmr446_04,
+        pmr446_05,
+        pmr446_06,
+        pmr446_07,
+        pmr446_08,
+        pmr446_09,
+        pmr446_10,
+        pmr446_11,
+        pmr446_12,
+        pmr446_13,
+        pmr446_14,
+        pmr446_15,
+        pmr446_16,
+      ]
+    B: []

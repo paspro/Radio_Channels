@@ -1,0 +1,277 @@
+# FM broadcasts from Stuttgart transmitters and nearby transmitters listed by
+# broadcasters as serving Stuttgart. Reception varies with location and antenna.
+# Sources:
+# https://www.swr.de/unternehmen/kommunikation/ukw-senderlisten-bw-neu-100.pdf
+# https://bilder.deutschlandfunk.de/f4/24/32/d8/f42432d8-964e-47a4-b735-50a923148571/frequenzen-und-empfang-100.pdf
+# https://www.energy.de/programm/frequenzen-stuttgart
+# https://senderkompass.de/senderstandorte/d/bw/stuttgart-fernsehturm
+# https://senderkompass.de/senderstandorte/d/bw/stuttgart-frauenkopf
+# https://senderkompass.de/senderstandorte/d/bw/stuttgart-muenster
+# Some older lists include stations that stopped FM broadcasting.
+# The DM-32UV has a broadcast FM receiver, but QDMR analog channel support for
+# it depends on firmware and has not been tested on the radio. QDMR's Wide
+# setting is not itself a broadcast-FM bandwidth or a broadcast-mode selector.
+settings:
+  power: Low
+
+channels:
+  - analog:
+      {
+        id: stuttgart_fm_879,
+        name: FM-DLF-KULTUR,
+        rxFrequency: 87.9,
+        txFrequency: 87.9,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_886,
+        name: FM-HORADS,
+        rxFrequency: 88.6,
+        txFrequency: 88.6,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_895,
+        name: FM-BIGFM,
+        rxFrequency: 89.5,
+        txFrequency: 89.5,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_901,
+        name: FM-SWR4,
+        rxFrequency: 90.1,
+        txFrequency: 90.1,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_908,
+        name: FM-DASDING,
+        rxFrequency: 90.8,
+        txFrequency: 90.8,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_915,
+        name: FM-SWR-AKTUELL,
+        rxFrequency: 91.5,
+        txFrequency: 91.5,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_922,
+        name: FM-SWR3,
+        rxFrequency: 92.2,
+        txFrequency: 92.2,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_947,
+        name: FM-SWR1-947,
+        rxFrequency: 94.7,
+        txFrequency: 94.7,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_954,
+        name: FM-METROPOL,
+        rxFrequency: 95.4,
+        txFrequency: 95.4,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_960,
+        name: FM-DLF-960,
+        rxFrequency: 96.0,
+        txFrequency: 96.0,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_992,
+        name: FM-FREIES,
+        rxFrequency: 99.2,
+        txFrequency: 99.2,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_996,
+        name: FM-SWR1-996,
+        rxFrequency: 99.6,
+        txFrequency: 99.6,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_1007,
+        name: FM-ENERGY,
+        rxFrequency: 100.7,
+        txFrequency: 100.7,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_1013,
+        name: FM-ANTENNE1,
+        rxFrequency: 101.3,
+        txFrequency: 101.3,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_1023,
+        name: FM-AFN-EAGLE,
+        rxFrequency: 102.3,
+        txFrequency: 102.3,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_1057,
+        name: FM-SWR-KULTUR,
+        rxFrequency: 105.7,
+        txFrequency: 105.7,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_1063,
+        name: FM-DLF-1063,
+        rxFrequency: 106.3,
+        txFrequency: 106.3,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: stuttgart_fm_1077,
+        name: FM-NEUE-1077,
+        rxFrequency: 107.7,
+        txFrequency: 107.7,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+
+zones:
+  - id: zone_stuttgart_fm
+    name: FM-STUTTGART
+    A:
+      [
+        stuttgart_fm_879,
+        stuttgart_fm_886,
+        stuttgart_fm_895,
+        stuttgart_fm_901,
+        stuttgart_fm_908,
+        stuttgart_fm_915,
+        stuttgart_fm_922,
+        stuttgart_fm_947,
+        stuttgart_fm_954,
+        stuttgart_fm_960,
+        stuttgart_fm_992,
+        stuttgart_fm_996,
+        stuttgart_fm_1007,
+        stuttgart_fm_1013,
+        stuttgart_fm_1023,
+        stuttgart_fm_1057,
+        stuttgart_fm_1063,
+        stuttgart_fm_1077,
+      ]
+    B: []

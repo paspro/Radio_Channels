@@ -1,0 +1,269 @@
+# IARU Region 1 two-metre analogue FM repeater channels RV46-RV63.
+# Channel spacing is 12.5 kHz. Repeater output frequencies run from 145.575 MHz
+# to 145.7875 MHz with a -600 kHz offset to the input frequencies.
+# Amateur-radio transmission requires an appropriate licence.
+# Source: https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf
+settings:
+  power: Low
+
+channels:
+  - analog:
+      {
+        id: vhf_fm_rv46,
+        name: FM-VHF-RV46,
+        rxFrequency: 145.575,
+        txFrequency: 144.975,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv47,
+        name: FM-VHF-RV47,
+        rxFrequency: 145.5875,
+        txFrequency: 144.9875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv48,
+        name: FM-VHF-RV48,
+        rxFrequency: 145.6,
+        txFrequency: 145.0,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv49,
+        name: FM-VHF-RV49,
+        rxFrequency: 145.6125,
+        txFrequency: 145.0125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv50,
+        name: FM-VHF-RV50,
+        rxFrequency: 145.625,
+        txFrequency: 145.025,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv51,
+        name: FM-VHF-RV51,
+        rxFrequency: 145.6375,
+        txFrequency: 145.0375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv52,
+        name: FM-VHF-RV52,
+        rxFrequency: 145.65,
+        txFrequency: 145.05,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv53,
+        name: FM-VHF-RV53,
+        rxFrequency: 145.6625,
+        txFrequency: 145.0625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv54,
+        name: FM-VHF-RV54,
+        rxFrequency: 145.675,
+        txFrequency: 145.075,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv55,
+        name: FM-VHF-RV55,
+        rxFrequency: 145.6875,
+        txFrequency: 145.0875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv56,
+        name: FM-VHF-RV56,
+        rxFrequency: 145.7,
+        txFrequency: 145.1,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv57,
+        name: FM-VHF-RV57,
+        rxFrequency: 145.7125,
+        txFrequency: 145.1125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv58,
+        name: FM-VHF-RV58,
+        rxFrequency: 145.725,
+        txFrequency: 145.125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv59,
+        name: FM-VHF-RV59,
+        rxFrequency: 145.7375,
+        txFrequency: 145.1375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv60,
+        name: FM-VHF-RV60,
+        rxFrequency: 145.75,
+        txFrequency: 145.15,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv61,
+        name: FM-VHF-RV61,
+        rxFrequency: 145.7625,
+        txFrequency: 145.1625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv62,
+        name: FM-VHF-RV62,
+        rxFrequency: 145.775,
+        txFrequency: 145.175,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_rv63,
+        name: FM-VHF-RV63,
+        rxFrequency: 145.7875,
+        txFrequency: 145.1875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+zones:
+  - id: zone_vhf_fm_repeater
+    name: FM-VHF-REPEATERS
+    A:
+      [
+        vhf_fm_rv46,
+        vhf_fm_rv47,
+        vhf_fm_rv48,
+        vhf_fm_rv49,
+        vhf_fm_rv50,
+        vhf_fm_rv51,
+        vhf_fm_rv52,
+        vhf_fm_rv53,
+        vhf_fm_rv54,
+        vhf_fm_rv55,
+        vhf_fm_rv56,
+        vhf_fm_rv57,
+        vhf_fm_rv58,
+        vhf_fm_rv59,
+        vhf_fm_rv60,
+        vhf_fm_rv61,
+        vhf_fm_rv62,
+        vhf_fm_rv63,
+      ]
+    B: []

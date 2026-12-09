@@ -1,0 +1,994 @@
+# International VHF maritime channel plan (ITU Appendix 18) plus selected
+# European national channels. National assignments vary; check local regulations.
+# Receive-only to avoid enabling transmissions from a generic codeplug.
+settings:
+  power: Low
+
+channels:
+  - analog:
+      {
+        id: marine_a01,
+        name: MARINE-01,
+        rxFrequency: 160.65,
+        txFrequency: 156.05,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a02,
+        name: MARINE-02,
+        rxFrequency: 160.7,
+        txFrequency: 156.1,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a03,
+        name: MARINE-03,
+        rxFrequency: 160.75,
+        txFrequency: 156.15,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a04,
+        name: MARINE-04,
+        rxFrequency: 160.8,
+        txFrequency: 156.2,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a05,
+        name: MARINE-05,
+        rxFrequency: 160.85,
+        txFrequency: 156.25,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a06,
+        name: MARINE-06,
+        rxFrequency: 156.3,
+        txFrequency: 156.3,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a07,
+        name: MARINE-07,
+        rxFrequency: 160.95,
+        txFrequency: 156.35,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a08,
+        name: MARINE-08,
+        rxFrequency: 156.4,
+        txFrequency: 156.4,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a09,
+        name: MARINE-09,
+        rxFrequency: 156.45,
+        txFrequency: 156.45,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a10,
+        name: MARINE-10,
+        rxFrequency: 156.5,
+        txFrequency: 156.5,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a11,
+        name: MARINE-11,
+        rxFrequency: 156.55,
+        txFrequency: 156.55,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a12,
+        name: MARINE-12,
+        rxFrequency: 156.6,
+        txFrequency: 156.6,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a13,
+        name: MARINE-13,
+        rxFrequency: 156.65,
+        txFrequency: 156.65,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a14,
+        name: MARINE-14,
+        rxFrequency: 156.7,
+        txFrequency: 156.7,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a15,
+        name: MARINE-15,
+        rxFrequency: 156.75,
+        txFrequency: 156.75,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a16,
+        name: MARINE-16,
+        rxFrequency: 156.8,
+        txFrequency: 156.8,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a17,
+        name: MARINE-17,
+        rxFrequency: 156.85,
+        txFrequency: 156.85,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a18,
+        name: MARINE-18,
+        rxFrequency: 161.5,
+        txFrequency: 156.9,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a19,
+        name: MARINE-19,
+        rxFrequency: 161.55,
+        txFrequency: 156.95,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a20,
+        name: MARINE-20,
+        rxFrequency: 161.6,
+        txFrequency: 157.0,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a21,
+        name: MARINE-21,
+        rxFrequency: 161.65,
+        txFrequency: 157.05,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a22,
+        name: MARINE-22,
+        rxFrequency: 161.7,
+        txFrequency: 157.1,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a23,
+        name: MARINE-23,
+        rxFrequency: 161.75,
+        txFrequency: 157.15,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a24,
+        name: MARINE-24,
+        rxFrequency: 161.8,
+        txFrequency: 157.2,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a25,
+        name: MARINE-25,
+        rxFrequency: 161.85,
+        txFrequency: 157.25,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a26,
+        name: MARINE-26,
+        rxFrequency: 161.9,
+        txFrequency: 157.3,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a27_legacy,
+        name: MARINE-27-OLD,
+        rxFrequency: 161.95,
+        txFrequency: 157.35,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a28_legacy,
+        name: MARINE-28-OLD,
+        rxFrequency: 162.0,
+        txFrequency: 157.4,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a60,
+        name: MARINE-60,
+        rxFrequency: 160.625,
+        txFrequency: 156.025,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a61,
+        name: MARINE-61,
+        rxFrequency: 160.675,
+        txFrequency: 156.075,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a62,
+        name: MARINE-62,
+        rxFrequency: 160.725,
+        txFrequency: 156.125,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a63,
+        name: MARINE-63,
+        rxFrequency: 160.775,
+        txFrequency: 156.175,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a64,
+        name: MARINE-64,
+        rxFrequency: 160.825,
+        txFrequency: 156.225,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a65,
+        name: MARINE-65,
+        rxFrequency: 160.875,
+        txFrequency: 156.275,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a66,
+        name: MARINE-66,
+        rxFrequency: 160.925,
+        txFrequency: 156.325,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a67,
+        name: MARINE-67,
+        rxFrequency: 156.375,
+        txFrequency: 156.375,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a68,
+        name: MARINE-68,
+        rxFrequency: 156.425,
+        txFrequency: 156.425,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a69,
+        name: MARINE-69,
+        rxFrequency: 156.475,
+        txFrequency: 156.475,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a70_dsc,
+        name: MARINE-70-DSC,
+        rxFrequency: 156.525,
+        txFrequency: 156.525,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a71,
+        name: MARINE-71,
+        rxFrequency: 156.575,
+        txFrequency: 156.575,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a72,
+        name: MARINE-72,
+        rxFrequency: 156.625,
+        txFrequency: 156.625,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a73,
+        name: MARINE-73,
+        rxFrequency: 156.675,
+        txFrequency: 156.675,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a74,
+        name: MARINE-74,
+        rxFrequency: 156.725,
+        txFrequency: 156.725,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a75,
+        name: MARINE-75,
+        rxFrequency: 156.775,
+        txFrequency: 156.775,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a76,
+        name: MARINE-76,
+        rxFrequency: 156.825,
+        txFrequency: 156.825,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a77,
+        name: MARINE-77,
+        rxFrequency: 156.875,
+        txFrequency: 156.875,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a78,
+        name: MARINE-78,
+        rxFrequency: 161.525,
+        txFrequency: 156.925,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a79,
+        name: MARINE-79,
+        rxFrequency: 161.575,
+        txFrequency: 156.975,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a80,
+        name: MARINE-80,
+        rxFrequency: 161.625,
+        txFrequency: 157.025,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a81,
+        name: MARINE-81,
+        rxFrequency: 161.675,
+        txFrequency: 157.075,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a82,
+        name: MARINE-82,
+        rxFrequency: 161.725,
+        txFrequency: 157.125,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a83,
+        name: MARINE-83,
+        rxFrequency: 161.775,
+        txFrequency: 157.175,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a84,
+        name: MARINE-84,
+        rxFrequency: 161.825,
+        txFrequency: 157.225,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a85,
+        name: MARINE-85,
+        rxFrequency: 161.875,
+        txFrequency: 157.275,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a86,
+        name: MARINE-86,
+        rxFrequency: 161.925,
+        txFrequency: 157.325,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a87,
+        name: MARINE-87,
+        rxFrequency: 157.375,
+        txFrequency: 157.375,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a88,
+        name: MARINE-88,
+        rxFrequency: 157.425,
+        txFrequency: 157.425,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a1027,
+        name: MARINE-1027,
+        rxFrequency: 157.35,
+        txFrequency: 157.35,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a1028,
+        name: MARINE-1028,
+        rxFrequency: 157.4,
+        txFrequency: 157.4,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+  - analog:
+      {
+        id: marine_a00_uk,
+        name: MARINE-00-UK,
+        rxFrequency: 156.0,
+        txFrequency: 156.0,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a31_be,
+        name: MARINE-31-BE,
+        rxFrequency: 157.75,
+        txFrequency: 157.75,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a31_nl,
+        name: MARINE-31-NL,
+        rxFrequency: 162.15,
+        txFrequency: 157.55,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_a37_nl,
+        name: MARINE-37-NL,
+        rxFrequency: 157.85,
+        txFrequency: 157.85,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_am1_uk,
+        name: MARINE-M1-UK,
+        rxFrequency: 157.85,
+        txFrequency: 157.85,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_am2_uk,
+        name: MARINE-M2-UK,
+        rxFrequency: 161.425,
+        txFrequency: 161.425,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_al1_nordic,
+        name: MARINE-L1,
+        rxFrequency: 155.5,
+        txFrequency: 155.5,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_al2_nordic,
+        name: MARINE-L2,
+        rxFrequency: 155.525,
+        txFrequency: 155.525,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_af1_nordic,
+        name: MARINE-F1,
+        rxFrequency: 155.625,
+        txFrequency: 155.625,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_af2_nordic,
+        name: MARINE-F2,
+        rxFrequency: 155.775,
+        txFrequency: 155.775,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: marine_af3_nordic,
+        name: MARINE-F3,
+        rxFrequency: 155.825,
+        txFrequency: 155.825,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+zones:
+  - id: zone_marine_analogue
+    name: MARINE
+    A:
+      - marine_a01
+      - marine_a02
+      - marine_a03
+      - marine_a04
+      - marine_a05
+      - marine_a06
+      - marine_a07
+      - marine_a08
+      - marine_a09
+      - marine_a10
+      - marine_a11
+      - marine_a12
+      - marine_a13
+      - marine_a14
+      - marine_a15
+      - marine_a16
+      - marine_a17
+      - marine_a18
+      - marine_a19
+      - marine_a20
+      - marine_a21
+      - marine_a22
+      - marine_a23
+      - marine_a24
+      - marine_a25
+      - marine_a26
+      - marine_a27_legacy
+      - marine_a28_legacy
+      - marine_a60
+      - marine_a61
+      - marine_a62
+      - marine_a63
+      - marine_a64
+      - marine_a65
+      - marine_a66
+      - marine_a67
+      - marine_a68
+      - marine_a69
+      - marine_a70_dsc
+      - marine_a71
+      - marine_a72
+      - marine_a73
+      - marine_a74
+      - marine_a75
+      - marine_a76
+      - marine_a77
+      - marine_a78
+      - marine_a79
+      - marine_a80
+      - marine_a81
+      - marine_a82
+      - marine_a83
+      - marine_a84
+      - marine_a85
+      - marine_a86
+      - marine_a87
+      - marine_a88
+      - marine_a1027
+      - marine_a1028
+      - marine_a00_uk
+      - marine_a31_be
+      - marine_a31_nl
+      - marine_a37_nl
+      - marine_am1_uk
+      - marine_am2_uk
+      - marine_al1_nordic
+      - marine_al2_nordic
+      - marine_af1_nordic
+      - marine_af2_nordic
+      - marine_af3_nordic
+    B: []

@@ -1,0 +1,466 @@
+# IARU Region 1 70 cm analogue FM repeater channels RU368-RU399.
+# Channel spacing is 12.5 kHz with a 1.6 MHz repeater shift.
+# Receiver frequencies are 434.600-434.9875 MHz and transmitter
+# frequencies are 433.000-433.3875 MHz.
+# Amateur-radio transmission requires an appropriate licence.
+# Source: https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf
+settings:
+  power: Low
+
+channels:
+  - analog:
+      {
+        id: uhf_fm_ru368,
+        name: FM-UHF-RU368,
+        rxFrequency: 434.6,
+        txFrequency: 433.0,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru369,
+        name: FM-UHF-RU369,
+        rxFrequency: 434.6125,
+        txFrequency: 433.0125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru370,
+        name: FM-UHF-RU370,
+        rxFrequency: 434.625,
+        txFrequency: 433.025,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru371,
+        name: FM-UHF-RU371,
+        rxFrequency: 434.6375,
+        txFrequency: 433.0375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru372,
+        name: FM-UHF-RU372,
+        rxFrequency: 434.65,
+        txFrequency: 433.05,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru373,
+        name: FM-UHF-RU373,
+        rxFrequency: 434.6625,
+        txFrequency: 433.0625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru374,
+        name: FM-UHF-RU374,
+        rxFrequency: 434.675,
+        txFrequency: 433.075,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru375,
+        name: FM-UHF-RU375,
+        rxFrequency: 434.6875,
+        txFrequency: 433.0875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru376,
+        name: FM-UHF-RU376,
+        rxFrequency: 434.7,
+        txFrequency: 433.1,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru377,
+        name: FM-UHF-RU377,
+        rxFrequency: 434.7125,
+        txFrequency: 433.1125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru378,
+        name: FM-UHF-RU378,
+        rxFrequency: 434.725,
+        txFrequency: 433.125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru379,
+        name: FM-UHF-RU379,
+        rxFrequency: 434.7375,
+        txFrequency: 433.1375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru380,
+        name: FM-UHF-RU380,
+        rxFrequency: 434.75,
+        txFrequency: 433.15,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru381,
+        name: FM-UHF-RU381,
+        rxFrequency: 434.7625,
+        txFrequency: 433.1625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru382,
+        name: FM-UHF-RU382,
+        rxFrequency: 434.775,
+        txFrequency: 433.175,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru383,
+        name: FM-UHF-RU383,
+        rxFrequency: 434.7875,
+        txFrequency: 433.1875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru384,
+        name: FM-UHF-RU384,
+        rxFrequency: 434.8,
+        txFrequency: 433.2,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru385,
+        name: FM-UHF-RU385,
+        rxFrequency: 434.8125,
+        txFrequency: 433.2125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru386,
+        name: FM-UHF-RU386,
+        rxFrequency: 434.825,
+        txFrequency: 433.225,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru387,
+        name: FM-UHF-RU387,
+        rxFrequency: 434.8375,
+        txFrequency: 433.2375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru388,
+        name: FM-UHF-RU388,
+        rxFrequency: 434.85,
+        txFrequency: 433.25,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru389,
+        name: FM-UHF-RU389,
+        rxFrequency: 434.8625,
+        txFrequency: 433.2625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru390,
+        name: FM-UHF-RU390,
+        rxFrequency: 434.875,
+        txFrequency: 433.275,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru391,
+        name: FM-UHF-RU391,
+        rxFrequency: 434.8875,
+        txFrequency: 433.2875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru392,
+        name: FM-UHF-RU392,
+        rxFrequency: 434.9,
+        txFrequency: 433.3,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru393,
+        name: FM-UHF-RU393,
+        rxFrequency: 434.9125,
+        txFrequency: 433.3125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru394,
+        name: FM-UHF-RU394,
+        rxFrequency: 434.925,
+        txFrequency: 433.325,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru395,
+        name: FM-UHF-RU395,
+        rxFrequency: 434.9375,
+        txFrequency: 433.3375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru396,
+        name: FM-UHF-RU396,
+        rxFrequency: 434.95,
+        txFrequency: 433.35,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru397,
+        name: FM-UHF-RU397,
+        rxFrequency: 434.9625,
+        txFrequency: 433.3625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru398,
+        name: FM-UHF-RU398,
+        rxFrequency: 434.975,
+        txFrequency: 433.375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_ru399,
+        name: FM-UHF-RU399,
+        rxFrequency: 434.9875,
+        txFrequency: 433.3875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+zones:
+  - id: zone_uhf_fm_repeater_1.6mhz
+    name: FM-UHF-REPS-1.6
+    A:
+      [
+        uhf_fm_ru368,
+        uhf_fm_ru369,
+        uhf_fm_ru370,
+        uhf_fm_ru371,
+        uhf_fm_ru372,
+        uhf_fm_ru373,
+        uhf_fm_ru374,
+        uhf_fm_ru375,
+        uhf_fm_ru376,
+        uhf_fm_ru377,
+        uhf_fm_ru378,
+        uhf_fm_ru379,
+        uhf_fm_ru380,
+        uhf_fm_ru381,
+        uhf_fm_ru382,
+        uhf_fm_ru383,
+        uhf_fm_ru384,
+        uhf_fm_ru385,
+        uhf_fm_ru386,
+        uhf_fm_ru387,
+        uhf_fm_ru388,
+        uhf_fm_ru389,
+        uhf_fm_ru390,
+        uhf_fm_ru391,
+        uhf_fm_ru392,
+        uhf_fm_ru393,
+        uhf_fm_ru394,
+        uhf_fm_ru395,
+        uhf_fm_ru396,
+        uhf_fm_ru397,
+        uhf_fm_ru398,
+        uhf_fm_ru399,
+      ]
+    B: []

@@ -1,0 +1,272 @@
+# Analogue FM repeaters within approximately 50 km of Stuttgart centre.
+# Stuttgart centre reference: 48.7758 N, 9.1829 E.
+# Entries use repeater output (RX) and input (TX) frequencies.
+# Transmit tones and repeater status should be checked before use.
+# Sources:
+# https://afu.tools/relais/baden-wuerttemberg
+# https://repeatermap.de/
+# https://www.repeaterbook.com/
+settings:
+  power: Low
+
+channels:
+  - analog:
+      {
+        id: fm_db0rob_10m,
+        name: FM-DB0ROB-10M,
+        rxFrequency: 29.63,
+        txFrequency: 29.53,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0wtl_6m,
+        name: FM-DB0WTL-6M,
+        rxFrequency: 51.85,
+        txFrequency: 51.25,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0st_2m,
+        name: FM-DB0ST-VHF,
+        rxFrequency: 145.75,
+        txFrequency: 145.15,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0yy_2m,
+        name: FM-DB0YY-VHF,
+        rxFrequency: 145.7125,
+        txFrequency: 145.1125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0rob_2m,
+        name: FM-DB0ROB-VHF,
+        rxFrequency: 145.5875,
+        txFrequency: 144.9875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0gk_2m,
+        name: FM-DB0GK-VHF,
+        rxFrequency: 145.7875,
+        txFrequency: 145.1875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0rig_2m,
+        name: FM-DB0RIG-VHF,
+        rxFrequency: 145.775,
+        txFrequency: 145.175,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0wtl_2m,
+        name: FM-DB0WTL-VHF,
+        rxFrequency: 145.6375,
+        txFrequency: 145.0375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0bac_2m,
+        name: FM-DB0BAC-VHF,
+        rxFrequency: 145.6875,
+        txFrequency: 145.0875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0st_70cm,
+        name: FM-DB0ST-UHF,
+        rxFrequency: 438.7,
+        txFrequency: 431.1,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0bo_70cm,
+        name: FM-DB0BO-UHF,
+        rxFrequency: 438.775,
+        txFrequency: 431.175,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0lbx_70cm,
+        name: FM-DB0LBX-UHF,
+        rxFrequency: 439.275,
+        txFrequency: 431.675,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0lbg_70cm,
+        name: FM-DB0LBG-UHF,
+        rxFrequency: 438.5625,
+        txFrequency: 430.9625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0rbb_70cm,
+        name: FM-DB0RBB-UHF,
+        rxFrequency: 439.3875,
+        txFrequency: 431.7875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0hzg_70cm,
+        name: FM-DB0HZG-UHF,
+        rxFrequency: 438.6375,
+        txFrequency: 431.0375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0hn_70cm,
+        name: FM-DB0HN-UHF,
+        rxFrequency: 438.65,
+        txFrequency: 431.05,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0ti_70cm,
+        name: FM-DB0TI-UHF,
+        rxFrequency: 438.95,
+        txFrequency: 431.35,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: fm_db0rig_70cm,
+        name: FM-DB0RIG-UHF,
+        rxFrequency: 439.05,
+        txFrequency: 431.45,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+zones:
+  - id: zone_stuttgart_fm_repeaters_50km
+    name: STR-FM-REPEATERS
+    A:
+      [
+        fm_db0rob_10m,
+        fm_db0wtl_6m,
+        fm_db0st_2m,
+        fm_db0yy_2m,
+        fm_db0rob_2m,
+        fm_db0gk_2m,
+        fm_db0rig_2m,
+        fm_db0wtl_2m,
+        fm_db0bac_2m,
+        fm_db0st_70cm,
+        fm_db0bo_70cm,
+        fm_db0lbx_70cm,
+        fm_db0lbg_70cm,
+        fm_db0rbb_70cm,
+        fm_db0hzg_70cm,
+        fm_db0hn_70cm,
+        fm_db0ti_70cm,
+        fm_db0rig_70cm
+      ]
+    B: []

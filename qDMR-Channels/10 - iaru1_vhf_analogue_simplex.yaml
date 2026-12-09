@@ -1,0 +1,441 @@
+# IARU Region 1 two-metre V16-V45 channel raster, 12.5 kHz spacing.
+# Sources: https://gm5dna.github.io/anytone-dmr-wiki/operating/simplex-channel-frequency/
+# https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf
+# Amateur-radio transmission requires the appropriate licence; national rules
+# and local channel usage apply. These are analog FM channels, not DMR.
+# V16 (145.200 MHz) is designated for space communications in the IARU plan;
+# it is included receive-only rather than as an ordinary terrestrial channel.
+# V19, V23 and V27 are FM Internet voice gateway frequencies; V30 is a digital
+# voice calling frequency. V40 is the FM calling channel.
+settings:
+  power: Low
+
+channels:
+  - analog:
+      {
+        id: vhf_fm_v16,
+        name: FM-VHF-V16,
+        rxFrequency: 145.2,
+        txFrequency: 145.2,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v17,
+        name: FM-VHF-V17,
+        rxFrequency: 145.2125,
+        txFrequency: 145.2125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v18,
+        name: FM-VHF-V18,
+        rxFrequency: 145.225,
+        txFrequency: 145.225,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v19,
+        name: FM-VHF-V19,
+        rxFrequency: 145.2375,
+        txFrequency: 145.2375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v20,
+        name: FM-VHF-V20,
+        rxFrequency: 145.25,
+        txFrequency: 145.25,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v21,
+        name: FM-VHF-V21,
+        rxFrequency: 145.2625,
+        txFrequency: 145.2625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v22,
+        name: FM-VHF-V22,
+        rxFrequency: 145.275,
+        txFrequency: 145.275,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v23,
+        name: FM-VHF-V23,
+        rxFrequency: 145.2875,
+        txFrequency: 145.2875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v24,
+        name: FM-VHF-V24,
+        rxFrequency: 145.3,
+        txFrequency: 145.3,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v25,
+        name: FM-VHF-V25,
+        rxFrequency: 145.3125,
+        txFrequency: 145.3125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v26,
+        name: FM-VHF-V26,
+        rxFrequency: 145.325,
+        txFrequency: 145.325,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v27,
+        name: FM-VHF-V27,
+        rxFrequency: 145.3375,
+        txFrequency: 145.3375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v28,
+        name: FM-VHF-V28,
+        rxFrequency: 145.35,
+        txFrequency: 145.35,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v29,
+        name: FM-VHF-V29,
+        rxFrequency: 145.3625,
+        txFrequency: 145.3625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v30,
+        name: FM-VHF-V30,
+        rxFrequency: 145.375,
+        txFrequency: 145.375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v31,
+        name: FM-VHF-V31,
+        rxFrequency: 145.3875,
+        txFrequency: 145.3875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v32,
+        name: FM-VHF-V32,
+        rxFrequency: 145.4,
+        txFrequency: 145.4,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v33,
+        name: FM-VHF-V33,
+        rxFrequency: 145.4125,
+        txFrequency: 145.4125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v34,
+        name: FM-VHF-V34,
+        rxFrequency: 145.425,
+        txFrequency: 145.425,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v35,
+        name: FM-VHF-V35,
+        rxFrequency: 145.4375,
+        txFrequency: 145.4375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v36,
+        name: FM-VHF-V36,
+        rxFrequency: 145.45,
+        txFrequency: 145.45,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v37,
+        name: FM-VHF-V37,
+        rxFrequency: 145.4625,
+        txFrequency: 145.4625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v38,
+        name: FM-VHF-V38,
+        rxFrequency: 145.475,
+        txFrequency: 145.475,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v39,
+        name: FM-VHF-V39,
+        rxFrequency: 145.4875,
+        txFrequency: 145.4875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v40,
+        name: FM-VHF-V40,
+        rxFrequency: 145.5,
+        txFrequency: 145.5,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v41,
+        name: FM-VHF-V41,
+        rxFrequency: 145.5125,
+        txFrequency: 145.5125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v42,
+        name: FM-VHF-V42,
+        rxFrequency: 145.525,
+        txFrequency: 145.525,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v43,
+        name: FM-VHF-V43,
+        rxFrequency: 145.5375,
+        txFrequency: 145.5375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v44,
+        name: FM-VHF-V44,
+        rxFrequency: 145.55,
+        txFrequency: 145.55,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: vhf_fm_v45,
+        name: FM-VHF-V45,
+        rxFrequency: 145.5625,
+        txFrequency: 145.5625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+zones:
+  - id: zone_vhf_fm_simplex
+    name: FM-VHF-SIMPLEX
+    A:
+      [
+        vhf_fm_v16,
+        vhf_fm_v17,
+        vhf_fm_v18,
+        vhf_fm_v19,
+        vhf_fm_v20,
+        vhf_fm_v21,
+        vhf_fm_v22,
+        vhf_fm_v23,
+        vhf_fm_v24,
+        vhf_fm_v25,
+        vhf_fm_v26,
+        vhf_fm_v27,
+        vhf_fm_v28,
+        vhf_fm_v29,
+        vhf_fm_v30,
+        vhf_fm_v31,
+        vhf_fm_v32,
+        vhf_fm_v33,
+        vhf_fm_v34,
+        vhf_fm_v35,
+        vhf_fm_v36,
+        vhf_fm_v37,
+        vhf_fm_v38,
+        vhf_fm_v39,
+        vhf_fm_v40,
+        vhf_fm_v41,
+        vhf_fm_v42,
+        vhf_fm_v43,
+        vhf_fm_v44,
+        vhf_fm_v45,
+      ]
+    B: []

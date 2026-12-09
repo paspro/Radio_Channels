@@ -1,0 +1,288 @@
+#!/usr/bin/env python3
+"""Merge QDMR YAML files from a directory into one codeplug YAML file.
+
+Usage:
+    python merge_qdmr_yaml.py INPUT_DIRECTORY [OUTPUT_FILE]
+
+The default output is INPUT_DIRECTORY/combined_qdmr.yaml. That output file is
+excluded from future input scans, so the script can be run repeatedly.
+Input filenames are sorted alphabetically without regard to case; ties are
+ordered by the original filename. Entries retain their order within each file.
+DMR contacts and group lists with the same name and identical properties are
+merged, and references are redirected to the first definition. Same-name
+definitions with different properties are rejected.
+"""
+
+import argparse
+import copy
+import sys
+from pathlib import Path
+from typing import Any
+
+try:
+    import yaml
+except ImportError as exc:
+    raise SystemExit(
+        "PyYAML is required. Install it with: python -m pip install PyYAML"
+    ) from exc
+
+
+ID_SECTIONS = ("channels", "contacts", "groupLists", "zones")
+WRAPPED_ID_SECTIONS = ("channels", "contacts")
+POWER_ORDER = {"Min": 0, "Low": 1, "Mid": 2, "High": 3, "Turbo": 4}
+
+
+def _record_data(section: str, record: Any, source: Path) -> dict[str, Any]:
+    if not isinstance(record, dict):
+        raise ValueError(f"{source.name}: entries in {section} must be mappings")
+
+    if section in WRAPPED_ID_SECTIONS:
+        if len(record) != 1:
+            raise ValueError(
+                f"{source.name}: entries in {section} must have one type key"
+            )
+        data = next(iter(record.values()))
+    else:
+        data = record
+
+    if not isinstance(data, dict):
+        raise ValueError(f"{source.name}: entries in {section} must contain mappings")
+    return data
+
+
+def _unique_id(
+    original_id: str, source: Path, used_ids: set[str]
+) -> str:
+    if original_id not in used_ids:
+        used_ids.add(original_id)
+        return original_id
+
+    base = f"{original_id}_{source.stem}"
+    candidate = base
+    suffix = 2
+    while candidate in used_ids:
+        candidate = f"{base}_{suffix}"
+        suffix += 1
+    used_ids.add(candidate)
+    return candidate
+
+
+def _prepare_document(
+    document: dict[str, Any],
+    source: Path,
+    used_ids: dict[str, set[str]],
+) -> dict[str, Any]:
+    result = copy.deepcopy(document)
+    id_maps: dict[str, dict[str, str]] = {}
+
+    for section in ID_SECTIONS:
+        records = result.get(section, [])
+        if not isinstance(records, list):
+            raise ValueError(f"{source.name}: {section} must be a list")
+
+        id_map: dict[str, str] = {}
+        for record in records:
+            data = _record_data(section, record, source)
+            original_id = data.get("id")
+            if not isinstance(original_id, str):
+                raise ValueError(f"{source.name}: every {section} entry needs a string id")
+            if original_id in id_map:
+                raise ValueError(
+                    f"{source.name}: duplicate {section} id {original_id!r}"
+                )
+            new_id = _unique_id(original_id, source, used_ids[section])
+            data["id"] = new_id
+            id_map[original_id] = new_id
+        id_maps[section] = id_map
+
+    for channel_entry in result.get("channels", []):
+        channel = _record_data("channels", channel_entry, source)
+        for field, section in (("contact", "contacts"), ("groupList", "groupLists")):
+            reference = channel.get(field)
+            if reference is not None:
+                if reference not in id_maps[section]:
+                    raise ValueError(
+                        f"{source.name}: channel references unknown "
+                        f"{section} id {reference!r}"
+                    )
+                channel[field] = id_maps[section][reference]
+
+    for group_list in result.get("groupLists", []):
+        contacts = group_list.get("contacts", [])
+        if not isinstance(contacts, list):
+            raise ValueError(f"{source.name}: group-list contacts must be a list")
+        for index, reference in enumerate(contacts):
+            if reference not in id_maps["contacts"]:
+                raise ValueError(
+                    f"{source.name}: group list references unknown contact id "
+                    f"{reference!r}"
+                )
+            contacts[index] = id_maps["contacts"][reference]
+
+    for zone in result.get("zones", []):
+        for bank in ("A", "B"):
+            channel_ids = zone.get(bank, [])
+            if not isinstance(channel_ids, list):
+                raise ValueError(f"{source.name}: zone {bank} bank must be a list")
+            for index, reference in enumerate(channel_ids):
+                if reference not in id_maps["channels"]:
+                    raise ValueError(
+                        f"{source.name}: zone references unknown channel id "
+                        f"{reference!r}"
+                    )
+                channel_ids[index] = id_maps["channels"][reference]
+
+    return result
+
+
+def _merge_settings(target: dict[str, Any], source: dict[str, Any]) -> None:
+    for key, value in source.items():
+        if key not in target:
+            target[key] = copy.deepcopy(value)
+            continue
+
+        existing = target[key]
+        if isinstance(existing, dict) and isinstance(value, dict):
+            _merge_settings(existing, value)
+        elif existing == value:
+            continue
+        elif key == "power" and existing in POWER_ORDER and value in POWER_ORDER:
+            target[key] = min((existing, value), key=POWER_ORDER.get)
+        else:
+            raise ValueError(
+                f"conflicting settings for {key!r}: {existing!r} and {value!r}"
+            )
+
+
+def _deduplicate_named(
+    document: dict[str, Any],
+    source: Path,
+    known: dict[str, dict[str, tuple[dict[str, Any], Path]]],
+) -> None:
+    remapped: dict[str, dict[str, str]] = {"contacts": {}, "groupLists": {}}
+    for section in ("contacts", "groupLists"):
+        retained = []
+        for record in document.get(section, []):
+            if section == "contacts" and "dmr" not in record:
+                retained.append(record)
+                continue
+            data = _record_data(section, record, source)
+            if section == "groupLists" and "contacts" in data:
+                data["contacts"] = [
+                    remapped["contacts"].get(contact, contact)
+                    for contact in data["contacts"]
+                ]
+            name = data.get("name")
+            if not isinstance(name, str):
+                retained.append(record)
+                continue
+            previous = known[section].get(name)
+            if previous is None:
+                known[section][name] = (data, source)
+                retained.append(record)
+                continue
+            canonical, first_source = previous
+            if ({key: value for key, value in data.items() if key != "id"}
+                    != {key: value for key, value in canonical.items() if key != "id"}):
+                raise ValueError(
+                    f"conflicting {section} name {name!r} in "
+                    f"{first_source.name} and {source.name}"
+                )
+            remapped[section][data["id"]] = canonical["id"]
+        if section in document:
+            document[section] = retained
+
+    for entry in document.get("channels", []):
+        channel = _record_data("channels", entry, source)
+        for field, section in (("contact", "contacts"), ("groupList", "groupLists")):
+            reference = channel.get(field)
+            if reference in remapped[section]:
+                channel[field] = remapped[section][reference]
+
+
+def merge_directory(input_directory: Path, output_file: Path) -> dict[str, Any]:
+    input_directory = input_directory.resolve()
+    output_file = output_file.resolve()
+    if not input_directory.is_dir():
+        raise ValueError(f"input directory does not exist: {input_directory}")
+
+    input_files = sorted(
+        (
+            path
+            for pattern in ("*.yaml", "*.yml")
+            for path in input_directory.glob(pattern)
+            if path.resolve() != output_file
+        ),
+        key=lambda path: (path.name.casefold(), path.name),
+    )
+    if not input_files:
+        raise ValueError(f"no YAML input files found in {input_directory}")
+
+    merged: dict[str, Any] = {}
+    used_ids = {section: set() for section in ID_SECTIONS}
+    known_names: dict[str, dict[str, tuple[dict[str, Any], Path]]] = {
+        "contacts": {},
+        "groupLists": {},
+    }
+
+    for source in input_files:
+        try:
+            document = yaml.safe_load(source.read_text(encoding="utf-8"))
+        except yaml.YAMLError as exc:
+            raise ValueError(f"invalid YAML in {source.name}: {exc}") from exc
+
+        if not isinstance(document, dict):
+            raise ValueError(f"{source.name}: the YAML document must be a mapping")
+        prepared = _prepare_document(document, source, used_ids)
+        _deduplicate_named(prepared, source, known_names)
+
+        for section, value in prepared.items():
+            if section in ID_SECTIONS:
+                merged.setdefault(section, []).extend(value)
+            elif section == "settings":
+                if not isinstance(value, dict):
+                    raise ValueError(f"{source.name}: settings must be a mapping")
+                _merge_settings(merged.setdefault(section, {}), value)
+            elif section not in merged:
+                merged[section] = copy.deepcopy(value)
+            elif isinstance(merged[section], list) and isinstance(value, list):
+                merged[section].extend(copy.deepcopy(value))
+            elif merged[section] != value:
+                raise ValueError(
+                    f"conflicting top-level values for {section!r} in {source.name}"
+                )
+
+    if not merged.get("channels"):
+        raise ValueError(f"no channels found in YAML files in {input_directory}")
+    return merged
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("input_directory", type=Path, help="directory of QDMR YAML files")
+    parser.add_argument(
+        "output_file",
+        nargs="?",
+        type=Path,
+        help="destination YAML file (default: INPUT_DIRECTORY/combined_qdmr.yaml)",
+    )
+    args = parser.parse_args()
+    output_file = args.output_file or args.input_directory / "combined_qdmr.yaml"
+
+    try:
+        merged = merge_directory(args.input_directory, output_file)
+        output_file.parent.mkdir(parents=True, exist_ok=True)
+        output_file.write_text(
+            yaml.safe_dump(merged, sort_keys=False, allow_unicode=True),
+            encoding="utf-8",
+        )
+    except (OSError, ValueError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+
+    print(f"Merged {len(merged['channels'])} channels into {output_file}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

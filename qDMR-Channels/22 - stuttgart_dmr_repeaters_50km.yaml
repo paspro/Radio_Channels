@@ -1,0 +1,140 @@
+# Digital DMR repeater channels within approximately 50 km of Stuttgart centre.
+# Stuttgart centre reference: 48.7758 N, 9.1829 E.
+# Entries use the repeater output frequency for RX and input frequency for TX.
+# Frequencies and status should be checked against the repeater operator.
+# Sources:
+# https://brandmeister.network/
+# https://www.repeaterbook.com/
+# https://afu.tools/relais/baden-wuerttemberg
+# https://repeatermap.de/
+settings:
+  power: Low
+  dmr:
+    groupCallMatch: true
+
+contacts:
+  - dmr: {id: tg262, name: Germany, type: GroupCall, number: 262}
+  - dmr: {id: tg26270, name: Stuttgart Regional, type: GroupCall, number: 26270}
+
+groupLists:
+  - {id: stuttgart_dmr_groups, name: Stuttgart DMR, contacts: [tg262, tg26270]}
+
+channels:
+  - digital:
+      id: dmr_db0st
+      name: DMR-DB0ST
+      rxFrequency: 439.1875
+      txFrequency: 431.5875
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0tst
+      name: DMR-DB0TST
+      rxFrequency: 144.875
+      txFrequency: 144.875
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0bp
+      name: DMR-DB0BP
+      rxFrequency: 438.925
+      txFrequency: 431.325
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0lbg
+      name: DMR-DB0LBG
+      rxFrequency: 438.3375
+      txFrequency: 430.7375
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0rob
+      name: DMR-DB0ROB
+      rxFrequency: 438.225
+      txFrequency: 430.625
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0rbb
+      name: DMR-DB0RBB
+      rxFrequency: 439.9125
+      txFrequency: 430.5125
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0arh
+      name: DMR-DB0ARH
+      rxFrequency: 439.85
+      txFrequency: 430.45
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0hzg
+      name: DMR-DB0HZG
+      rxFrequency: 438.5875
+      txFrequency: 430.9875
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+
+zones:
+  - id: zone_stuttgart_dmr_50km
+    name: STR-DMR-REPEATERS
+    A: [dmr_db0st, dmr_db0tst, dmr_db0bp, dmr_db0lbg, dmr_db0rob, dmr_db0rbb, dmr_db0arh, dmr_db0hzg]
+    B: []

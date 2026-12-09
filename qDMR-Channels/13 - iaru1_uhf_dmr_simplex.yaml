@@ -1,0 +1,281 @@
+# IARU Region 1 70 cm DMR simplex channels U272-U286.
+# This preserves the 433.400-433.575 MHz channel raster at 12.5 kHz spacing.
+# U272 (433.400 MHz) is designated for SSTV, U276 (433.450 MHz) for digital
+# voice calling, and U280 (433.500 MHz) for FM calling. These entries are DMR
+# simplex channels; follow national and local band plans.
+# Amateur-radio transmission requires an appropriate licence.
+settings:
+  power: Low
+  dmr:
+    groupCallMatch: true
+
+contacts:
+  - dmr: { id: tg99, name: DMR-Simplex, type: GroupCall, number: 99 }
+
+groupLists:
+  - { id: iaru1_uhf_dmr_groups, name: DMR-UHF-SIMPLEX, contacts: [tg99] }
+
+channels:
+  - digital:
+      {
+        id: uhf_dmr_u272,
+        name: DMR-UHF-U272,
+        rxFrequency: 433.4,
+        txFrequency: 433.4,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u273,
+        name: DMR-UHF-U273,
+        rxFrequency: 433.4125,
+        txFrequency: 433.4125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u274,
+        name: DMR-UHF-U274,
+        rxFrequency: 433.425,
+        txFrequency: 433.425,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u275,
+        name: DMR-UHF-U275,
+        rxFrequency: 433.4375,
+        txFrequency: 433.4375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u276,
+        name: DMR-UHF-U276,
+        rxFrequency: 433.45,
+        txFrequency: 433.45,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u277,
+        name: DMR-UHF-U277,
+        rxFrequency: 433.4625,
+        txFrequency: 433.4625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u278,
+        name: DMR-UHF-U278,
+        rxFrequency: 433.475,
+        txFrequency: 433.475,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u279,
+        name: DMR-UHF-U279,
+        rxFrequency: 433.4875,
+        txFrequency: 433.4875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u280,
+        name: DMR-UHF-U280,
+        rxFrequency: 433.5,
+        txFrequency: 433.5,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u281,
+        name: DMR-UHF-U281,
+        rxFrequency: 433.5125,
+        txFrequency: 433.5125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u282,
+        name: DMR-UHF-U282,
+        rxFrequency: 433.525,
+        txFrequency: 433.525,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u283,
+        name: DMR-UHF-U283,
+        rxFrequency: 433.5375,
+        txFrequency: 433.5375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u284,
+        name: DMR-UHF-U284,
+        rxFrequency: 433.55,
+        txFrequency: 433.55,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u285,
+        name: DMR-UHF-U285,
+        rxFrequency: 433.5625,
+        txFrequency: 433.5625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: uhf_dmr_u286,
+        name: DMR-UHF-U286,
+        rxFrequency: 433.575,
+        txFrequency: 433.575,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_uhf_dmr_groups,
+        contact: tg99,
+      }
+
+zones:
+  - id: zone_uhf_dmr_simplex
+    name: DMR-UHF-SIMPLEX
+    A:
+      [
+        uhf_dmr_u272,
+        uhf_dmr_u273,
+        uhf_dmr_u274,
+        uhf_dmr_u275,
+        uhf_dmr_u276,
+        uhf_dmr_u277,
+        uhf_dmr_u278,
+        uhf_dmr_u279,
+        uhf_dmr_u280,
+        uhf_dmr_u281,
+        uhf_dmr_u282,
+        uhf_dmr_u283,
+        uhf_dmr_u284,
+        uhf_dmr_u285,
+        uhf_dmr_u286,
+      ]
+    B: []

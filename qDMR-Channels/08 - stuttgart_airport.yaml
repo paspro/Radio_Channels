@@ -1,0 +1,257 @@
+# Stuttgart (EDDS) published civil aviation voice services, receive-only.
+# Sources: https://aip.aero/de/en/ifr/?EDDS
+#          https://www.openaip.net/data/airports/62614ab25e9ded5710445959
+#          https://airportguide.com/airport/info/STR
+# Channel designators are shown in comments; frequencies are carrier MHz.
+# 8.33 kHz carriers are rounded to the nearest 10 Hz.
+# AM reception and tuning accuracy depend on the radio and its firmware; QDMR's
+# analog channel format does not itself select AM or an 8.33 kHz filter.
+# Check the current AIP and NOTAMs; do not use this file for flight operations.
+# Reception of non-public communications may be restricted by local law.
+settings:
+  power: Low
+
+channels:
+  # Tower: channel 118.805
+  - analog:
+      {
+        id: edds_tower_118805,
+        name: EDDS-TWR1,
+        rxFrequency: 118.8,
+        txFrequency: 118.8,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # Tower: channel 119.055
+  - analog:
+      {
+        id: edds_tower_119055,
+        name: EDDS-TWR2,
+        rxFrequency: 119.05,
+        txFrequency: 119.05,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # Some airport directories list 119.065 instead of 119.055; unconfirmed.
+  - analog:
+      {
+        id: edds_tower_119065,
+        name: EDDS-TWR-ALT,
+        rxFrequency: 119.06667,
+        txFrequency: 119.06667,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # Ground: channel 118.605
+  - analog:
+      {
+        id: edds_ground,
+        name: EDDS-GROUND,
+        rxFrequency: 118.6,
+        txFrequency: 118.6,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # Clearance delivery: channel 121.915
+  - analog:
+      {
+        id: edds_delivery,
+        name: EDDS-DELIVERY,
+        rxFrequency: 121.91667,
+        txFrequency: 121.91667,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # ATIS: channel 126.130
+  - analog:
+      {
+        id: edds_atis,
+        name: EDDS-ATIS,
+        rxFrequency: 126.125,
+        txFrequency: 126.125,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # Langen Radar approach: channels 119.200 and 125.050
+  - analog:
+      {
+        id: edds_approach_119200,
+        name: EDDS-APP1,
+        rxFrequency: 119.2,
+        txFrequency: 119.2,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: edds_approach_125050,
+        name: EDDS-APP2,
+        rxFrequency: 125.05,
+        txFrequency: 125.05,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # Stuttgart Director: channel 119.850
+  - analog:
+      {
+        id: edds_director,
+        name: EDDS-DIRECTOR,
+        rxFrequency: 119.85,
+        txFrequency: 119.85,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # Apron: channel 121.700
+  - analog:
+      {
+        id: edds_apron,
+        name: EDDS-APRON,
+        rxFrequency: 121.7,
+        txFrequency: 121.7,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # De-icing pads 1-4: channels 121.630, 121.955, 121.660 and 121.855
+  - analog:
+      {
+        id: edds_deice_1,
+        name: EDDS-DEICE1,
+        rxFrequency: 121.625,
+        txFrequency: 121.625,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: edds_deice_2,
+        name: EDDS-DEICE2,
+        rxFrequency: 121.95,
+        txFrequency: 121.95,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: edds_deice_3,
+        name: EDDS-DEICE3,
+        rxFrequency: 121.65833,
+        txFrequency: 121.65833,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: edds_deice_4,
+        name: EDDS-DEICE4,
+        rxFrequency: 121.85,
+        txFrequency: 121.85,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # Regional Langen Information and Frankfurt VOLMET: 128.950 and 135.780
+  - analog:
+      {
+        id: edds_langen_info,
+        name: EDDS-INFO,
+        rxFrequency: 128.95,
+        txFrequency: 128.95,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: edds_volmet,
+        name: EDDS-VOLMET,
+        rxFrequency: 135.775,
+        txFrequency: 135.775,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+zones:
+  - id: zone_edds_analogue
+    name: STR-AIRPORT
+    A:
+      [
+        edds_tower_118805,
+        edds_tower_119055,
+        edds_tower_119065,
+        edds_ground,
+        edds_delivery,
+        edds_atis,
+        edds_approach_119200,
+        edds_approach_125050,
+        edds_director,
+        edds_apron,
+        edds_deice_1,
+        edds_deice_2,
+        edds_deice_3,
+        edds_deice_4,
+        edds_langen_info,
+        edds_volmet,
+      ]
+    B: []

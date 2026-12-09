@@ -1,0 +1,232 @@
+# IARU Region 1 70 cm U272-U286 channel raster, 12.5 kHz spacing.
+# Sources: https://gm5dna.github.io/anytone-dmr-wiki/operating/simplex-channel-frequency/
+# https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf
+# The IARU handbook lists 25 kHz simplex spacing; the intermediate 12.5 kHz
+# channels are included as requested. Follow national and local band plans.
+# Amateur-radio transmission requires an appropriate licence.
+# U272 (433.400 MHz) is designated for SSTV (FM/AFSK), U276 (433.450 MHz)
+# for digital voice calling, and U280 (433.500 MHz) for FM calling.
+# These are analog FM entries, not digital voice channels; avoid ordinary
+# voice transmissions on the designated SSTV and digital calling frequencies.
+settings:
+  power: Low
+
+channels:
+  - analog:
+      {
+        id: uhf_fm_u272,
+        name: FM-UHF-U272,
+        rxFrequency: 433.4,
+        txFrequency: 433.4,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u273,
+        name: FM-UHF-U273,
+        rxFrequency: 433.4125,
+        txFrequency: 433.4125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u274,
+        name: FM-UHF-U274,
+        rxFrequency: 433.425,
+        txFrequency: 433.425,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u275,
+        name: FM-UHF-U275,
+        rxFrequency: 433.4375,
+        txFrequency: 433.4375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u276,
+        name: FM-UHF-U276,
+        rxFrequency: 433.45,
+        txFrequency: 433.45,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u277,
+        name: FM-UHF-U277,
+        rxFrequency: 433.4625,
+        txFrequency: 433.4625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u278,
+        name: FM-UHF-U278,
+        rxFrequency: 433.475,
+        txFrequency: 433.475,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u279,
+        name: FM-UHF-U279,
+        rxFrequency: 433.4875,
+        txFrequency: 433.4875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u280,
+        name: FM-UHF-U280,
+        rxFrequency: 433.5,
+        txFrequency: 433.5,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u281,
+        name: FM-UHF-U281,
+        rxFrequency: 433.5125,
+        txFrequency: 433.5125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u282,
+        name: FM-UHF-U282,
+        rxFrequency: 433.525,
+        txFrequency: 433.525,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u283,
+        name: FM-UHF-U283,
+        rxFrequency: 433.5375,
+        txFrequency: 433.5375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u284,
+        name: FM-UHF-U284,
+        rxFrequency: 433.55,
+        txFrequency: 433.55,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u285,
+        name: FM-UHF-U285,
+        rxFrequency: 433.5625,
+        txFrequency: 433.5625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  - analog:
+      {
+        id: uhf_fm_u286,
+        name: FM-UHF-U286,
+        rxFrequency: 433.575,
+        txFrequency: 433.575,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+zones:
+  - id: zone_uhf_fm_simplex
+    name: FM-UHF-SIMPLEX
+    A:
+      [
+        uhf_fm_u272,
+        uhf_fm_u273,
+        uhf_fm_u274,
+        uhf_fm_u275,
+        uhf_fm_u276,
+        uhf_fm_u277,
+        uhf_fm_u278,
+        uhf_fm_u279,
+        uhf_fm_u280,
+        uhf_fm_u281,
+        uhf_fm_u282,
+        uhf_fm_u283,
+        uhf_fm_u284,
+        uhf_fm_u285,
+        uhf_fm_u286,
+      ]
+    B: []

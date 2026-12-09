@@ -1,0 +1,335 @@
+# IARU Region 1 two-metre DMR repeater channels RV46-RV63.
+# Channel spacing is 12.5 kHz with a -600 kHz repeater offset.
+# Receiver frequencies are 145.575-145.7875 MHz and transmitter frequencies
+# are 144.975-145.1875 MHz.
+# Amateur-radio transmission requires an appropriate licence.
+settings:
+  power: Low
+  dmr:
+    groupCallMatch: true
+
+contacts:
+  - dmr: { id: tg99, name: DMR-Simplex, type: GroupCall, number: 99 }
+
+groupLists:
+  - {
+      id: iaru1_vhf_dmr_repeater_groups,
+      name: DMR-VHF-REPEATERS,
+      contacts: [tg99],
+    }
+
+channels:
+  - digital:
+      {
+        id: vhf_dmr_rv46,
+        name: DMR-VHF-RV46,
+        rxFrequency: 145.575,
+        txFrequency: 144.975,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv47,
+        name: DMR-VHF-RV47,
+        rxFrequency: 145.5875,
+        txFrequency: 144.9875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv48,
+        name: DMR-VHF-RV48,
+        rxFrequency: 145.6,
+        txFrequency: 145.0,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv49,
+        name: DMR-VHF-RV49,
+        rxFrequency: 145.6125,
+        txFrequency: 145.0125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv50,
+        name: DMR-VHF-RV50,
+        rxFrequency: 145.625,
+        txFrequency: 145.025,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv51,
+        name: DMR-VHF-RV51,
+        rxFrequency: 145.6375,
+        txFrequency: 145.0375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv52,
+        name: DMR-VHF-RV52,
+        rxFrequency: 145.65,
+        txFrequency: 145.05,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv53,
+        name: DMR-VHF-RV53,
+        rxFrequency: 145.6625,
+        txFrequency: 145.0625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv54,
+        name: DMR-VHF-RV54,
+        rxFrequency: 145.675,
+        txFrequency: 145.075,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv55,
+        name: DMR-VHF-RV55,
+        rxFrequency: 145.6875,
+        txFrequency: 145.0875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv56,
+        name: DMR-VHF-RV56,
+        rxFrequency: 145.7,
+        txFrequency: 145.1,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv57,
+        name: DMR-VHF-RV57,
+        rxFrequency: 145.7125,
+        txFrequency: 145.1125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv58,
+        name: DMR-VHF-RV58,
+        rxFrequency: 145.725,
+        txFrequency: 145.125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv59,
+        name: DMR-VHF-RV59,
+        rxFrequency: 145.7375,
+        txFrequency: 145.1375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv60,
+        name: DMR-VHF-RV60,
+        rxFrequency: 145.75,
+        txFrequency: 145.15,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv61,
+        name: DMR-VHF-RV61,
+        rxFrequency: 145.7625,
+        txFrequency: 145.1625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv62,
+        name: DMR-VHF-RV62,
+        rxFrequency: 145.775,
+        txFrequency: 145.175,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_rv63,
+        name: DMR-VHF-RV63,
+        rxFrequency: 145.7875,
+        txFrequency: 145.1875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_repeater_groups,
+        contact: tg99,
+      }
+
+zones:
+  - id: zone_vhf_dmr_repeater
+    name: DMR-VHF-REPEATERS
+    A:
+      [
+        vhf_dmr_rv46,
+        vhf_dmr_rv47,
+        vhf_dmr_rv48,
+        vhf_dmr_rv49,
+        vhf_dmr_rv50,
+        vhf_dmr_rv51,
+        vhf_dmr_rv52,
+        vhf_dmr_rv53,
+        vhf_dmr_rv54,
+        vhf_dmr_rv55,
+        vhf_dmr_rv56,
+        vhf_dmr_rv57,
+        vhf_dmr_rv58,
+        vhf_dmr_rv59,
+        vhf_dmr_rv60,
+        vhf_dmr_rv61,
+        vhf_dmr_rv62,
+        vhf_dmr_rv63,
+      ]
+    B: []

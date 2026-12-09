@@ -1,0 +1,62 @@
+# ICAO internationally designated civil VHF voice channels, receive-only.
+# Source: https://www.icao.int/sites/default/files/NACC/Documents/RFrequencies/List-3-rev-Feb-2025.pdf
+# Airport, ATC-sector and nationally assigned frequencies are not worldwide
+# channels and are not included. The 243 MHz military emergency frequency is
+# outside the DM-32UV's documented AM receive range.
+# The DM-32UV supports airband AM, but QDMR analog entries do not select AM;
+# compatibility with the radio's firmware and programmed channels is unverified.
+# Check current regulations and local listening restrictions. Do not use this
+# file for flight operations.
+settings:
+  power: Low
+
+channels:
+  # Worldwide VHF emergency and distress (GUARD).
+  - analog:
+      {
+        id: aircraft_a_guard,
+        name: AIR-GUARD,
+        rxFrequency: 121.5,
+        txFrequency: 121.5,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # Aeronautical auxiliary search and rescue.
+  - analog:
+      {
+        id: aircraft_a_sar,
+        name: AIR-SAR,
+        rxFrequency: 123.1,
+        txFrequency: 123.1,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+  # Air-to-air operational communications in remote/oceanic areas outside
+  # VHF ground-station coverage; national restrictions may apply.
+  - analog:
+      {
+        id: aircraft_a_air_to_air,
+        name: AIR-AIR2AIR,
+        rxFrequency: 123.45,
+        txFrequency: 123.45,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+      }
+
+zones:
+  - id: zone_aircraft_international
+    name: AIR-INTL
+    A: [aircraft_a_guard, aircraft_a_sar, aircraft_a_air_to_air]
+    B: []

@@ -1,0 +1,535 @@
+# IARU Region 1 two-metre DMR simplex channels V16-V45.
+# This preserves the 145.200-145.5625 MHz VHF channel raster at 12.5 kHz spacing.
+# Follow national and local band plans; V16 is receive-only as a space downlink
+# channel, and designated calling or gateway frequencies remain for their purpose.
+# Amateur-radio transmission requires an appropriate licence.
+settings:
+  power: Low
+  dmr:
+    groupCallMatch: true
+
+contacts:
+  - dmr: { id: tg99, name: DMR-Simplex, type: GroupCall, number: 99 }
+
+groupLists:
+  - { id: iaru1_vhf_dmr_groups, name: DMR-VHF-SIMPLEX, contacts: [tg99] }
+
+channels:
+  - digital:
+      {
+        id: vhf_dmr_v16,
+        name: DMR-VHF-V16,
+        rxFrequency: 145.2,
+        txFrequency: 145.2,
+        power: Low,
+        timeout: 0,
+        rxOnly: true,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v17,
+        name: DMR-VHF-V17,
+        rxFrequency: 145.2125,
+        txFrequency: 145.2125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v18,
+        name: DMR-VHF-V18,
+        rxFrequency: 145.225,
+        txFrequency: 145.225,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v19,
+        name: DMR-VHF-V19,
+        rxFrequency: 145.2375,
+        txFrequency: 145.2375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v20,
+        name: DMR-VHF-V20,
+        rxFrequency: 145.25,
+        txFrequency: 145.25,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v21,
+        name: DMR-VHF-V21,
+        rxFrequency: 145.2625,
+        txFrequency: 145.2625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v22,
+        name: DMR-VHF-V22,
+        rxFrequency: 145.275,
+        txFrequency: 145.275,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v23,
+        name: DMR-VHF-V23,
+        rxFrequency: 145.2875,
+        txFrequency: 145.2875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v24,
+        name: DMR-VHF-V24,
+        rxFrequency: 145.3,
+        txFrequency: 145.3,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v25,
+        name: DMR-VHF-V25,
+        rxFrequency: 145.3125,
+        txFrequency: 145.3125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v26,
+        name: DMR-VHF-V26,
+        rxFrequency: 145.325,
+        txFrequency: 145.325,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v27,
+        name: DMR-VHF-V27,
+        rxFrequency: 145.3375,
+        txFrequency: 145.3375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v28,
+        name: DMR-VHF-V28,
+        rxFrequency: 145.35,
+        txFrequency: 145.35,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v29,
+        name: DMR-VHF-V29,
+        rxFrequency: 145.3625,
+        txFrequency: 145.3625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v30,
+        name: DMR-VHF-V30,
+        rxFrequency: 145.375,
+        txFrequency: 145.375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v31,
+        name: DMR-VHF-V31,
+        rxFrequency: 145.3875,
+        txFrequency: 145.3875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v32,
+        name: DMR-VHF-V32,
+        rxFrequency: 145.4,
+        txFrequency: 145.4,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v33,
+        name: DMR-VHF-V33,
+        rxFrequency: 145.4125,
+        txFrequency: 145.4125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v34,
+        name: DMR-VHF-V34,
+        rxFrequency: 145.425,
+        txFrequency: 145.425,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v35,
+        name: DMR-VHF-V35,
+        rxFrequency: 145.4375,
+        txFrequency: 145.4375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v36,
+        name: DMR-VHF-V36,
+        rxFrequency: 145.45,
+        txFrequency: 145.45,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v37,
+        name: DMR-VHF-V37,
+        rxFrequency: 145.4625,
+        txFrequency: 145.4625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v38,
+        name: DMR-VHF-V38,
+        rxFrequency: 145.475,
+        txFrequency: 145.475,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v39,
+        name: DMR-VHF-V39,
+        rxFrequency: 145.4875,
+        txFrequency: 145.4875,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v40,
+        name: DMR-VHF-V40,
+        rxFrequency: 145.5,
+        txFrequency: 145.5,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v41,
+        name: DMR-VHF-V41,
+        rxFrequency: 145.5125,
+        txFrequency: 145.5125,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v42,
+        name: DMR-VHF-V42,
+        rxFrequency: 145.525,
+        txFrequency: 145.525,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v43,
+        name: DMR-VHF-V43,
+        rxFrequency: 145.5375,
+        txFrequency: 145.5375,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v44,
+        name: DMR-VHF-V44,
+        rxFrequency: 145.55,
+        txFrequency: 145.55,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+  - digital:
+      {
+        id: vhf_dmr_v45,
+        name: DMR-VHF-V45,
+        rxFrequency: 145.5625,
+        txFrequency: 145.5625,
+        power: Low,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        colorCode: 1,
+        timeSlot: TS1,
+        groupList: iaru1_vhf_dmr_groups,
+        contact: tg99,
+      }
+
+zones:
+  - id: zone_vhf_dmr_simplex
+    name: DMR-VHF-SIMPLEX
+    A:
+      [
+        vhf_dmr_v16,
+        vhf_dmr_v17,
+        vhf_dmr_v18,
+        vhf_dmr_v19,
+        vhf_dmr_v20,
+        vhf_dmr_v21,
+        vhf_dmr_v22,
+        vhf_dmr_v23,
+        vhf_dmr_v24,
+        vhf_dmr_v25,
+        vhf_dmr_v26,
+        vhf_dmr_v27,
+        vhf_dmr_v28,
+        vhf_dmr_v29,
+        vhf_dmr_v30,
+        vhf_dmr_v31,
+        vhf_dmr_v32,
+        vhf_dmr_v33,
+        vhf_dmr_v34,
+        vhf_dmr_v35,
+        vhf_dmr_v36,
+        vhf_dmr_v37,
+        vhf_dmr_v38,
+        vhf_dmr_v39,
+        vhf_dmr_v40,
+        vhf_dmr_v41,
+        vhf_dmr_v42,
+        vhf_dmr_v43,
+        vhf_dmr_v44,
+        vhf_dmr_v45,
+      ]
+    B: []

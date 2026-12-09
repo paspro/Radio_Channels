@@ -1,0 +1,76 @@
+settings:
+  power: Low
+
+channels:
+  - analog:
+      id: freenet_a01
+      name: A-FNET-01
+      rxFrequency: 149.025
+      txFrequency: 149.025
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: freenet_a02
+      name: A-FNET-02
+      rxFrequency: 149.0375
+      txFrequency: 149.0375
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: freenet_a03
+      name: A-FNET-03
+      rxFrequency: 149.05
+      txFrequency: 149.05
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: freenet_a04
+      name: A-FNET-04
+      rxFrequency: 149.0875
+      txFrequency: 149.0875
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: freenet_a05
+      name: A-FNET-05
+      rxFrequency: 149.1
+      txFrequency: 149.1
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+  - analog:
+      id: freenet_a06
+      name: A-FNET-06
+      rxFrequency: 149.1125
+      txFrequency: 149.1125
+      power: Low
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      bandwidth: Narrow
+
+zones:
+  - id: zone_freenet
+    name: A-FREENET
+    A: [freenet_a01, freenet_a02, freenet_a03, freenet_a04, freenet_a05, freenet_a06]
+    B: []
