@@ -24,6 +24,3 @@ htmlcov/
 # VS Code workspace state
 .vscode/*.code-workspace
 .vscode/.ropeproject/
-
-# Modernize runtime output
-.github/modernize/.runtime/
