@@ -50,6 +50,29 @@ lists are deduplicated; conflicting same-name definitions or settings are
 reported as errors. The output file is excluded from subsequent directory
 scans, so rerunning the command does not merge the previous output back in.
 
+## Merge the AnyTone CSV files
+
+`Scripts/merge_anytone_csv.py` combines AnyTone CPS CSV sets for import. Each
+set uses one prefix: `NAME-Channel.CSV`, with optional `NAME-DMRZone.CSV` and
+`NAME-ScanList.CSV`. It requires only Python 3:
+
+```sh
+python Scripts/merge_anytone_csv.py AnyTone-Channels
+```
+
+The script writes `Channel.CSV`, `DMRZone.CSV` and `ScanList.CSV` to the input
+directory, or to a second argument if provided. Sets are merged in
+alphabetical filename order, ignoring case, and rows are renumbered. Rerunning
+the command ignores the previous output files.
+
+Channel, zone and scan-list names must be unique across all files. The script
+rejects zone or scan-list members that are missing from the channel list or
+have different frequencies. It also rejects channels that reference an unknown
+scan list. Talk groups and receive group lists are not merged; create them in
+the CPS before importing digital channels.
+
+In the CPS, import `Channel.CSV` first, then `DMRZone.CSV` and `ScanList.CSV`.
+
 ## Run the tests
 
 ```sh
