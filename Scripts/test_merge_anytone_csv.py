@@ -16,6 +16,8 @@ ZONE_HEADER = ["No.", "Zone Name", "Zone Channel Member",
                "Zone Channel Member RX Frequency", "Zone Channel Member TX Frequency"]
 SCAN_HEADER = ["No.", "Scan List Name", "Scan Channel Member",
                "Scan Channel Member RX Frequency", "Scan Channel Member TX Frequency"]
+FM_HEADER = ["No.", "Frequency[MHz]", "Scan", "Name"]
+AIR_HEADER = ["No.", "Frequency[MHz]", "Name"]
 
 
 def write_csv(path, header, rows):
@@ -71,6 +73,31 @@ class MergeDirectoryTests(unittest.TestCase):
             with (root / "Channel.CSV").open(newline="", encoding="utf-8") as handle:
                 self.assertEqual(len(list(csv.DictReader(handle))), 1)
 
+    def test_merges_fm_and_airband_lists_keeping_one_vfo_row(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for prefix, rows in (("b", [["1", "100.700", "Add", "B1"]]),
+                                 ("a", [["1", "87.900", "Add", "A1"],
+                                        ["2", "88.600", "Del", "A2"]])):
+                write_csv(root / f"{prefix} broadcast.CSV", FM_HEADER,
+                          [*rows, ["101", f"{prefix}.0", "Del", "VFO"]])
+                write_csv(root / f"{prefix} air.csv", AIR_HEADER,
+                          [["1", "121.5000", f"{prefix.upper()}1".ljust(16)],
+                           ["257", f"{prefix}.0", "VFO".ljust(16)]])
+
+            merged = merge_directory(root)
+
+            self.assertNotIn("channels", merged)
+            self.assertEqual(
+                [(r["No."], r["Name"], r["Frequency[MHz]"]) for r in merged["fm"][1]],
+                [("1", "A1", "87.900"), ("2", "A2", "88.600"), ("3", "B1", "100.700"),
+                 ("101", "VFO", "a.0")],
+            )
+            self.assertEqual(
+                [(r["No."], r["Name"].strip()) for r in merged["airband"][1]],
+                [("1", "A1"), ("2", "B1"), ("257", "VFO")],
+            )
+
     def test_rejects_inconsistent_inputs(self):
         cases = {
             "duplicate Channel Name 'X1'": lambda root: (
@@ -86,6 +113,15 @@ class MergeDirectoryTests(unittest.TestCase):
                 write_set(root, "a", [("A1", "446.00000")], zone=False),
                 write_csv(root / "a-DMRZone.CSV", ZONE_HEADER,
                           [["1", "Z", "A1", "446.50000", "446.00000"]]),
+            ),
+            "has 51 channels": lambda root: write_set(
+                root, "a", [(f"A{i}", "446.00000") for i in range(51)], zone=False),
+            "at most 100": lambda root: write_csv(
+                root / "a.CSV", FM_HEADER,
+                [["1", "88.000", "Add", f"F{i}"] for i in range(101)]),
+            "duplicate Name 'X'": lambda root: (
+                write_csv(root / "a.CSV", AIR_HEADER, [["1", "121.5000", "X   "]]),
+                write_csv(root / "b.CSV", AIR_HEADER, [["1", "123.1000", "X"]]),
             ),
             "unknown scan list 'Other'": lambda root: write_set(
                 root, "a", [("A1", "446.00000")], scan_list="Other"),

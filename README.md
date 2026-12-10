@@ -54,24 +54,33 @@ scans, so rerunning the command does not merge the previous output back in.
 
 `Scripts/merge_anytone_csv.py` combines AnyTone CPS CSV sets for import. Each
 set uses one prefix: `NAME-Channel.CSV`, with optional `NAME-DMRZone.CSV` and
-`NAME-ScanList.CSV`. It requires only Python 3:
+`NAME-ScanList.CSV`. Any other `.CSV` file with the CPS header of a broadcast
+FM or airband (AM Air) list is merged into that list, whatever its name; these
+files do not need a channel file. It requires only Python 3:
 
 ```sh
 python Scripts/merge_anytone_csv.py AnyTone-Channels
 ```
 
-The script writes `Channel.CSV`, `DMRZone.CSV` and `ScanList.CSV` to the input
-directory, or to a second argument if provided. Sets are merged in
-alphabetical filename order, ignoring case, and rows are renumbered. Rerunning
-the command ignores the previous output files.
+The script writes `Channel.CSV`, `DMRZone.CSV`, `ScanList.CSV`, `FM.CSV` and
+`AMAir.CSV` to the input directory, or to a second argument if provided. It
+only writes the types it finds. Files are merged in alphabetical filename
+order, ignoring case, and rows are renumbered. Rerunning the command ignores
+the previous output files.
 
 Channel, zone and scan-list names must be unique across all files. The script
 rejects zone or scan-list members that are missing from the channel list or
 have different frequencies. It also rejects channels that reference an unknown
-scan list. Talk groups and receive group lists are not merged; create them in
-the CPS before importing digital channels.
+scan list, and scan lists with more than 50 channels, the radio's limit. Talk
+groups and receive group lists are not merged; create them in the CPS before
+importing digital channels.
+
+FM and airband names must also be unique. The radio holds up to 100 FM stations
+and 256 airband channels. Each merged list keeps the VFO row (No. 101 for FM,
+257 for airband) from its first input file.
 
 In the CPS, import `Channel.CSV` first, then `DMRZone.CSV` and `ScanList.CSV`.
+Import `FM.CSV` and `AMAir.CSV` into the FM and AM Air lists.
 
 ## Run the tests
 
