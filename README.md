@@ -82,12 +82,41 @@ and 256 airband channels. Each merged list keeps the VFO row (No. 101 for FM,
 In the CPS, import `Channel.CSV` first, then `DMRZone.CSV` and `ScanList.CSV`.
 Import `FM.CSV` and `AMAir.CSV` into the FM and AM Air lists.
 
-## Run the tests
+## Convert to a RadioFoundry codeplug
+
+`Scripts/qdmr_to_radiofoundry.py` converts one qDMR YAML file, such as a
+merged `combined_qdmr.yaml`, into a RadioFoundry BIN codeplug image. It
+requires Python 3 and PyYAML, but not qdmr:
 
 ```sh
-cd Scripts
-python -m unittest -v
+python Scripts/qdmr_to_radiofoundry.py qDMR-Channels/combined_qdmr.yaml
 ```
+
+The image is written beside the input with a `.bin` suffix, or to a second
+argument if provided. It is the 1,179,648-byte (0x120000) open-firmware layout
+that RadioFoundry's Codeplug Editor opens and writes to the radio. The output
+matches RadioFoundry's own "qdmr YAML to a RadioFoundry codeplug" converter
+byte for byte, starting from a blank codeplug.
+
+The script converts channels, DMR and DTMF contacts, receive group lists and
+zones. It also converts the default radio ID and name, the boot text and the
+call hang times. A zone with A and B lists becomes two zones. Scan lists, APRS
+positioning and roaming are not part of this codeplug and are dropped.
+Channels in the air band (108-137 MHz) or broadcast FM band (65-108 MHz) are
+made receive-only. Names are cut to 16 characters, and zones to 80 channels;
+the radio holds up to 1024 channels, 68 zones, 1024 contacts and 76 group
+lists. The script reports anything it shortened or dropped. If the file has
+no radio ID, set the DMR ID on the radio before transmitting.
+
+## Run the tests
+
+The tests are in `Scripts/tests/`. Run them from the repository root:
+
+```sh
+python -m unittest discover -s Scripts/tests -t Scripts -v
+```
+
+or from `Scripts/` with `python -m unittest -v`.
 
 ## License
 
