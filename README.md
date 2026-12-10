@@ -1,7 +1,8 @@
 # Radio Channels
 
-This repository contains QDMR-compatible YAML channel definitions and a
-Python utility for combining them into a single codeplug YAML file.
+This repository contains QDMR-compatible YAML channel definitions, the same
+channel lists as AnyTone AT-D890UV CPS CSV files, and Python utilities to
+merge them and to convert a YAML codeplug to a RadioFoundry codeplug image.
 
 ## Channel files
 
@@ -10,6 +11,24 @@ including PMR446, Freenet, marine and aircraft channels, and IARU Region 1
 amateur-radio channels. Files may define settings, channels, DMR contacts,
 group lists, and zones. YAML comments in these files provide context for
 specific channel plans and operating restrictions.
+
+The `AnyTone-Channels/` directory holds the same lists, numbered like the
+YAML files, as CSV files for the AnyTone AT-D890UV CPS:
+
+- Most lists are a set of three files: `NN - NAME-Channel.CSV`,
+  `NN - NAME-DMRZone.CSV` (one zone with all the list's channels) and
+  `NN - NAME-ScanList.CSV` (scan lists of up to 50 channels; longer lists are
+  split into `-A` and `-B` scan lists).
+- The aircraft lists (`07 - AIR-INTL.CSV`, `08 - STR-AIRPORT.CSV`) use the
+  CPS's AM Air format, and the Stuttgart broadcast list
+  (`09 - FM-STUTTGART.CSV`) uses its FM radio format.
+
+The CSV files follow the radio's 16-character name limit, so a few names are
+shorter than in the YAML files. Channels that are receive-only in the YAML
+files, such as the marine channels, have `PTT Prohibit` set; the AM Air and FM
+radio lists are receive-only by design. DMR talk groups and receive
+group lists are not part of these files; create them in the CPS before
+importing digital channels. The CSV files have not yet been tested in the CPS.
 
 Always check the applicable national and local band plans and licensing
 requirements before programming or transmitting. A channel definition is not
