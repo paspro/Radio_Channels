@@ -51,27 +51,38 @@ the source's receive group list, group-call matching, power, timeout, VOX or
 admit settings. The PMR446 equipment restrictions above also apply to digital
 PMR446; verify the source frequencies and permitted use locally.
 
-The other WaveX CSV files numbered 03-06 and 10-22 convert the corresponding
-qDMR lists. Receive-only channels use TX frequency `0`; their original TX
-frequencies remain in the YAML. DMR channels retain their transmit contact,
+`WaveX-Channels/03 - dpmr446.csv` lists the 32 European dPMR446 channels,
+which are spaced 6.25 kHz apart from 446.003125 to 446.196875 MHz across the
+446.0-446.2 MHz band (ECC/DEC/(15)05). It has no qDMR or AnyTone equivalent.
+WaveX supports dPMR on the DM-32 for receiving only, so every channel uses TX
+frequency `0`. The CC, TS and Call fields hold placeholder values; the CSV
+cannot set a dPMR colour code. The WaveX documentation does not say whether the
+importer accepts the `dPMR` mode value or keeps six-decimal frequencies. After
+importing, check both, and restore the RX values as described for digital
+Freenet (05) if needed.
+
+The other WaveX CSV files numbered 04-07 and 11-23 convert qDMR lists 03-06
+and 10-22; WaveX numbers from 04 onward are one higher than the qDMR numbers.
+Receive-only channels use TX frequency `0`; their original TX frequencies
+remain in the YAML. DMR channels retain their transmit contact,
 colour code and time slot, but not receive group lists or group-call matching.
 Power, timeout, VOX and admit settings are not carried by these CSV files.
-For digital Freenet (04), the WaveX importer rounds RX frequencies to five
+For digital Freenet (05), the WaveX importer rounds RX frequencies to five
 decimal places. After import, manually restore the six-decimal RX values from
 the CSV before sending to the radio; the TX values import at full precision.
 Reading channels back into the editor also rounds frequencies, so restore the
 six-decimal RX and TX values before sending them again. Hardware tuning
 accuracy at these frequencies has not been verified.
 The APRS list supplies frequencies only, not APRS configuration. The 10 m
-and 6 m channels in list 21 are outside the DM-32UV's normal transmit bands;
+and 6 m channels in WaveX file 22 are outside the DM-32UV's normal transmit bands;
 reception on those frequencies is not verified. Check equipment requirements
 and permitted use for Freenet, LPD and marine channels before operating.
 
-Lists 07 and 08 (airband AM) and 09 (broadcast wide FM) have no WaveX CSV
+qDMR lists 07 and 08 (airband AM) and 09 (broadcast wide FM) have no WaveX CSV
 here: the Zones & channels editor cannot select those modes. Its FM wide
 setting should not be treated as broadcast wide FM.
 
-`WaveX-Channels/23 - stuttgart_ysf_repeaters_50km.csv` contains the listed
+`WaveX-Channels/24 - stuttgart_ysf_repeaters_50km.csv` contains the listed
 Yaesu System Fusion repeaters within 50 km of Stuttgart centre (48.7758 N,
 9.1829 E), using great-circle distances to the published repeater coordinates.
 The six channels cover DB0MTZ (27.6 km), DB0GK (28.4 km), DB0TEK (29.6 km),
@@ -81,7 +92,7 @@ DB0BAC (39.8 km, two bands), and DB0ROB (39.9 km). Data was checked on
 and access settings can change.
 
 Import these CSV files into the [WaveX Zones & channels editor](https://wavexradio.com/dm32/zones)
-on WaveX 1.1 or later. The repeater channels are YSF, not DMR, and require
+on WaveX 1.1 or later. The repeater channels in file 24 are YSF, not DMR, and require
 YSF-capable firmware and the voice codec. Check the frequencies and any DG-ID
 requirements with the repeater operator before use. The editor's **Send to
 radio** operation replaces the user's existing WaveX zones; read and preserve
