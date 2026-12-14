@@ -1,0 +1,222 @@
+{
+ "format": "wavex-dm32-channel-manager",
+ "version": 1,
+ "firmware": "WaveX DM-32 1.5",
+ "saved": "2026-12-14",
+ "zones": [
+  {
+   "name": "YSF LOCAL REPS",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "x": null
+  }
+ ],
+ "records": [
+  {
+   "name": "YSF-DB0MTZ",
+   "rx": 439162500,
+   "tx": 431562500,
+   "mode": 6,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "YSF-DB0GK",
+   "rx": 438737500,
+   "tx": 431137500,
+   "mode": 6,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "YSF-DB0TEK",
+   "rx": 438287500,
+   "tx": 430687500,
+   "mode": 6,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "YSF-DB0BAC-V",
+   "rx": 145687500,
+   "tx": 145087500,
+   "mode": 6,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "YSF-DB0BAC-U",
+   "rx": 439975000,
+   "tx": 430575000,
+   "mode": 6,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "YSF-DB0ROB",
+   "rx": 438412500,
+   "tx": 430812500,
+   "mode": 6,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  }
+ ],
+ "rxg": [
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  }
+ ],
+ "memories": [],
+ "memKnown": false,
+ "identity": {
+  "known": false,
+  "call": "",
+  "ssid": 0,
+  "dmrId": 0,
+  "nxdnId": 0,
+  "nxdnTg": 0,
+  "nxdnRan": 0,
+  "p25Nac": 0,
+  "p25Tg": 0,
+  "p25Off": false
+ },
+ "contacts": [],
+ "talkgroupNames": [],
+ "base": null,
+ "repeaters": [],
+ "satellites": [],
+ "position": null,
+ "settings": {
+  "version": "1.5",
+  "rows": {},
+  "extra": {}
+ },
+ "bootPicture": null
+}

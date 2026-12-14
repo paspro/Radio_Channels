@@ -1,0 +1,222 @@
+{
+ "format": "wavex-dm32-channel-manager",
+ "version": 1,
+ "firmware": "WaveX DM-32 1.5",
+ "saved": "2026-12-14",
+ "zones": [
+  {
+   "name": "FM FREENET",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "x": null
+  }
+ ],
+ "records": [
+  {
+   "name": "A-FNET-01",
+   "rx": 149025000,
+   "tx": 149025000,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "A-FNET-02",
+   "rx": 149037500,
+   "tx": 149037500,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "A-FNET-03",
+   "rx": 149050000,
+   "tx": 149050000,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "A-FNET-04",
+   "rx": 149087500,
+   "tx": 149087500,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "A-FNET-05",
+   "rx": 149100000,
+   "tx": 149100000,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "A-FNET-06",
+   "rx": 149112500,
+   "tx": 149112500,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  }
+ ],
+ "rxg": [
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  }
+ ],
+ "memories": [],
+ "memKnown": false,
+ "identity": {
+  "known": false,
+  "call": "",
+  "ssid": 0,
+  "dmrId": 0,
+  "nxdnId": 0,
+  "nxdnTg": 0,
+  "nxdnRan": 0,
+  "p25Nac": 0,
+  "p25Tg": 0,
+  "p25Off": false
+ },
+ "contacts": [],
+ "talkgroupNames": [],
+ "base": null,
+ "repeaters": [],
+ "satellites": [],
+ "position": null,
+ "settings": {
+  "version": "1.5",
+  "rows": {},
+  "extra": {}
+ },
+ "bootPicture": null
+}

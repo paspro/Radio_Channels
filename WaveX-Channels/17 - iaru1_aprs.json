@@ -1,0 +1,146 @@
+{
+ "format": "wavex-dm32-channel-manager",
+ "version": 1,
+ "firmware": "WaveX DM-32 1.5",
+ "saved": "2026-12-14",
+ "zones": [
+  {
+   "name": "APRS",
+   "members": [
+    0,
+    1
+   ],
+   "x": null
+  }
+ ],
+ "records": [
+  {
+   "name": "IARU1-APRS-VHF",
+   "rx": 144800000,
+   "tx": 144800000,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "IARU1-APRS-UHF",
+   "rx": 432500000,
+   "tx": 432500000,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  }
+ ],
+ "rxg": [
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  }
+ ],
+ "memories": [],
+ "memKnown": false,
+ "identity": {
+  "known": false,
+  "call": "",
+  "ssid": 0,
+  "dmrId": 0,
+  "nxdnId": 0,
+  "nxdnTg": 0,
+  "nxdnRan": 0,
+  "p25Nac": 0,
+  "p25Tg": 0,
+  "p25Off": false
+ },
+ "contacts": [],
+ "talkgroupNames": [],
+ "base": null,
+ "repeaters": [],
+ "satellites": [],
+ "position": null,
+ "settings": {
+  "version": "1.5",
+  "rows": {},
+  "extra": {}
+ },
+ "bootPicture": null
+}

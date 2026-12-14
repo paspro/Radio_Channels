@@ -1,0 +1,412 @@
+{
+ "format": "wavex-dm32-channel-manager",
+ "version": 1,
+ "firmware": "WaveX DM-32 1.5",
+ "saved": "2026-12-14",
+ "zones": [
+  {
+   "name": "PMR446",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "x": null
+  }
+ ],
+ "records": [
+  {
+   "name": "PMR446-01",
+   "rx": 446006250,
+   "tx": 446006250,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-02",
+   "rx": 446018750,
+   "tx": 446018750,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-03",
+   "rx": 446031250,
+   "tx": 446031250,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-04",
+   "rx": 446043750,
+   "tx": 446043750,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-05",
+   "rx": 446056250,
+   "tx": 446056250,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-06",
+   "rx": 446068750,
+   "tx": 446068750,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-07",
+   "rx": 446081250,
+   "tx": 446081250,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-08",
+   "rx": 446093750,
+   "tx": 446093750,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-09",
+   "rx": 446106250,
+   "tx": 446106250,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-10",
+   "rx": 446118750,
+   "tx": 446118750,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-11",
+   "rx": 446131250,
+   "tx": 446131250,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-12",
+   "rx": 446143750,
+   "tx": 446143750,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-13",
+   "rx": 446156250,
+   "tx": 446156250,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-14",
+   "rx": 446168750,
+   "tx": 446168750,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-15",
+   "rx": 446181250,
+   "tx": 446181250,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "PMR446-16",
+   "rx": 446193750,
+   "tx": 446193750,
+   "mode": 0,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 0,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  }
+ ],
+ "rxg": [
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  }
+ ],
+ "memories": [],
+ "memKnown": false,
+ "identity": {
+  "known": false,
+  "call": "",
+  "ssid": 0,
+  "dmrId": 0,
+  "nxdnId": 0,
+  "nxdnTg": 0,
+  "nxdnRan": 0,
+  "p25Nac": 0,
+  "p25Tg": 0,
+  "p25Off": false
+ },
+ "contacts": [],
+ "talkgroupNames": [],
+ "base": null,
+ "repeaters": [],
+ "satellites": [],
+ "position": null,
+ "settings": {
+  "version": "1.5",
+  "rows": {},
+  "extra": {}
+ },
+ "bootPicture": null
+}

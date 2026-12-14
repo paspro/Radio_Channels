@@ -1,0 +1,393 @@
+{
+ "format": "wavex-dm32-channel-manager",
+ "version": 1,
+ "firmware": "WaveX DM-32 1.5",
+ "saved": "2026-12-14",
+ "zones": [
+  {
+   "name": "DMR SIMPLEX UHF",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "x": null
+  }
+ ],
+ "records": [
+  {
+   "name": "DMR-UHF-U272",
+   "rx": 433400000,
+   "tx": 433400000,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U273",
+   "rx": 433412500,
+   "tx": 433412500,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U274",
+   "rx": 433425000,
+   "tx": 433425000,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U275",
+   "rx": 433437500,
+   "tx": 433437500,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U276",
+   "rx": 433450000,
+   "tx": 433450000,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U277",
+   "rx": 433462500,
+   "tx": 433462500,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U278",
+   "rx": 433475000,
+   "tx": 433475000,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U279",
+   "rx": 433487500,
+   "tx": 433487500,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U280",
+   "rx": 433500000,
+   "tx": 433500000,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U281",
+   "rx": 433512500,
+   "tx": 433512500,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U282",
+   "rx": 433525000,
+   "tx": 433525000,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U283",
+   "rx": 433537500,
+   "tx": 433537500,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U284",
+   "rx": 433550000,
+   "tx": 433550000,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U285",
+   "rx": 433562500,
+   "tx": 433562500,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  },
+  {
+   "name": "DMR-UHF-U286",
+   "rx": 433575000,
+   "tx": 433575000,
+   "mode": 1,
+   "wide": false,
+   "rxTone": 0,
+   "txTone": 0,
+   "cc": 1,
+   "ts": 1,
+   "tg": 99,
+   "group": true,
+   "power": 1,
+   "sq": 0,
+   "rxg": 0,
+   "skip": false,
+   "x": null
+  }
+ ],
+ "rxg": [
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  },
+  {
+   "name": "",
+   "tgs": []
+  }
+ ],
+ "memories": [],
+ "memKnown": false,
+ "identity": {
+  "known": false,
+  "call": "",
+  "ssid": 0,
+  "dmrId": 0,
+  "nxdnId": 0,
+  "nxdnTg": 0,
+  "nxdnRan": 0,
+  "p25Nac": 0,
+  "p25Tg": 0,
+  "p25Off": false
+ },
+ "contacts": [],
+ "talkgroupNames": [],
+ "base": null,
+ "repeaters": [],
+ "satellites": [],
+ "position": null,
+ "settings": {
+  "version": "1.5",
+  "rows": {},
+  "extra": {}
+ },
+ "bootPicture": null
+}

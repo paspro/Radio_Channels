@@ -1,7 +1,8 @@
 # Radio Channels
 
 This repository contains QDMR-compatible YAML channel definitions, the same
-channel lists as AnyTone AT-D890UV CPS CSV files and WaveX CSV files, and
+channel lists as AnyTone AT-D890UV CPS CSV files and WaveX DM-32 channel
+manager JSON files, and
 Python utilities to merge them and to convert a YAML codeplug to a
 RadioFoundry codeplug image.
 
@@ -37,66 +38,68 @@ authorization to transmit.
 
 ## WaveX channels
 
-`WaveX-Channels/01 - pmr446.csv` converts the 16 narrow-FM PMR446 channels.
-The CSV preserves the source frequencies but cannot carry its power, timeout,
-VOX or admit settings. Importing it does not make a radio compliant with
-PMR446 rules: license-free PMR446 transmission requires compliant equipment,
-including an integral antenna and a maximum 0.5 W ERP. The DM-32UV has a
-removable antenna and is not suitable for license-free PMR446 transmission.
-WaveX also restricts transmission to permitted bands by default.
+`WaveX-Channels/` holds the lists as WaveX DM-32 channel manager files
+(`"format": "wavex-dm32-channel-manager"`, version 1, as saved by WaveX 1.5).
+Each file contains one zone, named after the list, and that zone's channel
+records. The other sections (identity, memories, receive talk group lists,
+talk group names, repeaters, satellites and settings) are empty. Where the
+file has a `known` flag (`memKnown` and `identity.known`), it is set to
+false. These files have not yet been loaded into the channel manager.
 
-`WaveX-Channels/02 - dmr446.csv` converts the source's 16 DMR channels,
-including group call 99, colour code 1 and time slot 1. The CSV cannot carry
-the source's receive group list, group-call matching, power, timeout, VOX or
-admit settings. The PMR446 equipment restrictions above also apply to digital
-PMR446; verify the source frequencies and permitted use locally.
+Channel records follow the firmware's channel layout. `rx` and `tx` are
+in hertz, and `tx` 0 means receive only. `mode` is 0 FM, 1 DMR, 5 dPMR or
+6 YSF. `wide` is false (narrow) for every channel. No channel uses tones,
+so `rxTone` and `txTone` are 0. DMR channels set `tg`, `cc`, `ts` and group
+call; other modes keep `cc` 1, `ts` 1, `tg` 0 and group call as placeholder
+values. `power` is 1, `sq` 0 (the radio's squelch), `rxg` 0 (no receive talk
+group list) and `skip` false. Frequencies keep their exact hertz value, so the
+6.25 kHz digital Freenet channels are not rounded.
 
-`WaveX-Channels/03 - dpmr446.csv` lists the 32 European dPMR446 channels,
-which are spaced 6.25 kHz apart from 446.003125 to 446.196875 MHz across the
-446.0-446.2 MHz band (ECC/DEC/(15)05). It has no qDMR or AnyTone equivalent.
-WaveX supports dPMR on the DM-32 for receiving only, so every channel uses TX
-frequency `0`. The CC, TS and Call fields hold placeholder values; the CSV
-cannot set a dPMR colour code. The WaveX documentation does not say whether the
-importer accepts the `dPMR` mode value or keeps six-decimal frequencies. After
-importing, check both, and restore the RX values as described for digital
-Freenet (05) if needed.
+`WaveX-Channels/01 - pmr446.json` converts the 16 narrow-FM PMR446 channels.
+It cannot carry the source's timeout, VOX or admit settings. Importing it does
+not make a radio compliant with PMR446 rules: license-free PMR446 transmission
+requires compliant equipment, including an integral antenna and a maximum
+0.5 W ERP. The DM-32UV has a removable antenna and is not suitable for
+license-free PMR446 transmission. WaveX also restricts transmission to
+permitted bands by default.
 
-The other WaveX CSV files numbered 04-07 and 11-23 convert qDMR lists 03-06
-and 10-22; WaveX numbers from 04 onward are one higher than the qDMR numbers.
-Receive-only channels use TX frequency `0`; their original TX frequencies
-remain in the YAML. DMR channels retain their transmit contact,
-colour code and time slot, but not receive group lists or group-call matching.
-Power, timeout, VOX and admit settings are not carried by these CSV files.
-For digital Freenet (05), the WaveX importer rounds RX frequencies to five
-decimal places. After import, manually restore the six-decimal RX values from
-the CSV before sending to the radio; the TX values import at full precision.
-Reading channels back into the editor also rounds frequencies, so restore the
-six-decimal RX and TX values before sending them again. Hardware tuning
-accuracy at these frequencies has not been verified.
+`WaveX-Channels/02 - dmr446.json` converts the source's 16 DMR channels,
+including group call 99, colour code 1 and time slot 1. It does not include
+the source's receive group list or group-call matching. The PMR446 equipment
+restrictions above also apply to digital PMR446; verify the source frequencies
+and permitted use locally.
+
+The other WaveX files numbered 03-06 and 07-19 convert qDMR lists 03-06
+and 10-22; files 03-06 keep the qDMR numbers, and files 07-19 are three
+lower than the qDMR numbers.
+Receive-only channels use `tx` 0; their original TX frequencies remain in the
+YAML. DMR channels retain their transmit contact, colour code and time slot,
+but not receive group lists or group-call matching. Hardware tuning accuracy
+at the six-decimal digital Freenet (04) frequencies has not been verified.
 The APRS list supplies frequencies only, not APRS configuration. The 10 m
-and 6 m channels in WaveX file 22 are outside the DM-32UV's normal transmit bands;
-reception on those frequencies is not verified. Check equipment requirements
-and permitted use for Freenet, LPD and marine channels before operating.
+and 6 m channels in WaveX file 18 are outside the DM-32UV's normal transmit
+bands; reception on those frequencies is not verified. Check equipment
+requirements and permitted use for Freenet, LPD and marine channels before
+operating.
 
-qDMR lists 07 and 08 (airband AM) and 09 (broadcast wide FM) have no WaveX CSV
-here: the Zones & channels editor cannot select those modes. Its FM wide
-setting should not be treated as broadcast wide FM.
+qDMR lists 07 and 08 (airband AM) and 09 (broadcast wide FM) have no WaveX
+file here.
 
-`WaveX-Channels/24 - stuttgart_ysf_repeaters_50km.csv` contains the listed
+`WaveX-Channels/20 - stuttgart_ysf_repeaters_50km.json` contains the listed
 Yaesu System Fusion repeaters within 50 km of Stuttgart centre (48.7758 N,
 9.1829 E), using great-circle distances to the published repeater coordinates.
 The six channels cover DB0MTZ (27.6 km), DB0GK (28.4 km), DB0TEK (29.6 km),
 DB0BAC (39.8 km, two bands), and DB0ROB (39.9 km). Data was checked on
 10 December 2026 against [repeatermap.de](https://repeatermap.de/) and
 [afu.tools](https://afu.tools/relais/baden-wuerttemberg); repeater availability
-and access settings can change.
-
-Import these CSV files into the [WaveX Zones & channels editor](https://wavexradio.com/dm32/zones)
-on WaveX 1.1 or later. The repeater channels in file 24 are YSF, not DMR, and require
+and access settings can change. These channels are YSF, not DMR, and require
 YSF-capable firmware and the voice codec. Check the frequencies and any DG-ID
-requirements with the repeater operator before use. The editor's **Send to
-radio** operation replaces the user's existing WaveX zones; read and preserve
-them first.
+requirements with the repeater operator before use.
+
+Before loading a file into the [WaveX channel manager](https://wavexradio.com/dm32/zones)
+and sending it to the radio, save the radio's current contents. Each file
+holds only one zone, and sending can replace the zones, channels and other
+data already on the radio.
 
 ## Merge the channel files
 
@@ -165,39 +168,41 @@ and 256 airband channels. Each merged list keeps the VFO row (No. 101 for FM,
 In the CPS, import `Channel.CSV` first, then `DMRZone.CSV` and `ScanList.CSV`.
 Import `FM.CSV` and `AMAir.CSV` into the FM and AM Air lists.
 
-## Merge the WaveX CSV files
+## Merge the WaveX JSON files
 
-`Scripts/merge_wavex_csv.py` combines WaveX Zones & channels CSV files into a
-single CSV file. It requires only Python 3:
+`Scripts/merge_wavex_json.py` combines WaveX DM-32 channel manager JSON files
+into a single JSON file. It requires only Python 3:
 
 ```sh
-python Scripts/merge_wavex_csv.py WaveX-Channels
+python Scripts/merge_wavex_json.py WaveX-Channels
 ```
 
 By default, the combined file is written to
-`WaveX-Channels/combined_wavex.csv`; pass a second argument or `--output` to
+`WaveX-Channels/combined_wavex.json`; pass a second argument or `--output` to
 choose another destination. As with the qDMR merger, `--files` merges only the
 listed files, in the order given:
 
 ```sh
-python Scripts/merge_wavex_csv.py --files \
-  "WaveX-Channels/01 - pmr446.csv" \
-  "WaveX-Channels/02 - dmr446.csv" \
-  --output Scripts/selected.csv
+python Scripts/merge_wavex_json.py --files \
+  "WaveX-Channels/01 - pmr446.json" \
+  "WaveX-Channels/02 - dmr446.json" \
+  --output Scripts/selected.json
 ```
 
 In directory mode, files are merged in alphabetical filename order, ignoring
-case, and channels keep their order within each file. Rerunning the command
-ignores the previous output file. Every input must have the WaveX header
-(`Name,RX MHz,TX MHz,Mode,Wide,RX tone,TX tone,TG / ID,Call,CC,TS`, in any
-column order), so other CSV formats are rejected rather than mixed in. Field
-values are copied unchanged, so the six-decimal Freenet frequencies are kept,
-but the WaveX importer still rounds them as described above. The script
-rejects more than 4,000 channels, the radio's limit.
+case. Channel records are appended in that order, and each file's zones are
+kept with their member indices moved to the merged record list, so the
+merged file has one zone per list. Rerunning the command ignores the previous
+output file. Every input must be a version 1 WaveX channel manager file;
+other JSON files are rejected rather than mixed in.
 
-Importing the merged file in the editor's new-zone mode creates a single zone
-named after the file. To keep one zone per list, import the individual files
-instead.
+Zone names must be unique across the files. Receive talk group list slots,
+identity and settings are combined: an empty slot or an unknown identity gives
+way to a filled one, and conflicting values are reported as errors. Contacts,
+talk group names, repeaters and satellites are appended, skipping exact
+duplicates. Files with memories are rejected. The `saved` date is the latest
+one among the inputs. The script rejects more than 4,000 channels, the
+radio's limit.
 
 ## Convert to a RadioFoundry codeplug
 
