@@ -15,19 +15,26 @@ settings:
     groupCallMatch: true
 
 contacts:
-  - dmr: { id: tg99, name: DMR-Simplex, type: GroupCall, number: 99 }
+  - dmr: {id: tg1, name: Local, type: GroupCall, number: 1}
+  - dmr: {id: tg8, name: Regional, type: GroupCall, number: 8}
+  - dmr: {id: tg91, name: Worldwide, type: GroupCall, number: 91}
+  - dmr: {id: tg92, name: Europe, type: GroupCall, number: 92}
+  - dmr: {id: tg262, name: Germany, type: GroupCall, number: 262}
+  - dmr: {id: tg2627, name: Baden-Wurtt/erg, type: GroupCall, number: 2627}
+  - dmr: {id: tg26270, name: Stuttgart, type: GroupCall, number: 26270}
+  - dmr: {id: tg263, name: Multimode DL, type: GroupCall, number: 263}
 
 groupLists:
-  - { id: uhf_dmr_76_groups, name: DMR-UHF-REPS-7.6, contacts: [tg99] }
+  - {id: uhf_dmr_76_groups, name: Stuttgart DMR, contacts: [tg1, tg8, tg91, tg92, tg262, tg2627, tg26270, tg263]}
 
 channels:
   - digital:
       {
         id: uhf_dmr_ru692,
-        name: DMR-UHF-RU692,
+        name: DMR-RU692,
         rxFrequency: 438.65,
         txFrequency: 431.05,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -35,15 +42,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru693,
-        name: DMR-UHF-RU693,
+        name: DMR-RU693,
         rxFrequency: 438.6625,
         txFrequency: 431.0625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -51,15 +58,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru694,
-        name: DMR-UHF-RU694,
+        name: DMR-RU694,
         rxFrequency: 438.675,
         txFrequency: 431.075,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -67,15 +74,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru695,
-        name: DMR-UHF-RU695,
+        name: DMR-RU695,
         rxFrequency: 438.6875,
         txFrequency: 431.0875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -83,15 +90,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru696,
-        name: DMR-UHF-RU696,
+        name: DMR-RU696,
         rxFrequency: 438.7,
         txFrequency: 431.1,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -99,15 +106,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru697,
-        name: DMR-UHF-RU697,
+        name: DMR-RU697,
         rxFrequency: 438.7125,
         txFrequency: 431.1125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -115,15 +122,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru698,
-        name: DMR-UHF-RU698,
+        name: DMR-RU698,
         rxFrequency: 438.725,
         txFrequency: 431.125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -131,15 +138,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru699,
-        name: DMR-UHF-RU699,
+        name: DMR-RU699,
         rxFrequency: 438.7375,
         txFrequency: 431.1375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -147,15 +154,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru700,
-        name: DMR-UHF-RU700,
+        name: DMR-RU700,
         rxFrequency: 438.75,
         txFrequency: 431.15,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -163,15 +170,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru701,
-        name: DMR-UHF-RU701,
+        name: DMR-RU701,
         rxFrequency: 438.7625,
         txFrequency: 431.1625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -179,15 +186,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru702,
-        name: DMR-UHF-RU702,
+        name: DMR-RU702,
         rxFrequency: 438.775,
         txFrequency: 431.175,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -195,15 +202,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru703,
-        name: DMR-UHF-RU703,
+        name: DMR-RU703,
         rxFrequency: 438.7875,
         txFrequency: 431.1875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -211,15 +218,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru704,
-        name: DMR-UHF-RU704,
+        name: DMR-RU704,
         rxFrequency: 438.8,
         txFrequency: 431.2,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -227,15 +234,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru705,
-        name: DMR-UHF-RU705,
+        name: DMR-RU705,
         rxFrequency: 438.8125,
         txFrequency: 431.2125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -243,15 +250,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru706,
-        name: DMR-UHF-RU706,
+        name: DMR-RU706,
         rxFrequency: 438.825,
         txFrequency: 431.225,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -259,15 +266,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru707,
-        name: DMR-UHF-RU707,
+        name: DMR-RU707,
         rxFrequency: 438.8375,
         txFrequency: 431.2375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -275,15 +282,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru708,
-        name: DMR-UHF-RU708,
+        name: DMR-RU708,
         rxFrequency: 438.85,
         txFrequency: 431.25,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -291,15 +298,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru709,
-        name: DMR-UHF-RU709,
+        name: DMR-RU709,
         rxFrequency: 438.8625,
         txFrequency: 431.2625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -307,15 +314,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru710,
-        name: DMR-UHF-RU710,
+        name: DMR-RU710,
         rxFrequency: 438.875,
         txFrequency: 431.275,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -323,15 +330,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru711,
-        name: DMR-UHF-RU711,
+        name: DMR-RU711,
         rxFrequency: 438.8875,
         txFrequency: 431.2875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -339,15 +346,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru712,
-        name: DMR-UHF-RU712,
+        name: DMR-RU712,
         rxFrequency: 438.9,
         txFrequency: 431.3,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -355,15 +362,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru713,
-        name: DMR-UHF-RU713,
+        name: DMR-RU713,
         rxFrequency: 438.9125,
         txFrequency: 431.3125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -371,15 +378,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru714,
-        name: DMR-UHF-RU714,
+        name: DMR-RU714,
         rxFrequency: 438.925,
         txFrequency: 431.325,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -387,15 +394,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru715,
-        name: DMR-UHF-RU715,
+        name: DMR-RU715,
         rxFrequency: 438.9375,
         txFrequency: 431.3375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -403,15 +410,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru716,
-        name: DMR-UHF-RU716,
+        name: DMR-RU716,
         rxFrequency: 438.95,
         txFrequency: 431.35,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -419,15 +426,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru717,
-        name: DMR-UHF-RU717,
+        name: DMR-RU717,
         rxFrequency: 438.9625,
         txFrequency: 431.3625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -435,15 +442,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru718,
-        name: DMR-UHF-RU718,
+        name: DMR-RU718,
         rxFrequency: 438.975,
         txFrequency: 431.375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -451,15 +458,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru719,
-        name: DMR-UHF-RU719,
+        name: DMR-RU719,
         rxFrequency: 438.9875,
         txFrequency: 431.3875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -467,15 +474,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru720,
-        name: DMR-UHF-RU720,
+        name: DMR-RU720,
         rxFrequency: 439.0,
         txFrequency: 431.4,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -483,15 +490,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru721,
-        name: DMR-UHF-RU721,
+        name: DMR-RU721,
         rxFrequency: 439.0125,
         txFrequency: 431.4125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -499,15 +506,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru722,
-        name: DMR-UHF-RU722,
+        name: DMR-RU722,
         rxFrequency: 439.025,
         txFrequency: 431.425,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -515,15 +522,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru723,
-        name: DMR-UHF-RU723,
+        name: DMR-RU723,
         rxFrequency: 439.0375,
         txFrequency: 431.4375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -531,15 +538,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru724,
-        name: DMR-UHF-RU724,
+        name: DMR-RU724,
         rxFrequency: 439.05,
         txFrequency: 431.45,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -547,15 +554,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru725,
-        name: DMR-UHF-RU725,
+        name: DMR-RU725,
         rxFrequency: 439.0625,
         txFrequency: 431.4625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -563,15 +570,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru726,
-        name: DMR-UHF-RU726,
+        name: DMR-RU726,
         rxFrequency: 439.075,
         txFrequency: 431.475,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -579,15 +586,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru727,
-        name: DMR-UHF-RU727,
+        name: DMR-RU727,
         rxFrequency: 439.0875,
         txFrequency: 431.4875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -595,15 +602,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru728,
-        name: DMR-UHF-RU728,
+        name: DMR-RU728,
         rxFrequency: 439.1,
         txFrequency: 431.5,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -611,15 +618,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru729,
-        name: DMR-UHF-RU729,
+        name: DMR-RU729,
         rxFrequency: 439.1125,
         txFrequency: 431.5125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -627,15 +634,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru730,
-        name: DMR-UHF-RU730,
+        name: DMR-RU730,
         rxFrequency: 439.125,
         txFrequency: 431.525,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -643,15 +650,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru731,
-        name: DMR-UHF-RU731,
+        name: DMR-RU731,
         rxFrequency: 439.1375,
         txFrequency: 431.5375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -659,15 +666,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru732,
-        name: DMR-UHF-RU732,
+        name: DMR-RU732,
         rxFrequency: 439.15,
         txFrequency: 431.55,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -675,15 +682,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru733,
-        name: DMR-UHF-RU733,
+        name: DMR-RU733,
         rxFrequency: 439.1625,
         txFrequency: 431.5625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -691,15 +698,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru734,
-        name: DMR-UHF-RU734,
+        name: DMR-RU734,
         rxFrequency: 439.175,
         txFrequency: 431.575,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -707,15 +714,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru735,
-        name: DMR-UHF-RU735,
+        name: DMR-RU735,
         rxFrequency: 439.1875,
         txFrequency: 431.5875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -723,15 +730,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru736,
-        name: DMR-UHF-RU736,
+        name: DMR-RU736,
         rxFrequency: 439.2,
         txFrequency: 431.6,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -739,15 +746,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru737,
-        name: DMR-UHF-RU737,
+        name: DMR-RU737,
         rxFrequency: 439.2125,
         txFrequency: 431.6125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -755,15 +762,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru738,
-        name: DMR-UHF-RU738,
+        name: DMR-RU738,
         rxFrequency: 439.225,
         txFrequency: 431.625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -771,15 +778,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru739,
-        name: DMR-UHF-RU739,
+        name: DMR-RU739,
         rxFrequency: 439.2375,
         txFrequency: 431.6375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -787,15 +794,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru740,
-        name: DMR-UHF-RU740,
+        name: DMR-RU740,
         rxFrequency: 439.25,
         txFrequency: 431.65,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -803,15 +810,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru741,
-        name: DMR-UHF-RU741,
+        name: DMR-RU741,
         rxFrequency: 439.2625,
         txFrequency: 431.6625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -819,15 +826,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru742,
-        name: DMR-UHF-RU742,
+        name: DMR-RU742,
         rxFrequency: 439.275,
         txFrequency: 431.675,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -835,15 +842,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru743,
-        name: DMR-UHF-RU743,
+        name: DMR-RU743,
         rxFrequency: 439.2875,
         txFrequency: 431.6875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -851,15 +858,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru744,
-        name: DMR-UHF-RU744,
+        name: DMR-RU744,
         rxFrequency: 439.3,
         txFrequency: 431.7,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -867,15 +874,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru745,
-        name: DMR-UHF-RU745,
+        name: DMR-RU745,
         rxFrequency: 439.3125,
         txFrequency: 431.7125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -883,15 +890,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru746,
-        name: DMR-UHF-RU746,
+        name: DMR-RU746,
         rxFrequency: 439.325,
         txFrequency: 431.725,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -899,15 +906,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru747,
-        name: DMR-UHF-RU747,
+        name: DMR-RU747,
         rxFrequency: 439.3375,
         txFrequency: 431.7375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -915,15 +922,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru748,
-        name: DMR-UHF-RU748,
+        name: DMR-RU748,
         rxFrequency: 439.35,
         txFrequency: 431.75,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -931,15 +938,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru749,
-        name: DMR-UHF-RU749,
+        name: DMR-RU749,
         rxFrequency: 439.3625,
         txFrequency: 431.7625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -947,15 +954,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru750,
-        name: DMR-UHF-RU750,
+        name: DMR-RU750,
         rxFrequency: 439.375,
         txFrequency: 431.775,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -963,15 +970,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru751,
-        name: DMR-UHF-RU751,
+        name: DMR-RU751,
         rxFrequency: 439.3875,
         txFrequency: 431.7875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -979,15 +986,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru752,
-        name: DMR-UHF-RU752,
+        name: DMR-RU752,
         rxFrequency: 439.4,
         txFrequency: 431.8,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -995,15 +1002,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru753,
-        name: DMR-UHF-RU753,
+        name: DMR-RU753,
         rxFrequency: 439.4125,
         txFrequency: 431.8125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1011,15 +1018,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru754,
-        name: DMR-UHF-RU754,
+        name: DMR-RU754,
         rxFrequency: 439.425,
         txFrequency: 431.825,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1027,15 +1034,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru755,
-        name: DMR-UHF-RU755,
+        name: DMR-RU755,
         rxFrequency: 439.4375,
         txFrequency: 431.8375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1043,15 +1050,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru756,
-        name: DMR-UHF-RU756,
+        name: DMR-RU756,
         rxFrequency: 439.45,
         txFrequency: 431.85,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1059,15 +1066,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru757,
-        name: DMR-UHF-RU757,
+        name: DMR-RU757,
         rxFrequency: 439.4625,
         txFrequency: 431.8625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1075,15 +1082,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru758,
-        name: DMR-UHF-RU758,
+        name: DMR-RU758,
         rxFrequency: 439.475,
         txFrequency: 431.875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1091,15 +1098,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru759,
-        name: DMR-UHF-RU759,
+        name: DMR-RU759,
         rxFrequency: 439.4875,
         txFrequency: 431.8875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1107,15 +1114,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru760,
-        name: DMR-UHF-RU760,
+        name: DMR-RU760,
         rxFrequency: 439.5,
         txFrequency: 431.9,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1123,15 +1130,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru761,
-        name: DMR-UHF-RU761,
+        name: DMR-RU761,
         rxFrequency: 439.5125,
         txFrequency: 431.9125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1139,15 +1146,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru762,
-        name: DMR-UHF-RU762,
+        name: DMR-RU762,
         rxFrequency: 439.525,
         txFrequency: 431.925,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1155,15 +1162,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru763,
-        name: DMR-UHF-RU763,
+        name: DMR-RU763,
         rxFrequency: 439.5375,
         txFrequency: 431.9375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1171,15 +1178,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru764,
-        name: DMR-UHF-RU764,
+        name: DMR-RU764,
         rxFrequency: 439.55,
         txFrequency: 431.95,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1187,15 +1194,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru765,
-        name: DMR-UHF-RU765,
+        name: DMR-RU765,
         rxFrequency: 439.5625,
         txFrequency: 431.9625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1203,15 +1210,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru766,
-        name: DMR-UHF-RU766,
+        name: DMR-RU766,
         rxFrequency: 439.575,
         txFrequency: 431.975,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1219,15 +1226,15 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
   - digital:
       {
         id: uhf_dmr_ru767,
-        name: DMR-UHF-RU767,
+        name: DMR-RU767,
         rxFrequency: 439.5875,
         txFrequency: 431.9875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -1235,7 +1242,7 @@ channels:
         colorCode: 1,
         timeSlot: TS1,
         groupList: uhf_dmr_76_groups,
-        contact: tg99,
+        contact: tg26270,
       }
 
 zones:

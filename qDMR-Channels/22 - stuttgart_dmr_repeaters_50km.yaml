@@ -1,9 +1,11 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
-# Digital DMR repeater channels within approximately 50 km of Stuttgart centre.
+# Digital DMR repeater channels in the Stuttgart area (about 50 km around the
+# centre).
 # Stuttgart centre reference: 48.7758 N, 9.1829 E.
 # Entries use the repeater output frequency for RX and input frequency for TX.
-# Frequencies and status should be checked against the repeater operator.
+# Channels follow the DM-32UV codeplug of 16 December 2026. Frequencies,
+# colour codes and status should be checked against the repeater operator.
 # Sources:
 # https://brandmeister.network/
 # https://www.repeaterbook.com/
@@ -15,11 +17,17 @@ settings:
     groupCallMatch: true
 
 contacts:
+  - dmr: {id: tg1, name: Local, type: GroupCall, number: 1}
+  - dmr: {id: tg8, name: Regional, type: GroupCall, number: 8}
+  - dmr: {id: tg91, name: Worldwide, type: GroupCall, number: 91}
+  - dmr: {id: tg92, name: Europe, type: GroupCall, number: 92}
   - dmr: {id: tg262, name: Germany, type: GroupCall, number: 262}
-  - dmr: {id: tg26270, name: Stuttgart Regional, type: GroupCall, number: 26270}
+  - dmr: {id: tg2627, name: Baden-Wurtt/erg, type: GroupCall, number: 2627}
+  - dmr: {id: tg26270, name: Stuttgart, type: GroupCall, number: 26270}
+  - dmr: {id: tg263, name: Multimode DL, type: GroupCall, number: 263}
 
 groupLists:
-  - {id: stuttgart_dmr_groups, name: Stuttgart DMR, contacts: [tg262, tg26270]}
+  - {id: stuttgart_dmr_groups, name: Stuttgart DMR, contacts: [tg1, tg8, tg91, tg92, tg262, tg2627, tg26270, tg263]}
 
 channels:
   - digital:
@@ -27,35 +35,7 @@ channels:
       name: DMR-DB0ST
       rxFrequency: 439.1875
       txFrequency: 431.5875
-      power: Low
-      timeout: 0
-      rxOnly: false
-      vox: 0
-      admit: Free
-      colorCode: 1
-      timeSlot: TS2
-      groupList: stuttgart_dmr_groups
-      contact: tg26270
-  - digital:
-      id: dmr_db0tst
-      name: DMR-DB0TST
-      rxFrequency: 144.875
-      txFrequency: 144.875
-      power: Low
-      timeout: 0
-      rxOnly: false
-      vox: 0
-      admit: Free
-      colorCode: 1
-      timeSlot: TS2
-      groupList: stuttgart_dmr_groups
-      contact: tg26270
-  - digital:
-      id: dmr_db0bp
-      name: DMR-DB0BP
-      rxFrequency: 438.925
-      txFrequency: 431.325
-      power: Low
+      power: Max
       timeout: 0
       rxOnly: false
       vox: 0
@@ -69,7 +49,7 @@ channels:
       name: DMR-DB0LBG
       rxFrequency: 438.3375
       txFrequency: 430.7375
-      power: Low
+      power: Max
       timeout: 0
       rxOnly: false
       vox: 0
@@ -79,11 +59,39 @@ channels:
       groupList: stuttgart_dmr_groups
       contact: tg26270
   - digital:
-      id: dmr_db0rob
-      name: DMR-DB0ROB
-      rxFrequency: 438.225
-      txFrequency: 430.625
-      power: Low
+      id: dmr_db0tst_vhf
+      name: DMR-DB0TST-VHF
+      rxFrequency: 144.875
+      txFrequency: 144.875
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0tst_uhf
+      name: DMR-DB0TST-UHF
+      rxFrequency: 438.5
+      txFrequency: 430.9
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0bp
+      name: DMR-DB0BP
+      rxFrequency: 438.925
+      txFrequency: 431.325
+      power: Max
       timeout: 0
       rxOnly: false
       vox: 0
@@ -97,21 +105,7 @@ channels:
       name: DMR-DB0RBB
       rxFrequency: 439.9125
       txFrequency: 430.5125
-      power: Low
-      timeout: 0
-      rxOnly: false
-      vox: 0
-      admit: Free
-      colorCode: 1
-      timeSlot: TS2
-      groupList: stuttgart_dmr_groups
-      contact: tg26270
-  - digital:
-      id: dmr_db0arh
-      name: DMR-DB0ARH
-      rxFrequency: 439.85
-      txFrequency: 430.45
-      power: Low
+      power: Max
       timeout: 0
       rxOnly: false
       vox: 0
@@ -125,7 +119,175 @@ channels:
       name: DMR-DB0HZG
       rxFrequency: 438.5875
       txFrequency: 430.9875
-      power: Low
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0nzz
+      name: DMR-DB0NZZ
+      rxFrequency: 438.4
+      txFrequency: 430.8
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0gk
+      name: DMR-DB0GK
+      rxFrequency: 438.3625
+      txFrequency: 430.7625
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0arh
+      name: DMR-DB0ARH
+      rxFrequency: 439.85
+      txFrequency: 430.45
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0sdo
+      name: DMR-DB0SDO
+      rxFrequency: 439.95
+      txFrequency: 430.55
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_do0sg
+      name: DMR-DO0SG
+      rxFrequency: 430.3875
+      txFrequency: 430.3875
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0fms
+      name: DMR-DB0FMS
+      rxFrequency: 439.3375
+      txFrequency: 431.7375
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0her
+      name: DMR-DB0HER
+      rxFrequency: 438.325
+      txFrequency: 430.725
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0saq
+      name: DMR-DB0SAQ
+      rxFrequency: 438.3
+      txFrequency: 430.7
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0hm
+      name: DMR-DB0HM
+      rxFrequency: 439.95
+      txFrequency: 430.55
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0uhf
+      name: DMR-DB0UHF
+      rxFrequency: 438.6
+      txFrequency: 431.0
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0wtl
+      name: DMR-DB0WTL
+      rxFrequency: 439.2125
+      txFrequency: 431.6125
+      power: Max
+      timeout: 0
+      rxOnly: false
+      vox: 0
+      admit: Free
+      colorCode: 1
+      timeSlot: TS2
+      groupList: stuttgart_dmr_groups
+      contact: tg26270
+  - digital:
+      id: dmr_db0rob
+      name: DMR-DB0ROB
+      rxFrequency: 438.225
+      txFrequency: 430.625
+      power: Max
       timeout: 0
       rxOnly: false
       vox: 0
@@ -138,5 +300,5 @@ channels:
 zones:
   - id: zone_stuttgart_dmr_50km
     name: STR-DMR-REPEATERS
-    A: [dmr_db0st, dmr_db0tst, dmr_db0bp, dmr_db0lbg, dmr_db0rob, dmr_db0rbb, dmr_db0arh, dmr_db0hzg]
+    A: [dmr_db0st, dmr_db0lbg, dmr_db0tst_vhf, dmr_db0tst_uhf, dmr_db0bp, dmr_db0rbb, dmr_db0hzg, dmr_db0nzz, dmr_db0gk, dmr_db0arh, dmr_db0sdo, dmr_do0sg, dmr_db0fms, dmr_db0her, dmr_db0saq, dmr_db0hm, dmr_db0uhf, dmr_db0wtl, dmr_db0rob]
     B: []

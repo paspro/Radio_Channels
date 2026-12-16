@@ -17,10 +17,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u272,
-        name: FM-UHF-U272,
+        name: FM-U272,
         rxFrequency: 433.4,
         txFrequency: 433.4,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -30,10 +30,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u273,
-        name: FM-UHF-U273,
+        name: FM-U273,
         rxFrequency: 433.4125,
         txFrequency: 433.4125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -43,10 +43,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u274,
-        name: FM-UHF-U274,
+        name: FM-U274,
         rxFrequency: 433.425,
         txFrequency: 433.425,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -56,10 +56,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u275,
-        name: FM-UHF-U275,
+        name: FM-U275,
         rxFrequency: 433.4375,
         txFrequency: 433.4375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -69,10 +69,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u276,
-        name: FM-UHF-U276,
+        name: FM-U276,
         rxFrequency: 433.45,
         txFrequency: 433.45,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -82,10 +82,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u277,
-        name: FM-UHF-U277,
+        name: FM-U277,
         rxFrequency: 433.4625,
         txFrequency: 433.4625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -95,10 +95,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u278,
-        name: FM-UHF-U278,
+        name: FM-U278,
         rxFrequency: 433.475,
         txFrequency: 433.475,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -108,10 +108,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u279,
-        name: FM-UHF-U279,
+        name: FM-U279,
         rxFrequency: 433.4875,
         txFrequency: 433.4875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -121,10 +121,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u280,
-        name: FM-UHF-U280,
+        name: FM-U280,
         rxFrequency: 433.5,
         txFrequency: 433.5,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -134,10 +134,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u281,
-        name: FM-UHF-U281,
+        name: FM-U281,
         rxFrequency: 433.5125,
         txFrequency: 433.5125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -147,10 +147,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u282,
-        name: FM-UHF-U282,
+        name: FM-U282,
         rxFrequency: 433.525,
         txFrequency: 433.525,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -160,10 +160,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u283,
-        name: FM-UHF-U283,
+        name: FM-U283,
         rxFrequency: 433.5375,
         txFrequency: 433.5375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -173,10 +173,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u284,
-        name: FM-UHF-U284,
+        name: FM-U284,
         rxFrequency: 433.55,
         txFrequency: 433.55,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -186,10 +186,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u285,
-        name: FM-UHF-U285,
+        name: FM-U285,
         rxFrequency: 433.5625,
         txFrequency: 433.5625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -199,10 +199,10 @@ channels:
   - analog:
       {
         id: uhf_fm_u286,
-        name: FM-UHF-U286,
+        name: FM-U286,
         rxFrequency: 433.575,
         txFrequency: 433.575,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,

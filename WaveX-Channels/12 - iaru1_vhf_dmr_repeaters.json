@@ -31,7 +31,7 @@
  ],
  "records": [
   {
-   "name": "DMR-VHF-RV46",
+   "name": "DMR-RV46",
    "rx": 145575000,
    "tx": 144975000,
    "mode": 1,
@@ -40,7 +40,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -49,7 +49,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV47",
+   "name": "DMR-RV47",
    "rx": 145587500,
    "tx": 144987500,
    "mode": 1,
@@ -58,7 +58,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -67,7 +67,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV48",
+   "name": "DMR-RV48",
    "rx": 145600000,
    "tx": 145000000,
    "mode": 1,
@@ -76,7 +76,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -85,7 +85,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV49",
+   "name": "DMR-RV49",
    "rx": 145612500,
    "tx": 145012500,
    "mode": 1,
@@ -94,7 +94,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -103,7 +103,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV50",
+   "name": "DMR-RV50",
    "rx": 145625000,
    "tx": 145025000,
    "mode": 1,
@@ -112,7 +112,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -121,7 +121,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV51",
+   "name": "DMR-RV51",
    "rx": 145637500,
    "tx": 145037500,
    "mode": 1,
@@ -130,7 +130,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -139,7 +139,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV52",
+   "name": "DMR-RV52",
    "rx": 145650000,
    "tx": 145050000,
    "mode": 1,
@@ -148,7 +148,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -157,7 +157,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV53",
+   "name": "DMR-RV53",
    "rx": 145662500,
    "tx": 145062500,
    "mode": 1,
@@ -166,7 +166,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -175,7 +175,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV54",
+   "name": "DMR-RV54",
    "rx": 145675000,
    "tx": 145075000,
    "mode": 1,
@@ -184,7 +184,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -193,7 +193,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV55",
+   "name": "DMR-RV55",
    "rx": 145687500,
    "tx": 145087500,
    "mode": 1,
@@ -202,7 +202,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -211,7 +211,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV56",
+   "name": "DMR-RV56",
    "rx": 145700000,
    "tx": 145100000,
    "mode": 1,
@@ -220,7 +220,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -229,7 +229,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV57",
+   "name": "DMR-RV57",
    "rx": 145712500,
    "tx": 145112500,
    "mode": 1,
@@ -238,7 +238,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -247,7 +247,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV58",
+   "name": "DMR-RV58",
    "rx": 145725000,
    "tx": 145125000,
    "mode": 1,
@@ -256,7 +256,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -265,7 +265,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV59",
+   "name": "DMR-RV59",
    "rx": 145737500,
    "tx": 145137500,
    "mode": 1,
@@ -274,7 +274,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -283,7 +283,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV60",
+   "name": "DMR-RV60",
    "rx": 145750000,
    "tx": 145150000,
    "mode": 1,
@@ -292,7 +292,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -301,7 +301,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV61",
+   "name": "DMR-RV61",
    "rx": 145762500,
    "tx": 145162500,
    "mode": 1,
@@ -310,7 +310,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -319,7 +319,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV62",
+   "name": "DMR-RV62",
    "rx": 145775000,
    "tx": 145175000,
    "mode": 1,
@@ -328,7 +328,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -337,7 +337,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-RV63",
+   "name": "DMR-RV63",
    "rx": 145787500,
    "tx": 145187500,
    "mode": 1,
@@ -346,7 +346,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,

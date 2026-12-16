@@ -43,9 +43,9 @@
  ],
  "records": [
   {
-   "name": "DMR-VHF-V16",
+   "name": "DMR-V16",
    "rx": 145200000,
-   "tx": 0,
+   "tx": 145200000,
    "mode": 1,
    "wide": false,
    "rxTone": 0,
@@ -61,7 +61,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V17",
+   "name": "DMR-V17",
    "rx": 145212500,
    "tx": 145212500,
    "mode": 1,
@@ -79,7 +79,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V18",
+   "name": "DMR-V18",
    "rx": 145225000,
    "tx": 145225000,
    "mode": 1,
@@ -97,7 +97,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V19",
+   "name": "DMR-V19",
    "rx": 145237500,
    "tx": 145237500,
    "mode": 1,
@@ -115,7 +115,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V20",
+   "name": "DMR-V20",
    "rx": 145250000,
    "tx": 145250000,
    "mode": 1,
@@ -133,7 +133,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V21",
+   "name": "DMR-V21",
    "rx": 145262500,
    "tx": 145262500,
    "mode": 1,
@@ -151,7 +151,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V22",
+   "name": "DMR-V22",
    "rx": 145275000,
    "tx": 145275000,
    "mode": 1,
@@ -169,7 +169,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V23",
+   "name": "DMR-V23",
    "rx": 145287500,
    "tx": 145287500,
    "mode": 1,
@@ -187,7 +187,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V24",
+   "name": "DMR-V24",
    "rx": 145300000,
    "tx": 145300000,
    "mode": 1,
@@ -205,7 +205,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V25",
+   "name": "DMR-V25",
    "rx": 145312500,
    "tx": 145312500,
    "mode": 1,
@@ -223,7 +223,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V26",
+   "name": "DMR-V26",
    "rx": 145325000,
    "tx": 145325000,
    "mode": 1,
@@ -241,7 +241,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V27",
+   "name": "DMR-V27",
    "rx": 145337500,
    "tx": 145337500,
    "mode": 1,
@@ -259,7 +259,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V28",
+   "name": "DMR-V28",
    "rx": 145350000,
    "tx": 145350000,
    "mode": 1,
@@ -277,7 +277,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V29",
+   "name": "DMR-V29",
    "rx": 145362500,
    "tx": 145362500,
    "mode": 1,
@@ -295,7 +295,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V30",
+   "name": "DMR-V30",
    "rx": 145375000,
    "tx": 145375000,
    "mode": 1,
@@ -313,7 +313,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V31",
+   "name": "DMR-V31",
    "rx": 145387500,
    "tx": 145387500,
    "mode": 1,
@@ -331,7 +331,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V32",
+   "name": "DMR-V32",
    "rx": 145400000,
    "tx": 145400000,
    "mode": 1,
@@ -349,7 +349,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V33",
+   "name": "DMR-V33",
    "rx": 145412500,
    "tx": 145412500,
    "mode": 1,
@@ -367,7 +367,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V34",
+   "name": "DMR-V34",
    "rx": 145425000,
    "tx": 145425000,
    "mode": 1,
@@ -385,7 +385,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V35",
+   "name": "DMR-V35",
    "rx": 145437500,
    "tx": 145437500,
    "mode": 1,
@@ -403,7 +403,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V36",
+   "name": "DMR-V36",
    "rx": 145450000,
    "tx": 145450000,
    "mode": 1,
@@ -421,7 +421,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V37",
+   "name": "DMR-V37",
    "rx": 145462500,
    "tx": 145462500,
    "mode": 1,
@@ -439,7 +439,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V38",
+   "name": "DMR-V38",
    "rx": 145475000,
    "tx": 145475000,
    "mode": 1,
@@ -457,7 +457,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V39",
+   "name": "DMR-V39",
    "rx": 145487500,
    "tx": 145487500,
    "mode": 1,
@@ -475,7 +475,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V40",
+   "name": "DMR-V40",
    "rx": 145500000,
    "tx": 145500000,
    "mode": 1,
@@ -493,7 +493,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V41",
+   "name": "DMR-V41",
    "rx": 145512500,
    "tx": 145512500,
    "mode": 1,
@@ -511,7 +511,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V42",
+   "name": "DMR-V42",
    "rx": 145525000,
    "tx": 145525000,
    "mode": 1,
@@ -529,7 +529,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V43",
+   "name": "DMR-V43",
    "rx": 145537500,
    "tx": 145537500,
    "mode": 1,
@@ -547,7 +547,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V44",
+   "name": "DMR-V44",
    "rx": 145550000,
    "tx": 145550000,
    "mode": 1,
@@ -565,7 +565,7 @@
    "x": null
   },
   {
-   "name": "DMR-VHF-V45",
+   "name": "DMR-V45",
    "rx": 145562500,
    "tx": 145562500,
    "mode": 1,

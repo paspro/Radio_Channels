@@ -25,12 +25,17 @@ YAML files, as CSV files for the AnyTone AT-D890UV CPS:
   CPS's AM Air format, and the Stuttgart broadcast list
   (`09 - FM-STUTTGART.CSV`) uses its FM radio format.
 
-The CSV files follow the radio's 16-character name limit, so a few names are
-shorter than in the YAML files. Channels that are receive-only in the YAML
-files, such as the marine channels, have `PTT Prohibit` set; the AM Air and FM
-radio lists are receive-only by design. DMR talk groups and receive
-group lists are not part of these files; create them in the CPS before
-importing digital channels. The CSV files have not yet been tested in the CPS.
+Channel names fit the radio's 16-character limit and match the YAML files.
+Channels that are receive-only in the YAML files, such as the marine channels,
+have `PTT Prohibit` set; the AM Air and FM radio lists are receive-only by
+design. The YAML power levels map to the CPS as Min and Low to `Low`, Mid to
+`Mid`, and High and Max to `High`. CTCSS/DCS tones are set on the Stuttgart FM
+repeaters, with `CTCSS/DCS` squelch where a receive tone is used. DMR talk
+groups and receive group lists are not part of these files; create them in the
+CPS before importing digital channels. The digital channels use the
+`DMR-Simplex` (99) and `Stuttgart` (26270) talk groups and the `DMR-SIMPLEX`
+and `Stuttgart DMR` receive group lists. The CSV files have not yet been
+tested in the CPS.
 
 Always check the applicable national and local band plans and licensing
 requirements before programming or transmitting. A channel definition is not
@@ -48,8 +53,12 @@ false. These files have not yet been loaded into the channel manager.
 
 Channel records follow the firmware's channel layout. `rx` and `tx` are
 in hertz, and `tx` 0 means receive only. `mode` is 0 FM, 1 DMR, 5 dPMR or
-6 YSF. `wide` is false (narrow) for every channel. No channel uses tones,
-so `rxTone` and `txTone` are 0. DMR channels set `tg`, `cc`, `ts` and group
+6 YSF. `wide` is true for the 25 kHz channels (the APRS channels and some
+Stuttgart FM repeaters) and false for narrow ones. `rxTone` and `txTone` are
+0: the CTCSS/DCS tones of the Stuttgart FM repeaters (WaveX file 18) are in the
+qDMR and AnyTone files but not here, because the channel manager's tone
+encoding is not documented. Set them in the channel manager before using
+those repeaters. DMR channels set `tg`, `cc`, `ts` and group
 call; other modes keep `cc` 1, `ts` 1, `tg` 0 and group call as placeholder
 values. `power` is 1, `sq` 0 (the radio's squelch), `rxg` 0 (no receive talk
 group list) and `skip` false. Frequencies keep their exact hertz value, so the
@@ -76,9 +85,7 @@ Receive-only channels use `tx` 0; their original TX frequencies remain in the
 YAML. DMR channels retain their transmit contact, colour code and time slot,
 but not receive group lists or group-call matching. Hardware tuning accuracy
 at the six-decimal digital Freenet (04) frequencies has not been verified.
-The APRS list supplies frequencies only, not APRS configuration. The 10 m
-and 6 m channels in WaveX file 18 are outside the DM-32UV's normal transmit
-bands; reception on those frequencies is not verified. Check equipment
+The APRS list supplies frequencies only, not APRS configuration. Check equipment
 requirements and permitted use for Freenet, LPD and marine channels before
 operating.
 

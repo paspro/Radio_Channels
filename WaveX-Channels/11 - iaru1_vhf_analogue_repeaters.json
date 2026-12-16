@@ -31,7 +31,7 @@
  ],
  "records": [
   {
-   "name": "FM-VHF-RV46",
+   "name": "FM-RV46",
    "rx": 145575000,
    "tx": 144975000,
    "mode": 0,
@@ -49,7 +49,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV47",
+   "name": "FM-RV47",
    "rx": 145587500,
    "tx": 144987500,
    "mode": 0,
@@ -67,7 +67,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV48",
+   "name": "FM-RV48",
    "rx": 145600000,
    "tx": 145000000,
    "mode": 0,
@@ -85,7 +85,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV49",
+   "name": "FM-RV49",
    "rx": 145612500,
    "tx": 145012500,
    "mode": 0,
@@ -103,7 +103,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV50",
+   "name": "FM-RV50",
    "rx": 145625000,
    "tx": 145025000,
    "mode": 0,
@@ -121,7 +121,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV51",
+   "name": "FM-RV51",
    "rx": 145637500,
    "tx": 145037500,
    "mode": 0,
@@ -139,7 +139,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV52",
+   "name": "FM-RV52",
    "rx": 145650000,
    "tx": 145050000,
    "mode": 0,
@@ -157,7 +157,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV53",
+   "name": "FM-RV53",
    "rx": 145662500,
    "tx": 145062500,
    "mode": 0,
@@ -175,7 +175,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV54",
+   "name": "FM-RV54",
    "rx": 145675000,
    "tx": 145075000,
    "mode": 0,
@@ -193,7 +193,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV55",
+   "name": "FM-RV55",
    "rx": 145687500,
    "tx": 145087500,
    "mode": 0,
@@ -211,7 +211,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV56",
+   "name": "FM-RV56",
    "rx": 145700000,
    "tx": 145100000,
    "mode": 0,
@@ -229,7 +229,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV57",
+   "name": "FM-RV57",
    "rx": 145712500,
    "tx": 145112500,
    "mode": 0,
@@ -247,7 +247,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV58",
+   "name": "FM-RV58",
    "rx": 145725000,
    "tx": 145125000,
    "mode": 0,
@@ -265,7 +265,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV59",
+   "name": "FM-RV59",
    "rx": 145737500,
    "tx": 145137500,
    "mode": 0,
@@ -283,7 +283,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV60",
+   "name": "FM-RV60",
    "rx": 145750000,
    "tx": 145150000,
    "mode": 0,
@@ -301,7 +301,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV61",
+   "name": "FM-RV61",
    "rx": 145762500,
    "tx": 145162500,
    "mode": 0,
@@ -319,7 +319,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV62",
+   "name": "FM-RV62",
    "rx": 145775000,
    "tx": 145175000,
    "mode": 0,
@@ -337,7 +337,7 @@
    "x": null
   },
   {
-   "name": "FM-VHF-RV63",
+   "name": "FM-RV63",
    "rx": 145787500,
    "tx": 145187500,
    "mode": 0,

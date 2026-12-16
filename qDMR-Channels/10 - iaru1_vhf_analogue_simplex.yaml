@@ -6,7 +6,8 @@
 # Amateur-radio transmission requires the appropriate licence; national rules
 # and local channel usage apply. These are analog FM channels, not DMR.
 # V16 (145.200 MHz) is designated for space communications in the IARU plan;
-# it is included receive-only rather than as an ordinary terrestrial channel.
+# it is transmit-enabled here, so keep terrestrial use off it where the band
+# plan reserves it.
 # V19, V23 and V27 are FM Internet voice gateway frequencies; V30 is a digital
 # voice calling frequency. V40 is the FM calling channel.
 settings:
@@ -16,12 +17,12 @@ channels:
   - analog:
       {
         id: vhf_fm_v16,
-        name: FM-VHF-V16,
+        name: FM-V16,
         rxFrequency: 145.2,
         txFrequency: 145.2,
-        power: Low,
+        power: Max,
         timeout: 0,
-        rxOnly: true,
+        rxOnly: false,
         vox: 0,
         admit: Free,
         bandwidth: Narrow,
@@ -29,10 +30,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v17,
-        name: FM-VHF-V17,
+        name: FM-V17,
         rxFrequency: 145.2125,
         txFrequency: 145.2125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -42,10 +43,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v18,
-        name: FM-VHF-V18,
+        name: FM-V18,
         rxFrequency: 145.225,
         txFrequency: 145.225,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -55,10 +56,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v19,
-        name: FM-VHF-V19,
+        name: FM-V19,
         rxFrequency: 145.2375,
         txFrequency: 145.2375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -68,10 +69,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v20,
-        name: FM-VHF-V20,
+        name: FM-V20,
         rxFrequency: 145.25,
         txFrequency: 145.25,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -81,10 +82,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v21,
-        name: FM-VHF-V21,
+        name: FM-V21,
         rxFrequency: 145.2625,
         txFrequency: 145.2625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -94,10 +95,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v22,
-        name: FM-VHF-V22,
+        name: FM-V22,
         rxFrequency: 145.275,
         txFrequency: 145.275,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -107,10 +108,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v23,
-        name: FM-VHF-V23,
+        name: FM-V23,
         rxFrequency: 145.2875,
         txFrequency: 145.2875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -120,10 +121,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v24,
-        name: FM-VHF-V24,
+        name: FM-V24,
         rxFrequency: 145.3,
         txFrequency: 145.3,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -133,10 +134,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v25,
-        name: FM-VHF-V25,
+        name: FM-V25,
         rxFrequency: 145.3125,
         txFrequency: 145.3125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -146,10 +147,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v26,
-        name: FM-VHF-V26,
+        name: FM-V26,
         rxFrequency: 145.325,
         txFrequency: 145.325,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -159,10 +160,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v27,
-        name: FM-VHF-V27,
+        name: FM-V27,
         rxFrequency: 145.3375,
         txFrequency: 145.3375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -172,10 +173,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v28,
-        name: FM-VHF-V28,
+        name: FM-V28,
         rxFrequency: 145.35,
         txFrequency: 145.35,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -185,10 +186,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v29,
-        name: FM-VHF-V29,
+        name: FM-V29,
         rxFrequency: 145.3625,
         txFrequency: 145.3625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -198,10 +199,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v30,
-        name: FM-VHF-V30,
+        name: FM-V30,
         rxFrequency: 145.375,
         txFrequency: 145.375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -211,10 +212,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v31,
-        name: FM-VHF-V31,
+        name: FM-V31,
         rxFrequency: 145.3875,
         txFrequency: 145.3875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -224,10 +225,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v32,
-        name: FM-VHF-V32,
+        name: FM-V32,
         rxFrequency: 145.4,
         txFrequency: 145.4,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -237,10 +238,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v33,
-        name: FM-VHF-V33,
+        name: FM-V33,
         rxFrequency: 145.4125,
         txFrequency: 145.4125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -250,10 +251,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v34,
-        name: FM-VHF-V34,
+        name: FM-V34,
         rxFrequency: 145.425,
         txFrequency: 145.425,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -263,10 +264,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v35,
-        name: FM-VHF-V35,
+        name: FM-V35,
         rxFrequency: 145.4375,
         txFrequency: 145.4375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -276,10 +277,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v36,
-        name: FM-VHF-V36,
+        name: FM-V36,
         rxFrequency: 145.45,
         txFrequency: 145.45,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -289,10 +290,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v37,
-        name: FM-VHF-V37,
+        name: FM-V37,
         rxFrequency: 145.4625,
         txFrequency: 145.4625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -302,10 +303,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v38,
-        name: FM-VHF-V38,
+        name: FM-V38,
         rxFrequency: 145.475,
         txFrequency: 145.475,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -315,10 +316,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v39,
-        name: FM-VHF-V39,
+        name: FM-V39,
         rxFrequency: 145.4875,
         txFrequency: 145.4875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -328,10 +329,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v40,
-        name: FM-VHF-V40,
+        name: FM-V40,
         rxFrequency: 145.5,
         txFrequency: 145.5,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -341,10 +342,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v41,
-        name: FM-VHF-V41,
+        name: FM-V41,
         rxFrequency: 145.5125,
         txFrequency: 145.5125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -354,10 +355,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v42,
-        name: FM-VHF-V42,
+        name: FM-V42,
         rxFrequency: 145.525,
         txFrequency: 145.525,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -367,10 +368,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v43,
-        name: FM-VHF-V43,
+        name: FM-V43,
         rxFrequency: 145.5375,
         txFrequency: 145.5375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -380,10 +381,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v44,
-        name: FM-VHF-V44,
+        name: FM-V44,
         rxFrequency: 145.55,
         txFrequency: 145.55,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -393,10 +394,10 @@ channels:
   - analog:
       {
         id: vhf_fm_v45,
-        name: FM-VHF-V45,
+        name: FM-V45,
         rxFrequency: 145.5625,
         txFrequency: 145.5625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,

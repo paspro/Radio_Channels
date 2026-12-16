@@ -10,7 +10,7 @@ contacts:
   - dmr: {id: tg99, name: DMR-Simplex, type: GroupCall, number: 99}
 
 groupLists:
-  - {id: freenet_group, name: FREENET, contacts: [tg99]}
+  - {id: freenet_group, name: DMR-SIMPLEX, contacts: [tg99]}
 
 channels:
   - digital:

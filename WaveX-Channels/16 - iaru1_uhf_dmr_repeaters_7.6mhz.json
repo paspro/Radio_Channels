@@ -89,7 +89,7 @@
  ],
  "records": [
   {
-   "name": "DMR-UHF-RU692",
+   "name": "DMR-RU692",
    "rx": 438650000,
    "tx": 431050000,
    "mode": 1,
@@ -98,7 +98,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -107,7 +107,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU693",
+   "name": "DMR-RU693",
    "rx": 438662500,
    "tx": 431062500,
    "mode": 1,
@@ -116,7 +116,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -125,7 +125,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU694",
+   "name": "DMR-RU694",
    "rx": 438675000,
    "tx": 431075000,
    "mode": 1,
@@ -134,7 +134,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -143,7 +143,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU695",
+   "name": "DMR-RU695",
    "rx": 438687500,
    "tx": 431087500,
    "mode": 1,
@@ -152,7 +152,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -161,7 +161,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU696",
+   "name": "DMR-RU696",
    "rx": 438700000,
    "tx": 431100000,
    "mode": 1,
@@ -170,7 +170,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -179,7 +179,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU697",
+   "name": "DMR-RU697",
    "rx": 438712500,
    "tx": 431112500,
    "mode": 1,
@@ -188,7 +188,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -197,7 +197,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU698",
+   "name": "DMR-RU698",
    "rx": 438725000,
    "tx": 431125000,
    "mode": 1,
@@ -206,7 +206,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -215,7 +215,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU699",
+   "name": "DMR-RU699",
    "rx": 438737500,
    "tx": 431137500,
    "mode": 1,
@@ -224,7 +224,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -233,7 +233,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU700",
+   "name": "DMR-RU700",
    "rx": 438750000,
    "tx": 431150000,
    "mode": 1,
@@ -242,7 +242,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -251,7 +251,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU701",
+   "name": "DMR-RU701",
    "rx": 438762500,
    "tx": 431162500,
    "mode": 1,
@@ -260,7 +260,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -269,7 +269,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU702",
+   "name": "DMR-RU702",
    "rx": 438775000,
    "tx": 431175000,
    "mode": 1,
@@ -278,7 +278,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -287,7 +287,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU703",
+   "name": "DMR-RU703",
    "rx": 438787500,
    "tx": 431187500,
    "mode": 1,
@@ -296,7 +296,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -305,7 +305,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU704",
+   "name": "DMR-RU704",
    "rx": 438800000,
    "tx": 431200000,
    "mode": 1,
@@ -314,7 +314,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -323,7 +323,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU705",
+   "name": "DMR-RU705",
    "rx": 438812500,
    "tx": 431212500,
    "mode": 1,
@@ -332,7 +332,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -341,7 +341,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU706",
+   "name": "DMR-RU706",
    "rx": 438825000,
    "tx": 431225000,
    "mode": 1,
@@ -350,7 +350,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -359,7 +359,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU707",
+   "name": "DMR-RU707",
    "rx": 438837500,
    "tx": 431237500,
    "mode": 1,
@@ -368,7 +368,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -377,7 +377,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU708",
+   "name": "DMR-RU708",
    "rx": 438850000,
    "tx": 431250000,
    "mode": 1,
@@ -386,7 +386,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -395,7 +395,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU709",
+   "name": "DMR-RU709",
    "rx": 438862500,
    "tx": 431262500,
    "mode": 1,
@@ -404,7 +404,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -413,7 +413,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU710",
+   "name": "DMR-RU710",
    "rx": 438875000,
    "tx": 431275000,
    "mode": 1,
@@ -422,7 +422,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -431,7 +431,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU711",
+   "name": "DMR-RU711",
    "rx": 438887500,
    "tx": 431287500,
    "mode": 1,
@@ -440,7 +440,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -449,7 +449,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU712",
+   "name": "DMR-RU712",
    "rx": 438900000,
    "tx": 431300000,
    "mode": 1,
@@ -458,7 +458,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -467,7 +467,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU713",
+   "name": "DMR-RU713",
    "rx": 438912500,
    "tx": 431312500,
    "mode": 1,
@@ -476,7 +476,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -485,7 +485,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU714",
+   "name": "DMR-RU714",
    "rx": 438925000,
    "tx": 431325000,
    "mode": 1,
@@ -494,7 +494,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -503,7 +503,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU715",
+   "name": "DMR-RU715",
    "rx": 438937500,
    "tx": 431337500,
    "mode": 1,
@@ -512,7 +512,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -521,7 +521,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU716",
+   "name": "DMR-RU716",
    "rx": 438950000,
    "tx": 431350000,
    "mode": 1,
@@ -530,7 +530,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -539,7 +539,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU717",
+   "name": "DMR-RU717",
    "rx": 438962500,
    "tx": 431362500,
    "mode": 1,
@@ -548,7 +548,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -557,7 +557,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU718",
+   "name": "DMR-RU718",
    "rx": 438975000,
    "tx": 431375000,
    "mode": 1,
@@ -566,7 +566,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -575,7 +575,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU719",
+   "name": "DMR-RU719",
    "rx": 438987500,
    "tx": 431387500,
    "mode": 1,
@@ -584,7 +584,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -593,7 +593,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU720",
+   "name": "DMR-RU720",
    "rx": 439000000,
    "tx": 431400000,
    "mode": 1,
@@ -602,7 +602,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -611,7 +611,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU721",
+   "name": "DMR-RU721",
    "rx": 439012500,
    "tx": 431412500,
    "mode": 1,
@@ -620,7 +620,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -629,7 +629,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU722",
+   "name": "DMR-RU722",
    "rx": 439025000,
    "tx": 431425000,
    "mode": 1,
@@ -638,7 +638,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -647,7 +647,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU723",
+   "name": "DMR-RU723",
    "rx": 439037500,
    "tx": 431437500,
    "mode": 1,
@@ -656,7 +656,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -665,7 +665,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU724",
+   "name": "DMR-RU724",
    "rx": 439050000,
    "tx": 431450000,
    "mode": 1,
@@ -674,7 +674,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -683,7 +683,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU725",
+   "name": "DMR-RU725",
    "rx": 439062500,
    "tx": 431462500,
    "mode": 1,
@@ -692,7 +692,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -701,7 +701,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU726",
+   "name": "DMR-RU726",
    "rx": 439075000,
    "tx": 431475000,
    "mode": 1,
@@ -710,7 +710,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -719,7 +719,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU727",
+   "name": "DMR-RU727",
    "rx": 439087500,
    "tx": 431487500,
    "mode": 1,
@@ -728,7 +728,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -737,7 +737,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU728",
+   "name": "DMR-RU728",
    "rx": 439100000,
    "tx": 431500000,
    "mode": 1,
@@ -746,7 +746,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -755,7 +755,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU729",
+   "name": "DMR-RU729",
    "rx": 439112500,
    "tx": 431512500,
    "mode": 1,
@@ -764,7 +764,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -773,7 +773,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU730",
+   "name": "DMR-RU730",
    "rx": 439125000,
    "tx": 431525000,
    "mode": 1,
@@ -782,7 +782,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -791,7 +791,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU731",
+   "name": "DMR-RU731",
    "rx": 439137500,
    "tx": 431537500,
    "mode": 1,
@@ -800,7 +800,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -809,7 +809,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU732",
+   "name": "DMR-RU732",
    "rx": 439150000,
    "tx": 431550000,
    "mode": 1,
@@ -818,7 +818,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -827,7 +827,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU733",
+   "name": "DMR-RU733",
    "rx": 439162500,
    "tx": 431562500,
    "mode": 1,
@@ -836,7 +836,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -845,7 +845,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU734",
+   "name": "DMR-RU734",
    "rx": 439175000,
    "tx": 431575000,
    "mode": 1,
@@ -854,7 +854,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -863,7 +863,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU735",
+   "name": "DMR-RU735",
    "rx": 439187500,
    "tx": 431587500,
    "mode": 1,
@@ -872,7 +872,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -881,7 +881,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU736",
+   "name": "DMR-RU736",
    "rx": 439200000,
    "tx": 431600000,
    "mode": 1,
@@ -890,7 +890,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -899,7 +899,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU737",
+   "name": "DMR-RU737",
    "rx": 439212500,
    "tx": 431612500,
    "mode": 1,
@@ -908,7 +908,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -917,7 +917,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU738",
+   "name": "DMR-RU738",
    "rx": 439225000,
    "tx": 431625000,
    "mode": 1,
@@ -926,7 +926,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -935,7 +935,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU739",
+   "name": "DMR-RU739",
    "rx": 439237500,
    "tx": 431637500,
    "mode": 1,
@@ -944,7 +944,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -953,7 +953,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU740",
+   "name": "DMR-RU740",
    "rx": 439250000,
    "tx": 431650000,
    "mode": 1,
@@ -962,7 +962,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -971,7 +971,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU741",
+   "name": "DMR-RU741",
    "rx": 439262500,
    "tx": 431662500,
    "mode": 1,
@@ -980,7 +980,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -989,7 +989,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU742",
+   "name": "DMR-RU742",
    "rx": 439275000,
    "tx": 431675000,
    "mode": 1,
@@ -998,7 +998,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1007,7 +1007,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU743",
+   "name": "DMR-RU743",
    "rx": 439287500,
    "tx": 431687500,
    "mode": 1,
@@ -1016,7 +1016,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1025,7 +1025,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU744",
+   "name": "DMR-RU744",
    "rx": 439300000,
    "tx": 431700000,
    "mode": 1,
@@ -1034,7 +1034,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1043,7 +1043,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU745",
+   "name": "DMR-RU745",
    "rx": 439312500,
    "tx": 431712500,
    "mode": 1,
@@ -1052,7 +1052,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1061,7 +1061,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU746",
+   "name": "DMR-RU746",
    "rx": 439325000,
    "tx": 431725000,
    "mode": 1,
@@ -1070,7 +1070,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1079,7 +1079,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU747",
+   "name": "DMR-RU747",
    "rx": 439337500,
    "tx": 431737500,
    "mode": 1,
@@ -1088,7 +1088,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1097,7 +1097,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU748",
+   "name": "DMR-RU748",
    "rx": 439350000,
    "tx": 431750000,
    "mode": 1,
@@ -1106,7 +1106,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1115,7 +1115,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU749",
+   "name": "DMR-RU749",
    "rx": 439362500,
    "tx": 431762500,
    "mode": 1,
@@ -1124,7 +1124,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1133,7 +1133,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU750",
+   "name": "DMR-RU750",
    "rx": 439375000,
    "tx": 431775000,
    "mode": 1,
@@ -1142,7 +1142,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1151,7 +1151,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU751",
+   "name": "DMR-RU751",
    "rx": 439387500,
    "tx": 431787500,
    "mode": 1,
@@ -1160,7 +1160,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1169,7 +1169,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU752",
+   "name": "DMR-RU752",
    "rx": 439400000,
    "tx": 431800000,
    "mode": 1,
@@ -1178,7 +1178,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1187,7 +1187,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU753",
+   "name": "DMR-RU753",
    "rx": 439412500,
    "tx": 431812500,
    "mode": 1,
@@ -1196,7 +1196,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1205,7 +1205,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU754",
+   "name": "DMR-RU754",
    "rx": 439425000,
    "tx": 431825000,
    "mode": 1,
@@ -1214,7 +1214,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1223,7 +1223,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU755",
+   "name": "DMR-RU755",
    "rx": 439437500,
    "tx": 431837500,
    "mode": 1,
@@ -1232,7 +1232,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1241,7 +1241,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU756",
+   "name": "DMR-RU756",
    "rx": 439450000,
    "tx": 431850000,
    "mode": 1,
@@ -1250,7 +1250,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1259,7 +1259,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU757",
+   "name": "DMR-RU757",
    "rx": 439462500,
    "tx": 431862500,
    "mode": 1,
@@ -1268,7 +1268,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1277,7 +1277,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU758",
+   "name": "DMR-RU758",
    "rx": 439475000,
    "tx": 431875000,
    "mode": 1,
@@ -1286,7 +1286,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1295,7 +1295,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU759",
+   "name": "DMR-RU759",
    "rx": 439487500,
    "tx": 431887500,
    "mode": 1,
@@ -1304,7 +1304,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1313,7 +1313,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU760",
+   "name": "DMR-RU760",
    "rx": 439500000,
    "tx": 431900000,
    "mode": 1,
@@ -1322,7 +1322,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1331,7 +1331,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU761",
+   "name": "DMR-RU761",
    "rx": 439512500,
    "tx": 431912500,
    "mode": 1,
@@ -1340,7 +1340,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1349,7 +1349,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU762",
+   "name": "DMR-RU762",
    "rx": 439525000,
    "tx": 431925000,
    "mode": 1,
@@ -1358,7 +1358,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1367,7 +1367,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU763",
+   "name": "DMR-RU763",
    "rx": 439537500,
    "tx": 431937500,
    "mode": 1,
@@ -1376,7 +1376,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1385,7 +1385,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU764",
+   "name": "DMR-RU764",
    "rx": 439550000,
    "tx": 431950000,
    "mode": 1,
@@ -1394,7 +1394,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1403,7 +1403,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU765",
+   "name": "DMR-RU765",
    "rx": 439562500,
    "tx": 431962500,
    "mode": 1,
@@ -1412,7 +1412,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1421,7 +1421,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU766",
+   "name": "DMR-RU766",
    "rx": 439575000,
    "tx": 431975000,
    "mode": 1,
@@ -1430,7 +1430,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,
@@ -1439,7 +1439,7 @@
    "x": null
   },
   {
-   "name": "DMR-UHF-RU767",
+   "name": "DMR-RU767",
    "rx": 439587500,
    "tx": 431987500,
    "mode": 1,
@@ -1448,7 +1448,7 @@
    "txTone": 0,
    "cc": 1,
    "ts": 1,
-   "tg": 99,
+   "tg": 26270,
    "group": true,
    "power": 1,
    "sq": 0,

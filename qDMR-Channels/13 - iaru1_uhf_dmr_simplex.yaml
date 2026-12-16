@@ -12,19 +12,19 @@ settings:
     groupCallMatch: true
 
 contacts:
-  - dmr: { id: tg99, name: DMR-Simplex, type: GroupCall, number: 99 }
+  - dmr: {id: tg99, name: DMR-Simplex, type: GroupCall, number: 99}
 
 groupLists:
-  - { id: iaru1_uhf_dmr_groups, name: DMR-UHF-SIMPLEX, contacts: [tg99] }
+  - {id: iaru1_uhf_dmr_groups, name: DMR-SIMPLEX, contacts: [tg99]}
 
 channels:
   - digital:
       {
         id: uhf_dmr_u272,
-        name: DMR-UHF-U272,
+        name: DMR-U272,
         rxFrequency: 433.4,
         txFrequency: 433.4,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -37,10 +37,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u273,
-        name: DMR-UHF-U273,
+        name: DMR-U273,
         rxFrequency: 433.4125,
         txFrequency: 433.4125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -53,10 +53,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u274,
-        name: DMR-UHF-U274,
+        name: DMR-U274,
         rxFrequency: 433.425,
         txFrequency: 433.425,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -69,10 +69,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u275,
-        name: DMR-UHF-U275,
+        name: DMR-U275,
         rxFrequency: 433.4375,
         txFrequency: 433.4375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -85,10 +85,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u276,
-        name: DMR-UHF-U276,
+        name: DMR-U276,
         rxFrequency: 433.45,
         txFrequency: 433.45,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -101,10 +101,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u277,
-        name: DMR-UHF-U277,
+        name: DMR-U277,
         rxFrequency: 433.4625,
         txFrequency: 433.4625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -117,10 +117,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u278,
-        name: DMR-UHF-U278,
+        name: DMR-U278,
         rxFrequency: 433.475,
         txFrequency: 433.475,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -133,10 +133,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u279,
-        name: DMR-UHF-U279,
+        name: DMR-U279,
         rxFrequency: 433.4875,
         txFrequency: 433.4875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -149,10 +149,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u280,
-        name: DMR-UHF-U280,
+        name: DMR-U280,
         rxFrequency: 433.5,
         txFrequency: 433.5,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -165,10 +165,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u281,
-        name: DMR-UHF-U281,
+        name: DMR-U281,
         rxFrequency: 433.5125,
         txFrequency: 433.5125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -181,10 +181,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u282,
-        name: DMR-UHF-U282,
+        name: DMR-U282,
         rxFrequency: 433.525,
         txFrequency: 433.525,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -197,10 +197,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u283,
-        name: DMR-UHF-U283,
+        name: DMR-U283,
         rxFrequency: 433.5375,
         txFrequency: 433.5375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -213,10 +213,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u284,
-        name: DMR-UHF-U284,
+        name: DMR-U284,
         rxFrequency: 433.55,
         txFrequency: 433.55,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -229,10 +229,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u285,
-        name: DMR-UHF-U285,
+        name: DMR-U285,
         rxFrequency: 433.5625,
         txFrequency: 433.5625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -245,10 +245,10 @@ channels:
   - digital:
       {
         id: uhf_dmr_u286,
-        name: DMR-UHF-U286,
+        name: DMR-U286,
         rxFrequency: 433.575,
         txFrequency: 433.575,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,

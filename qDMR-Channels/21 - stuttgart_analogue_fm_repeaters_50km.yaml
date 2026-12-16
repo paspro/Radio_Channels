@@ -1,9 +1,10 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
-# Analogue FM repeaters within approximately 50 km of Stuttgart centre.
+# Analogue FM repeaters in the Stuttgart area (about 50 km around the centre).
 # Stuttgart centre reference: 48.7758 N, 9.1829 E.
 # Entries use repeater output (RX) and input (TX) frequencies.
-# Transmit tones and repeater status should be checked before use.
+# CTCSS/DCS tones and bandwidths follow the DM-32UV codeplug of
+# 16 December 2026. Check tones and repeater status before use.
 # Sources:
 # https://afu.tools/relais/baden-wuerttemberg
 # https://repeatermap.de/
@@ -14,167 +15,37 @@ settings:
 channels:
   - analog:
       {
-        id: fm_db0rob_10m,
-        name: FM-DB0ROB-10M,
-        rxFrequency: 29.63,
-        txFrequency: 29.53,
-        power: Low,
-        timeout: 0,
-        rxOnly: false,
-        vox: 0,
-        admit: Free,
-        bandwidth: Narrow,
-      }
-  - analog:
-      {
-        id: fm_db0wtl_6m,
-        name: FM-DB0WTL-6M,
-        rxFrequency: 51.85,
-        txFrequency: 51.25,
-        power: Low,
-        timeout: 0,
-        rxOnly: false,
-        vox: 0,
-        admit: Free,
-        bandwidth: Narrow,
-      }
-  - analog:
-      {
-        id: fm_db0st_2m,
+        id: fm_db0st_vhf,
         name: FM-DB0ST-VHF,
         rxFrequency: 145.75,
         txFrequency: 145.15,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
         admit: Free,
-        bandwidth: Narrow,
+        bandwidth: Wide,
       }
   - analog:
       {
-        id: fm_db0yy_2m,
-        name: FM-DB0YY-VHF,
-        rxFrequency: 145.7125,
-        txFrequency: 145.1125,
-        power: Low,
-        timeout: 0,
-        rxOnly: false,
-        vox: 0,
-        admit: Free,
-        bandwidth: Narrow,
-      }
-  - analog:
-      {
-        id: fm_db0rob_2m,
-        name: FM-DB0ROB-VHF,
-        rxFrequency: 145.5875,
-        txFrequency: 144.9875,
-        power: Low,
-        timeout: 0,
-        rxOnly: false,
-        vox: 0,
-        admit: Free,
-        bandwidth: Narrow,
-      }
-  - analog:
-      {
-        id: fm_db0gk_2m,
-        name: FM-DB0GK-VHF,
-        rxFrequency: 145.7875,
-        txFrequency: 145.1875,
-        power: Low,
-        timeout: 0,
-        rxOnly: false,
-        vox: 0,
-        admit: Free,
-        bandwidth: Narrow,
-      }
-  - analog:
-      {
-        id: fm_db0rig_2m,
-        name: FM-DB0RIG-VHF,
-        rxFrequency: 145.775,
-        txFrequency: 145.175,
-        power: Low,
-        timeout: 0,
-        rxOnly: false,
-        vox: 0,
-        admit: Free,
-        bandwidth: Narrow,
-      }
-  - analog:
-      {
-        id: fm_db0wtl_2m,
-        name: FM-DB0WTL-VHF,
-        rxFrequency: 145.6375,
-        txFrequency: 145.0375,
-        power: Low,
-        timeout: 0,
-        rxOnly: false,
-        vox: 0,
-        admit: Free,
-        bandwidth: Narrow,
-      }
-  - analog:
-      {
-        id: fm_db0bac_2m,
-        name: FM-DB0BAC-VHF,
-        rxFrequency: 145.6875,
-        txFrequency: 145.0875,
-        power: Low,
-        timeout: 0,
-        rxOnly: false,
-        vox: 0,
-        admit: Free,
-        bandwidth: Narrow,
-      }
-  - analog:
-      {
-        id: fm_db0st_70cm,
+        id: fm_db0st_uhf,
         name: FM-DB0ST-UHF,
         rxFrequency: 438.7,
         txFrequency: 431.1,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
         admit: Free,
-        bandwidth: Narrow,
+        bandwidth: Wide,
       }
   - analog:
       {
-        id: fm_db0bo_70cm,
-        name: FM-DB0BO-UHF,
-        rxFrequency: 438.775,
-        txFrequency: 431.175,
-        power: Low,
-        timeout: 0,
-        rxOnly: false,
-        vox: 0,
-        admit: Free,
-        bandwidth: Narrow,
-      }
-  - analog:
-      {
-        id: fm_db0lbx_70cm,
-        name: FM-DB0LBX-UHF,
-        rxFrequency: 439.275,
-        txFrequency: 431.675,
-        power: Low,
-        timeout: 0,
-        rxOnly: false,
-        vox: 0,
-        admit: Free,
-        bandwidth: Narrow,
-      }
-  - analog:
-      {
-        id: fm_db0lbg_70cm,
-        name: FM-DB0LBG-UHF,
+        id: fm_db0lbg,
+        name: FM-DB0LBG,
         rxFrequency: 438.5625,
         txFrequency: 430.9625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -183,24 +54,133 @@ channels:
       }
   - analog:
       {
-        id: fm_db0rbb_70cm,
-        name: FM-DB0RBB-UHF,
+        id: fm_db0lbx,
+        name: FM-DB0LBX,
+        rxFrequency: 439.275,
+        txFrequency: 431.675,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: fm_db0bo,
+        name: FM-DB0BO,
+        rxFrequency: 438.775,
+        txFrequency: 431.175,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+        txTone: {ctcss: 88.5 Hz},
+      }
+  - analog:
+      {
+        id: fm_db0ofi,
+        name: FM-DB0OFI,
+        rxFrequency: 439.9375,
+        txFrequency: 430.5375,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+        rxTone: {ctcss: 88.5 Hz},
+        txTone: {ctcss: 88.5 Hz},
+      }
+  - analog:
+      {
+        id: fm_db0yy,
+        name: FM-DB0YY,
+        rxFrequency: 145.7125,
+        txFrequency: 145.1125,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: fm_db0rbb,
+        name: FM-DB0RBB,
         rxFrequency: 439.3875,
         txFrequency: 431.7875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
         admit: Free,
-        bandwidth: Narrow,
+        bandwidth: Wide,
       }
   - analog:
       {
-        id: fm_db0hzg_70cm,
-        name: FM-DB0HZG-UHF,
+        id: fm_db0hzg,
+        name: FM-DB0HZG,
         rxFrequency: 438.6375,
         txFrequency: 431.0375,
-        power: Low,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: fm_db0rmk,
+        name: FM-DB0RMK,
+        rxFrequency: 438.9875,
+        txFrequency: 431.3875,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+        rxTone: {ctcss: 127.3 Hz},
+      }
+  - analog:
+      {
+        id: fm_do0tek,
+        name: FM-DO0TEK,
+        rxFrequency: 439.25,
+        txFrequency: 431.65,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+        rxTone: {ctcss: 123.0 Hz},
+      }
+  - analog:
+      {
+        id: fm_db0ai,
+        name: FM-DB0AI,
+        rxFrequency: 438.6125,
+        txFrequency: 431.0125,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: fm_db0tue,
+        name: FM-DB0TUE,
+        rxFrequency: 438.8875,
+        txFrequency: 431.2875,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -209,42 +189,186 @@ channels:
       }
   - analog:
       {
-        id: fm_db0hn_70cm,
-        name: FM-DB0HN-UHF,
-        rxFrequency: 438.65,
-        txFrequency: 431.05,
-        power: Low,
+        id: fm_db0mtz,
+        name: FM-DB0MTZ,
+        rxFrequency: 439.1625,
+        txFrequency: 431.5625,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
         admit: Free,
         bandwidth: Narrow,
+        txTone: {dcs: 23},
       }
   - analog:
       {
-        id: fm_db0ti_70cm,
-        name: FM-DB0TI-UHF,
+        id: fm_db0nzz,
+        name: FM-DB0NZZ,
+        rxFrequency: 439.1,
+        txFrequency: 431.5,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+        rxTone: {dcs: 23},
+        txTone: {dcs: 23},
+      }
+  - analog:
+      {
+        id: fm_db0gk_uhf,
+        name: FM-DB0GK-UHF,
+        rxFrequency: 439.425,
+        txFrequency: 431.825,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+        rxTone: {ctcss: 131.8 Hz},
+      }
+  - analog:
+      {
+        id: fm_db0gk_vhf,
+        name: FM-DB0GK-VHF,
+        rxFrequency: 145.7875,
+        txFrequency: 145.1875,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+        txTone: {ctcss: 123.0 Hz},
+      }
+  - analog:
+      {
+        id: fm_db0tek,
+        name: FM-DB0TEK,
+        rxFrequency: 145.65,
+        txFrequency: 145.05,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+        rxTone: {ctcss: 123.0 Hz},
+      }
+  - analog:
+      {
+        id: fm_db0ti,
+        name: FM-DB0TI,
         rxFrequency: 438.95,
         txFrequency: 431.35,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
         admit: Free,
-        bandwidth: Narrow,
+        bandwidth: Wide,
       }
   - analog:
       {
-        id: fm_db0rig_70cm,
-        name: FM-DB0RIG-UHF,
-        rxFrequency: 439.05,
-        txFrequency: 431.45,
-        power: Low,
+        id: fm_db0isa,
+        name: FM-DB0ISA,
+        rxFrequency: 439.4125,
+        txFrequency: 431.8125,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: fm_db0hm,
+        name: FM-DB0HM,
+        rxFrequency: 439.375,
+        txFrequency: 431.775,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+      }
+  - analog:
+      {
+        id: fm_db0stb,
+        name: FM-DB0STB,
+        rxFrequency: 438.9,
+        txFrequency: 431.3,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
         admit: Free,
         bandwidth: Narrow,
+        rxTone: {ctcss: 67.0 Hz},
+      }
+  - analog:
+      {
+        id: fm_db0up,
+        name: FM-DB0UP,
+        rxFrequency: 145.575,
+        txFrequency: 144.975,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Wide,
+        txTone: {ctcss: 94.8 Hz},
+      }
+  - analog:
+      {
+        id: fm_db0lby,
+        name: FM-DB0LBY,
+        rxFrequency: 438.4375,
+        txFrequency: 430.8375,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+        rxTone: {ctcss: 123.0 Hz},
+        txTone: {ctcss: 123.0 Hz},
+      }
+  - analog:
+      {
+        id: fm_db0wtl,
+        name: FM-DB0WTL,
+        rxFrequency: 145.6375,
+        txFrequency: 145.0375,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+        rxTone: {ctcss: 71.9 Hz},
+        txTone: {ctcss: 71.9 Hz},
+      }
+  - analog:
+      {
+        id: fm_db0rob,
+        name: FM-DB0ROB,
+        rxFrequency: 145.5875,
+        txFrequency: 144.9875,
+        power: Max,
+        timeout: 0,
+        rxOnly: false,
+        vox: 0,
+        admit: Free,
+        bandwidth: Narrow,
+        rxTone: {ctcss: 114.8 Hz},
+        txTone: {ctcss: 114.8 Hz},
       }
 
 zones:
@@ -252,23 +376,31 @@ zones:
     name: STR-FM-REPEATERS
     A:
       [
-        fm_db0rob_10m,
-        fm_db0wtl_6m,
-        fm_db0st_2m,
-        fm_db0yy_2m,
-        fm_db0rob_2m,
-        fm_db0gk_2m,
-        fm_db0rig_2m,
-        fm_db0wtl_2m,
-        fm_db0bac_2m,
-        fm_db0st_70cm,
-        fm_db0bo_70cm,
-        fm_db0lbx_70cm,
-        fm_db0lbg_70cm,
-        fm_db0rbb_70cm,
-        fm_db0hzg_70cm,
-        fm_db0hn_70cm,
-        fm_db0ti_70cm,
-        fm_db0rig_70cm
+        fm_db0st_vhf,
+        fm_db0st_uhf,
+        fm_db0lbg,
+        fm_db0lbx,
+        fm_db0bo,
+        fm_db0ofi,
+        fm_db0yy,
+        fm_db0rbb,
+        fm_db0hzg,
+        fm_db0rmk,
+        fm_do0tek,
+        fm_db0ai,
+        fm_db0tue,
+        fm_db0mtz,
+        fm_db0nzz,
+        fm_db0gk_uhf,
+        fm_db0gk_vhf,
+        fm_db0tek,
+        fm_db0ti,
+        fm_db0isa,
+        fm_db0hm,
+        fm_db0stb,
+        fm_db0up,
+        fm_db0lby,
+        fm_db0wtl,
+        fm_db0rob
       ]
     B: []

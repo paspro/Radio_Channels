@@ -12,10 +12,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv46,
-        name: FM-VHF-RV46,
+        name: FM-RV46,
         rxFrequency: 145.575,
         txFrequency: 144.975,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -25,10 +25,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv47,
-        name: FM-VHF-RV47,
+        name: FM-RV47,
         rxFrequency: 145.5875,
         txFrequency: 144.9875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -38,10 +38,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv48,
-        name: FM-VHF-RV48,
+        name: FM-RV48,
         rxFrequency: 145.6,
         txFrequency: 145.0,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -51,10 +51,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv49,
-        name: FM-VHF-RV49,
+        name: FM-RV49,
         rxFrequency: 145.6125,
         txFrequency: 145.0125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -64,10 +64,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv50,
-        name: FM-VHF-RV50,
+        name: FM-RV50,
         rxFrequency: 145.625,
         txFrequency: 145.025,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -77,10 +77,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv51,
-        name: FM-VHF-RV51,
+        name: FM-RV51,
         rxFrequency: 145.6375,
         txFrequency: 145.0375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -90,10 +90,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv52,
-        name: FM-VHF-RV52,
+        name: FM-RV52,
         rxFrequency: 145.65,
         txFrequency: 145.05,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -103,10 +103,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv53,
-        name: FM-VHF-RV53,
+        name: FM-RV53,
         rxFrequency: 145.6625,
         txFrequency: 145.0625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -116,10 +116,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv54,
-        name: FM-VHF-RV54,
+        name: FM-RV54,
         rxFrequency: 145.675,
         txFrequency: 145.075,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -129,10 +129,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv55,
-        name: FM-VHF-RV55,
+        name: FM-RV55,
         rxFrequency: 145.6875,
         txFrequency: 145.0875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -142,10 +142,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv56,
-        name: FM-VHF-RV56,
+        name: FM-RV56,
         rxFrequency: 145.7,
         txFrequency: 145.1,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -155,10 +155,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv57,
-        name: FM-VHF-RV57,
+        name: FM-RV57,
         rxFrequency: 145.7125,
         txFrequency: 145.1125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -168,10 +168,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv58,
-        name: FM-VHF-RV58,
+        name: FM-RV58,
         rxFrequency: 145.725,
         txFrequency: 145.125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -181,10 +181,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv59,
-        name: FM-VHF-RV59,
+        name: FM-RV59,
         rxFrequency: 145.7375,
         txFrequency: 145.1375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -194,10 +194,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv60,
-        name: FM-VHF-RV60,
+        name: FM-RV60,
         rxFrequency: 145.75,
         txFrequency: 145.15,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -207,10 +207,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv61,
-        name: FM-VHF-RV61,
+        name: FM-RV61,
         rxFrequency: 145.7625,
         txFrequency: 145.1625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -220,10 +220,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv62,
-        name: FM-VHF-RV62,
+        name: FM-RV62,
         rxFrequency: 145.775,
         txFrequency: 145.175,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -233,10 +233,10 @@ channels:
   - analog:
       {
         id: vhf_fm_rv63,
-        name: FM-VHF-RV63,
+        name: FM-RV63,
         rxFrequency: 145.7875,
         txFrequency: 145.1875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,

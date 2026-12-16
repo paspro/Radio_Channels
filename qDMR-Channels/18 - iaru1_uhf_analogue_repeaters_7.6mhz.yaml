@@ -13,10 +13,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru692,
-        name: FM-UHF-RU692,
+        name: FM-RU692,
         rxFrequency: 438.65,
         txFrequency: 431.05,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -26,10 +26,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru693,
-        name: FM-UHF-RU693,
+        name: FM-RU693,
         rxFrequency: 438.6625,
         txFrequency: 431.0625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -39,10 +39,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru694,
-        name: FM-UHF-RU694,
+        name: FM-RU694,
         rxFrequency: 438.675,
         txFrequency: 431.075,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -52,10 +52,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru695,
-        name: FM-UHF-RU695,
+        name: FM-RU695,
         rxFrequency: 438.6875,
         txFrequency: 431.0875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -65,10 +65,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru696,
-        name: FM-UHF-RU696,
+        name: FM-RU696,
         rxFrequency: 438.7,
         txFrequency: 431.1,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -78,10 +78,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru697,
-        name: FM-UHF-RU697,
+        name: FM-RU697,
         rxFrequency: 438.7125,
         txFrequency: 431.1125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -91,10 +91,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru698,
-        name: FM-UHF-RU698,
+        name: FM-RU698,
         rxFrequency: 438.725,
         txFrequency: 431.125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -104,10 +104,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru699,
-        name: FM-UHF-RU699,
+        name: FM-RU699,
         rxFrequency: 438.7375,
         txFrequency: 431.1375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -117,10 +117,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru700,
-        name: FM-UHF-RU700,
+        name: FM-RU700,
         rxFrequency: 438.75,
         txFrequency: 431.15,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -130,10 +130,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru701,
-        name: FM-UHF-RU701,
+        name: FM-RU701,
         rxFrequency: 438.7625,
         txFrequency: 431.1625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -143,10 +143,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru702,
-        name: FM-UHF-RU702,
+        name: FM-RU702,
         rxFrequency: 438.775,
         txFrequency: 431.175,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -156,10 +156,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru703,
-        name: FM-UHF-RU703,
+        name: FM-RU703,
         rxFrequency: 438.7875,
         txFrequency: 431.1875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -169,10 +169,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru704,
-        name: FM-UHF-RU704,
+        name: FM-RU704,
         rxFrequency: 438.8,
         txFrequency: 431.2,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -182,10 +182,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru705,
-        name: FM-UHF-RU705,
+        name: FM-RU705,
         rxFrequency: 438.8125,
         txFrequency: 431.2125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -195,10 +195,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru706,
-        name: FM-UHF-RU706,
+        name: FM-RU706,
         rxFrequency: 438.825,
         txFrequency: 431.225,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -208,10 +208,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru707,
-        name: FM-UHF-RU707,
+        name: FM-RU707,
         rxFrequency: 438.8375,
         txFrequency: 431.2375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -221,10 +221,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru708,
-        name: FM-UHF-RU708,
+        name: FM-RU708,
         rxFrequency: 438.85,
         txFrequency: 431.25,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -234,10 +234,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru709,
-        name: FM-UHF-RU709,
+        name: FM-RU709,
         rxFrequency: 438.8625,
         txFrequency: 431.2625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -247,10 +247,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru710,
-        name: FM-UHF-RU710,
+        name: FM-RU710,
         rxFrequency: 438.875,
         txFrequency: 431.275,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -260,10 +260,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru711,
-        name: FM-UHF-RU711,
+        name: FM-RU711,
         rxFrequency: 438.8875,
         txFrequency: 431.2875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -273,10 +273,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru712,
-        name: FM-UHF-RU712,
+        name: FM-RU712,
         rxFrequency: 438.9,
         txFrequency: 431.3,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -286,10 +286,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru713,
-        name: FM-UHF-RU713,
+        name: FM-RU713,
         rxFrequency: 438.9125,
         txFrequency: 431.3125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -299,10 +299,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru714,
-        name: FM-UHF-RU714,
+        name: FM-RU714,
         rxFrequency: 438.925,
         txFrequency: 431.325,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -312,10 +312,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru715,
-        name: FM-UHF-RU715,
+        name: FM-RU715,
         rxFrequency: 438.9375,
         txFrequency: 431.3375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -325,10 +325,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru716,
-        name: FM-UHF-RU716,
+        name: FM-RU716,
         rxFrequency: 438.95,
         txFrequency: 431.35,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -338,10 +338,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru717,
-        name: FM-UHF-RU717,
+        name: FM-RU717,
         rxFrequency: 438.9625,
         txFrequency: 431.3625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -351,10 +351,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru718,
-        name: FM-UHF-RU718,
+        name: FM-RU718,
         rxFrequency: 438.975,
         txFrequency: 431.375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -364,10 +364,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru719,
-        name: FM-UHF-RU719,
+        name: FM-RU719,
         rxFrequency: 438.9875,
         txFrequency: 431.3875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -377,10 +377,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru720,
-        name: FM-UHF-RU720,
+        name: FM-RU720,
         rxFrequency: 439.0,
         txFrequency: 431.4,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -390,10 +390,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru721,
-        name: FM-UHF-RU721,
+        name: FM-RU721,
         rxFrequency: 439.0125,
         txFrequency: 431.4125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -403,10 +403,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru722,
-        name: FM-UHF-RU722,
+        name: FM-RU722,
         rxFrequency: 439.025,
         txFrequency: 431.425,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -416,10 +416,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru723,
-        name: FM-UHF-RU723,
+        name: FM-RU723,
         rxFrequency: 439.0375,
         txFrequency: 431.4375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -429,10 +429,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru724,
-        name: FM-UHF-RU724,
+        name: FM-RU724,
         rxFrequency: 439.05,
         txFrequency: 431.45,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -442,10 +442,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru725,
-        name: FM-UHF-RU725,
+        name: FM-RU725,
         rxFrequency: 439.0625,
         txFrequency: 431.4625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -455,10 +455,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru726,
-        name: FM-UHF-RU726,
+        name: FM-RU726,
         rxFrequency: 439.075,
         txFrequency: 431.475,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -468,10 +468,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru727,
-        name: FM-UHF-RU727,
+        name: FM-RU727,
         rxFrequency: 439.0875,
         txFrequency: 431.4875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -481,10 +481,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru728,
-        name: FM-UHF-RU728,
+        name: FM-RU728,
         rxFrequency: 439.1,
         txFrequency: 431.5,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -494,10 +494,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru729,
-        name: FM-UHF-RU729,
+        name: FM-RU729,
         rxFrequency: 439.1125,
         txFrequency: 431.5125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -507,10 +507,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru730,
-        name: FM-UHF-RU730,
+        name: FM-RU730,
         rxFrequency: 439.125,
         txFrequency: 431.525,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -520,10 +520,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru731,
-        name: FM-UHF-RU731,
+        name: FM-RU731,
         rxFrequency: 439.1375,
         txFrequency: 431.5375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -533,10 +533,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru732,
-        name: FM-UHF-RU732,
+        name: FM-RU732,
         rxFrequency: 439.15,
         txFrequency: 431.55,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -546,10 +546,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru733,
-        name: FM-UHF-RU733,
+        name: FM-RU733,
         rxFrequency: 439.1625,
         txFrequency: 431.5625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -559,10 +559,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru734,
-        name: FM-UHF-RU734,
+        name: FM-RU734,
         rxFrequency: 439.175,
         txFrequency: 431.575,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -572,10 +572,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru735,
-        name: FM-UHF-RU735,
+        name: FM-RU735,
         rxFrequency: 439.1875,
         txFrequency: 431.5875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -585,10 +585,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru736,
-        name: FM-UHF-RU736,
+        name: FM-RU736,
         rxFrequency: 439.2,
         txFrequency: 431.6,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -598,10 +598,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru737,
-        name: FM-UHF-RU737,
+        name: FM-RU737,
         rxFrequency: 439.2125,
         txFrequency: 431.6125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -611,10 +611,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru738,
-        name: FM-UHF-RU738,
+        name: FM-RU738,
         rxFrequency: 439.225,
         txFrequency: 431.625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -624,10 +624,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru739,
-        name: FM-UHF-RU739,
+        name: FM-RU739,
         rxFrequency: 439.2375,
         txFrequency: 431.6375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -637,10 +637,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru740,
-        name: FM-UHF-RU740,
+        name: FM-RU740,
         rxFrequency: 439.25,
         txFrequency: 431.65,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -650,10 +650,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru741,
-        name: FM-UHF-RU741,
+        name: FM-RU741,
         rxFrequency: 439.2625,
         txFrequency: 431.6625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -663,10 +663,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru742,
-        name: FM-UHF-RU742,
+        name: FM-RU742,
         rxFrequency: 439.275,
         txFrequency: 431.675,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -676,10 +676,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru743,
-        name: FM-UHF-RU743,
+        name: FM-RU743,
         rxFrequency: 439.2875,
         txFrequency: 431.6875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -689,10 +689,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru744,
-        name: FM-UHF-RU744,
+        name: FM-RU744,
         rxFrequency: 439.3,
         txFrequency: 431.7,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -702,10 +702,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru745,
-        name: FM-UHF-RU745,
+        name: FM-RU745,
         rxFrequency: 439.3125,
         txFrequency: 431.7125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -715,10 +715,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru746,
-        name: FM-UHF-RU746,
+        name: FM-RU746,
         rxFrequency: 439.325,
         txFrequency: 431.725,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -728,10 +728,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru747,
-        name: FM-UHF-RU747,
+        name: FM-RU747,
         rxFrequency: 439.3375,
         txFrequency: 431.7375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -741,10 +741,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru748,
-        name: FM-UHF-RU748,
+        name: FM-RU748,
         rxFrequency: 439.35,
         txFrequency: 431.75,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -754,10 +754,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru749,
-        name: FM-UHF-RU749,
+        name: FM-RU749,
         rxFrequency: 439.3625,
         txFrequency: 431.7625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -767,10 +767,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru750,
-        name: FM-UHF-RU750,
+        name: FM-RU750,
         rxFrequency: 439.375,
         txFrequency: 431.775,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -780,10 +780,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru751,
-        name: FM-UHF-RU751,
+        name: FM-RU751,
         rxFrequency: 439.3875,
         txFrequency: 431.7875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -793,10 +793,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru752,
-        name: FM-UHF-RU752,
+        name: FM-RU752,
         rxFrequency: 439.4,
         txFrequency: 431.8,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -806,10 +806,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru753,
-        name: FM-UHF-RU753,
+        name: FM-RU753,
         rxFrequency: 439.4125,
         txFrequency: 431.8125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -819,10 +819,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru754,
-        name: FM-UHF-RU754,
+        name: FM-RU754,
         rxFrequency: 439.425,
         txFrequency: 431.825,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -832,10 +832,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru755,
-        name: FM-UHF-RU755,
+        name: FM-RU755,
         rxFrequency: 439.4375,
         txFrequency: 431.8375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -845,10 +845,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru756,
-        name: FM-UHF-RU756,
+        name: FM-RU756,
         rxFrequency: 439.45,
         txFrequency: 431.85,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -858,10 +858,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru757,
-        name: FM-UHF-RU757,
+        name: FM-RU757,
         rxFrequency: 439.4625,
         txFrequency: 431.8625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -871,10 +871,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru758,
-        name: FM-UHF-RU758,
+        name: FM-RU758,
         rxFrequency: 439.475,
         txFrequency: 431.875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -884,10 +884,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru759,
-        name: FM-UHF-RU759,
+        name: FM-RU759,
         rxFrequency: 439.4875,
         txFrequency: 431.8875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -897,10 +897,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru760,
-        name: FM-UHF-RU760,
+        name: FM-RU760,
         rxFrequency: 439.5,
         txFrequency: 431.9,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -910,10 +910,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru761,
-        name: FM-UHF-RU761,
+        name: FM-RU761,
         rxFrequency: 439.5125,
         txFrequency: 431.9125,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -923,10 +923,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru762,
-        name: FM-UHF-RU762,
+        name: FM-RU762,
         rxFrequency: 439.525,
         txFrequency: 431.925,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -936,10 +936,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru763,
-        name: FM-UHF-RU763,
+        name: FM-RU763,
         rxFrequency: 439.5375,
         txFrequency: 431.9375,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -949,10 +949,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru764,
-        name: FM-UHF-RU764,
+        name: FM-RU764,
         rxFrequency: 439.55,
         txFrequency: 431.95,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -962,10 +962,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru765,
-        name: FM-UHF-RU765,
+        name: FM-RU765,
         rxFrequency: 439.5625,
         txFrequency: 431.9625,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -975,10 +975,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru766,
-        name: FM-UHF-RU766,
+        name: FM-RU766,
         rxFrequency: 439.575,
         txFrequency: 431.975,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
@@ -988,10 +988,10 @@ channels:
   - analog:
       {
         id: uhf_fm_ru767,
-        name: FM-UHF-RU767,
+        name: FM-RU767,
         rxFrequency: 439.5875,
         txFrequency: 431.9875,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,

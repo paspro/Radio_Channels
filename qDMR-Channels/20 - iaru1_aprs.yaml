@@ -17,12 +17,12 @@ channels:
         name: IARU1-APRS-VHF,
         rxFrequency: 144.8,
         txFrequency: 144.8,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
         admit: Free,
-        bandwidth: Narrow,
+        bandwidth: Wide,
       }
   - analog:
       {
@@ -30,12 +30,12 @@ channels:
         name: IARU1-APRS-UHF,
         rxFrequency: 432.5,
         txFrequency: 432.5,
-        power: Low,
+        power: Max,
         timeout: 0,
         rxOnly: false,
         vox: 0,
         admit: Free,
-        bandwidth: Narrow,
+        bandwidth: Wide,
       }
 
 zones:
