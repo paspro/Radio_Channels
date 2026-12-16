@@ -14,11 +14,13 @@ With --files, only the specified files are merged in argument order; the
 default output is combined_qdmr.yaml beside the first selected file.
 DMR contacts and group lists with the same name and identical properties are
 merged, and references are redirected to the first definition. Same-name
-definitions with different properties are rejected.
+definitions with different properties are rejected. Values that qdmr tags
+`!default` keep the tag in the output.
 """
 
 import argparse
 import copy
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -29,6 +31,68 @@ except ImportError as exc:
     raise SystemExit(
         "PyYAML is required. Install it with: python -m pip install PyYAML"
     ) from exc
+
+
+class Default:
+    """A value tagged `!default`, as qdmr writes for settings left at their default."""
+
+    def __init__(self, value: Any) -> None:
+        self.value = value
+
+    def __eq__(self, other: object) -> bool:
+        return isinstance(other, Default) and self.value == other.value
+
+    def __repr__(self) -> str:
+        return f"Default({self.value!r})"
+
+
+class _Loader(yaml.SafeLoader):
+    pass
+
+
+class _Dumper(yaml.SafeDumper):
+    pass
+
+
+def _construct_default(loader: yaml.SafeLoader, node: yaml.Node) -> Default:
+    if isinstance(node, yaml.ScalarNode):
+        return Default(loader.construct_scalar(node))
+    if isinstance(node, yaml.SequenceNode):
+        return Default(loader.construct_sequence(node, deep=True))
+    return Default(loader.construct_mapping(node, deep=True))
+
+
+def _represent_default(dumper: yaml.SafeDumper, data: Default) -> yaml.Node:
+    if isinstance(data.value, dict):
+        return dumper.represent_mapping("!default", data.value)
+    if isinstance(data.value, list):
+        return dumper.represent_sequence("!default", data.value)
+    return dumper.represent_scalar("!default", str(data.value))
+
+
+# Only true and false are booleans, so words such as `off` stay as written.
+_BOOL_TAG = "tag:yaml.org,2002:bool"
+for _cls in (_Loader, _Dumper):
+    _cls.yaml_implicit_resolvers = {
+        key: [(tag, rx) for tag, rx in resolvers if tag != _BOOL_TAG]
+        for key, resolvers in yaml.SafeLoader.yaml_implicit_resolvers.items()
+    }
+    _cls.add_implicit_resolver(
+        _BOOL_TAG, re.compile(r"^(?:true|True|TRUE|false|False|FALSE)$"), list("tTfF")
+    )
+
+_Loader.add_constructor("!default", _construct_default)
+_Dumper.add_representer(Default, _represent_default)
+
+
+def load_yaml(text: str) -> Any:
+    """Parse qdmr YAML, keeping `!default` values."""
+    return yaml.load(text, Loader=_Loader)
+
+
+def dump_yaml(data: Any) -> str:
+    """Write YAML, restoring `!default` values."""
+    return yaml.dump(data, Dumper=_Dumper, sort_keys=False, allow_unicode=True)
 
 
 ID_SECTIONS = ("channels", "contacts", "groupLists", "zones")
@@ -252,7 +316,7 @@ def _merge_files(input_files: list[Path], source_description: str) -> dict[str, 
 
     for source in input_files:
         try:
-            document = yaml.safe_load(source.read_text(encoding="utf-8"))
+            document = load_yaml(source.read_text(encoding="utf-8"))
         except yaml.YAMLError as exc:
             raise ValueError(f"invalid YAML in {source.name}: {exc}") from exc
 
@@ -337,7 +401,7 @@ def main() -> int:
 
         output_file.parent.mkdir(parents=True, exist_ok=True)
         output_file.write_text(
-            yaml.safe_dump(merged, sort_keys=False, allow_unicode=True),
+            dump_yaml(merged),
             encoding="utf-8",
         )
     except (OSError, ValueError) as exc:

@@ -73,6 +73,61 @@ class MergeDirectoryTests(unittest.TestCase):
                 self.assertEqual(channel["groupList"], "group")
                 self.assertEqual(zone["A"], [channel["id"]])
 
+    def test_vox_keeps_off_and_booleans(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "a.yaml").write_text(
+                "channels:\n"
+                "  - analog: {id: a, vox: off}\n"
+                "  - analog: {id: b, vox: true}\n"
+                "  - analog: {id: c, vox: false}\n",
+                encoding="utf-8",
+            )
+            output = root / "combined_qdmr.yaml"
+
+            merged = merge_directory(root, output)
+
+            self.assertEqual(
+                [entry["analog"]["vox"] for entry in merged["channels"]],
+                ["off", True, False],
+            )
+            with patch("sys.argv", ["merge_qdmr_yaml.py", str(root), str(output)]), \
+                    redirect_stdout(io.StringIO()):
+                self.assertEqual(main(), 0)
+            text = output.read_text(encoding="utf-8")
+            for line in ("vox: off\n", "vox: true\n", "vox: false\n"):
+                self.assertIn(line, text)
+
+    def test_default_tags_and_vox_off_are_kept(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ("a.yaml", "b.yaml"):
+                (root / name).write_text(
+                    "contacts:\n"
+                    "  - dmr: {id: tg99, name: Simplex, type: GroupCall, number: 99,"
+                    " ring: !default \"\"}\n"
+                    "channels:\n"
+                    f"  - digital: {{id: {name[0]}, timeout: !default \"\","
+                    " radioId: !default \"\", vox: off, contact: tg99}\n",
+                    encoding="utf-8",
+                )
+            output = root / "combined_qdmr.yaml"
+
+            with patch("sys.argv", ["merge_qdmr_yaml.py", str(root), str(output)]), \
+                    redirect_stdout(io.StringIO()):
+                self.assertEqual(main(), 0)
+
+            text = output.read_text(encoding="utf-8")
+            self.assertIn("timeout: !default ''", text)
+            self.assertIn("ring: !default ''", text)
+            self.assertIn("vox: off", text)
+            merged = yaml.safe_load(text.replace("!default ", ""))
+            self.assertEqual(len(merged["contacts"]), 1)
+            self.assertEqual(
+                [entry["digital"]["contact"] for entry in merged["channels"]],
+                ["tg99", "tg99"],
+            )
+
     def test_same_name_with_different_contact_or_group_is_rejected(self):
         cases = (
             ("contacts", {"number": 100}),
