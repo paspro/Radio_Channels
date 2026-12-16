@@ -16,6 +16,10 @@ DMR contacts and group lists with the same name and identical properties are
 merged, and references are redirected to the first definition. Same-name
 definitions with different properties are rejected. Values that qdmr tags
 `!default` keep the tag in the output.
+RadioFoundry's radioFoundry blocks are merged too: a channel's block keeps
+its mode and settings, and its fallback channel and system follow any
+renamed IDs. The top-level blocks' systems are combined with unique IDs,
+and their mode settings must agree.
 """
 
 import argparse
@@ -200,7 +204,86 @@ def _prepare_document(
                     )
                 channel_ids[index] = id_maps["channels"][reference]
 
+    _prepare_radiofoundry(result, source, used_ids, id_maps["channels"])
     return result
+
+
+def _prepare_radiofoundry(
+    document: dict[str, Any],
+    source: Path,
+    used_ids: dict[str, set[str]],
+    channel_map: dict[str, str],
+) -> None:
+    """Give the radioFoundry systems unique IDs and follow renamed channel and system IDs."""
+
+    def channel_ref(reference: Any, where: str) -> Any:
+        if reference is None:
+            return None
+        if reference not in channel_map:
+            raise ValueError(
+                f"{source.name}: {where} references unknown channel id {reference!r}"
+            )
+        return channel_map[reference]
+
+    top = document.get("radioFoundry")
+    if top is not None and not isinstance(top, dict):
+        raise ValueError(f"{source.name}: the radioFoundry block must be a mapping")
+    system_map: dict[str, str] = {}
+    systems = (top or {}).get("systems")
+    if systems is not None:
+        if not isinstance(systems, list):
+            raise ValueError(f"{source.name}: radioFoundry systems must be a list")
+        for system in systems:
+            if not isinstance(system, dict) or not isinstance(system.get("id"), str):
+                raise ValueError(
+                    f"{source.name}: every radioFoundry system needs a string id"
+                )
+            if system["id"] in system_map:
+                raise ValueError(
+                    f"{source.name}: duplicate radioFoundry system id {system['id']!r}"
+                )
+            new_id = _unique_id(system["id"], source, used_ids["systems"])
+            system_map[system["id"]] = new_id
+            system["id"] = new_id
+        for system in systems:
+            if "fallback" in system:
+                system["fallback"] = channel_ref(system["fallback"], "a radioFoundry system")
+
+    for entry in document.get("channels", []):
+        block = _record_data("channels", entry, source).get("radioFoundry")
+        if block is None:
+            continue
+        if not isinstance(block, dict):
+            raise ValueError(f"{source.name}: a channel's radioFoundry block must be a mapping")
+        if "fallback" in block:
+            block["fallback"] = channel_ref(block["fallback"], "a channel's radioFoundry fallback")
+        reference = block.get("system")
+        if reference is not None:
+            if reference not in system_map:
+                raise ValueError(
+                    f"{source.name}: a channel references unknown radioFoundry system "
+                    f"{reference!r}"
+                )
+            block["system"] = system_map[reference]
+
+
+def _merge_radiofoundry(target: dict[str, Any], source_block: dict[str, Any], source: Path) -> None:
+    """Combine top-level radioFoundry blocks: systems appended, mode settings per mode."""
+    for key, value in source_block.items():
+        if key == "systems" and isinstance(value, list):
+            target.setdefault("systems", []).extend(copy.deepcopy(value))
+        elif key == "modeSettings" and isinstance(value, dict):
+            settings = target.setdefault("modeSettings", {})
+            for mode, values in value.items():
+                if mode in settings and settings[mode] != values:
+                    raise ValueError(
+                        f"conflicting radioFoundry {mode} mode settings in {source.name}"
+                    )
+                settings.setdefault(mode, copy.deepcopy(values))
+        elif key not in target:
+            target[key] = copy.deepcopy(value)
+        elif target[key] != value:
+            raise ValueError(f"conflicting radioFoundry {key!r} in {source.name}")
 
 
 def _merge_settings(target: dict[str, Any], source: dict[str, Any]) -> None:
@@ -308,7 +391,7 @@ def merge_files(input_files: list[Path]) -> dict[str, Any]:
 
 def _merge_files(input_files: list[Path], source_description: str) -> dict[str, Any]:
     merged: dict[str, Any] = {}
-    used_ids = {section: set() for section in ID_SECTIONS}
+    used_ids = {section: set() for section in (*ID_SECTIONS, "systems")}
     known_names: dict[str, dict[str, tuple[dict[str, Any], Path]]] = {
         "contacts": {},
         "groupLists": {},
@@ -332,6 +415,8 @@ def _merge_files(input_files: list[Path], source_description: str) -> dict[str, 
                 if not isinstance(value, dict):
                     raise ValueError(f"{source.name}: settings must be a mapping")
                 _merge_settings(merged.setdefault(section, {}), value)
+            elif section == "radioFoundry" and value is not None:
+                _merge_radiofoundry(merged.setdefault(section, {}), value, source)
             elif section not in merged:
                 merged[section] = copy.deepcopy(value)
             elif isinstance(merged[section], list) and isinstance(value, list):

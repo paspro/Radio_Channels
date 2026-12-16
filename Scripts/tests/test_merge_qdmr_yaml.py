@@ -73,6 +73,67 @@ class MergeDirectoryTests(unittest.TestCase):
                 self.assertEqual(channel["groupList"], "group")
                 self.assertEqual(zone["A"], [channel["id"]])
 
+    def test_radiofoundry_blocks_follow_renamed_ids(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ("a.yaml", "b.yaml"):
+                (root / name).write_text(
+                    "radioFoundry:\n"
+                    "  systems:\n"
+                    "    - {id: sys1, type: T3, name: Trunk, fallback: plain}\n"
+                    "  modeSettings:\n"
+                    "    YSF: {callsign: Q0TEST}\n"
+                    "channels:\n"
+                    "  - analog: {id: plain, name: FM}\n"
+                    "  - digital:\n"
+                    "      id: ysf\n"
+                    "      rxOnly: true\n"
+                    "      radioFoundry: {mode: YSF, transmit: true, fallback: plain,"
+                    " system: sys1, settings: {txDgid: 0, rxDgid: 0, txVw: false}}\n"
+                    "zones:\n"
+                    "  - {id: z, name: Z, A: [plain, ysf], B: []}\n",
+                    encoding="utf-8",
+                )
+
+            merged = merge_directory(root, root / "combined_qdmr.yaml")
+
+            channels = [next(iter(entry.values())) for entry in merged["channels"]]
+            self.assertEqual([c["id"] for c in channels], ["plain", "ysf", "plain_b", "ysf_b"])
+            self.assertEqual(channels[1]["radioFoundry"]["fallback"], "plain")
+            self.assertEqual(channels[3]["radioFoundry"]["fallback"], "plain_b")
+            self.assertEqual(channels[3]["radioFoundry"]["system"], "sys1_b")
+            self.assertEqual(channels[3]["radioFoundry"]["settings"],
+                             {"txDgid": 0, "rxDgid": 0, "txVw": False})
+            systems = merged["radioFoundry"]["systems"]
+            self.assertEqual([(s["id"], s["fallback"]) for s in systems],
+                             [("sys1", "plain"), ("sys1_b", "plain_b")])
+            self.assertEqual(merged["radioFoundry"]["modeSettings"], {"YSF": {"callsign": "Q0TEST"}})
+
+    def test_conflicting_radiofoundry_mode_settings_are_rejected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name, call in (("a.yaml", "Q0ONE"), ("b.yaml", "Q0TWO")):
+                (root / name).write_text(
+                    f"radioFoundry: {{modeSettings: {{YSF: {{callsign: {call}}}}}}}\n"
+                    f"channels:\n  - analog: {{id: {name[0]}}}\n",
+                    encoding="utf-8",
+                )
+
+            with self.assertRaisesRegex(ValueError, "conflicting radioFoundry YSF"):
+                merge_directory(root, root / "combined_qdmr.yaml")
+
+    def test_unknown_radiofoundry_fallback_is_rejected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "a.yaml").write_text(
+                "channels:\n"
+                "  - digital: {id: ysf, radioFoundry: {mode: YSF, fallback: missing}}\n",
+                encoding="utf-8",
+            )
+
+            with self.assertRaisesRegex(ValueError, "unknown channel id 'missing'"):
+                merge_directory(root, root / "combined_qdmr.yaml")
+
     def test_vox_keeps_off_and_booleans(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

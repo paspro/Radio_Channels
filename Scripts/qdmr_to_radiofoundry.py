@@ -13,8 +13,11 @@ codeplug. Load it with the RadioFoundry Codeplug Editor or write it to the
 radio with RadioFoundry's tools.
 
 Converted: channels, DMR and DTMF contacts, RX group lists, zones, the
-default radio ID and name, boot text and call hang times. Not converted:
-scan lists, APRS/positioning, roaming, encryption and the radioFoundry block.
+default radio ID and name, boot text and call hang times. From the
+radioFoundry block: YSF channels (mode, transmit, DG-IDs, VW, fallback and
+own frequencies), the YSF callsign and Accept Invalid CRC, written to the
+codeplug settings area. Not converted: scan lists, APRS/positioning, roaming,
+encryption, and the radioFoundry block's systems and other channel modes.
 Channels whose frequency lies in the air band or broadcast FM band are made
 receive-only. Anything shortened, cut or dropped is reported on stderr.
 """
@@ -48,6 +51,7 @@ import argparse
 import math
 import re
 import sys
+import zlib
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -90,6 +94,26 @@ LIST_COUNTS = FL + 0x8D620
 LISTS = FL + 0x8D6A0
 LIST_SIZE = 80
 
+# The codeplug settings area (RadioFoundry docs/spec/codeplug-settings.md): keyed values in one
+# 4 KB EEPROM sector, here holding the channel modes (docs/spec/channel-modes.md)
+KV_ADDR = EE + 0x0E000
+KV_SIZE = 0x1000
+KV_HDR = 16
+KV_MAGIC = b"RFKV"
+KV_VERSION = 1
+MODE_KEY_TAG = 0x0400
+MODE_KEY_SETTING = 0x0A00
+TAG_TX, TAG_BASE_OWN, TAG_FALLBACK = 0x01, 0x02, 0x04
+NO_SYSTEM = 0xFF
+# YSF (docs/spec/ysf-codeplug.md): channel kind 103; params TX DG-ID, RX DG-ID, flags (bit 0 VW)
+YSF_KIND = 103
+YSF_DGID_MAX = 99
+YSF_VW = 0x01
+YSF_CALL_LEN = 10
+YSF_CALL_RE = re.compile(r"^[0-9A-Z/-]{0,10}$")
+# The modes the radioFoundry block may name, by short name and kind id; only YSF is converted
+MODE_KINDS = {"T3": 1, "P25": 2, "P25T": 3, "NXDN": 4, "AES": 5, "YSF": YSF_KIND}
+
 POWER = {"Min": 1, "Low": 3, "Mid": 6, "High": 9, "Max": 10}
 ALIAS = ["None", "APRS", "Text", "Both"]
 CALL_TYPES = ["group", "private", "all"]
@@ -116,7 +140,11 @@ NOTE_TEXT = {
     "roaming": "roaming is not converted",
     "encryption": "encryption keys are not converted",
     "positioning": "positioning/APRS systems are not converted",
-    "radiofoundry_block": "the radioFoundry block is not converted",
+    "mode_systems": "radioFoundry systems are not converted",
+    "mode_unknown": "channel modes other than YSF are not converted",
+    "mode_settings": "radio-wide settings of modes other than YSF are not converted",
+    "mode_system_ref": "unknown radioFoundry system references ignored",
+    "bad_callsign": "an invalid YSF callsign ignored",
     "listen_band": "air band/broadcast FM channels made receive-only",
 }
 
@@ -427,6 +455,15 @@ class Channel:
     alias_ts1: int = 0
     alias_ts2: int = 0
     location: tuple[float, float] | None = None
+    accept_bad_crc: bool = False
+    # channel mode (radioFoundry block): kind 0 is a plain channel
+    kind: int = 0
+    tag_tx: bool = False
+    base_own: bool = False
+    fallback: "Channel | None" = None
+    tx_dgid: int = 0
+    rx_dgid: int = 0
+    tx_vw: bool = False
     number: int | None = None
 
 
@@ -444,6 +481,7 @@ class General:
     boot_line2: str = ""
     group_hang: int | None = None
     private_hang: int | None = None
+    ysf_callsign: str = ""
 
 
 @dataclass
@@ -546,6 +584,7 @@ def import_qdmr(doc: Any) -> Codeplug:
         return isinstance(v, (int, float)) and v > 0
 
     channel_by_id: dict[str, Channel] = {}
+    blocks: list[tuple[Channel, dict | None]] = []
     for x in section("channels"):
         e = _element(x)
         if not e:
@@ -610,6 +649,8 @@ def import_qdmr(doc: Any) -> Codeplug:
             c.rx_only = True
         cp.channels.append(c)
         channel_by_id[_text(v.get("id"))] = c
+        block = v.get("radioFoundry")
+        blocks.append((c, block if isinstance(block, dict) else None))
 
     # A zone with A and B lists becomes two zones, "<name> A" and "<name> B"
     for z in section("zones"):
@@ -641,8 +682,6 @@ def import_qdmr(doc: Any) -> Codeplug:
         notes["encryption"] += 1
     if section("positioning"):
         notes["positioning"] += len(section("positioning"))
-    if doc.get("radioFoundry"):
-        notes["radiofoundry_block"] += 1
 
     tables = (("channels", cp.channels), ("contacts", cp.contacts), ("rxLists", cp.rx_lists),
               ("dtmfContacts", cp.dtmf_contacts), ("zones", cp.zones))
@@ -652,6 +691,7 @@ def import_qdmr(doc: Any) -> Codeplug:
         if key != "zones":
             for i, row in enumerate(rows):
                 row.number = i + 1 if i < LIMITS[key] else None
+    import_modes(cp, doc.get("radioFoundry"), blocks, channel_by_id)
 
     g = cp.general
     if default_id:
@@ -668,6 +708,76 @@ def import_qdmr(doc: Any) -> Codeplug:
         if ms is not None:
             setattr(g, attr, min(_round(ms / 500), 255))
     return cp
+
+
+def _mode_int(v: Any, default: int) -> int:
+    """A mode setting read as a number (RadioFoundry fieldsIn): the default when unreadable."""
+    v = _untag(v)
+    if v is None or isinstance(v, bool) or v == "":
+        return default
+    try:
+        n = float(v)
+    except (TypeError, ValueError):
+        return default
+    return int(n) if math.isfinite(n) and n == int(n) else default
+
+
+def _dgid(v: Any) -> int:
+    n = _mode_int(v, 0)
+    return n if 0 <= n <= YSF_DGID_MAX else 0
+
+
+def import_modes(cp: Codeplug, top: Any, blocks: list[tuple[Channel, dict | None]],
+                 channel_by_id: dict[str, Channel]) -> None:
+    """The radioFoundry block (RadioFoundry qdmrmodes.js importModes): channel modes and the
+    modes' radio-wide settings, after every channel has its number. Only YSF is converted."""
+    notes = cp.notes
+    for c, b in blocks:
+        if b and b.get("acceptInvalidCrc") is True:
+            c.accept_bad_crc = c.dmr
+    if not isinstance(top, dict) and not any(b for _, b in blocks):
+        return
+
+    if isinstance(top, dict):
+        systems = top.get("systems")
+        if isinstance(systems, list) and systems:
+            notes["mode_systems"] += len(systems)
+        mode_settings = top.get("modeSettings")
+        for kind, values in (mode_settings.items() if isinstance(mode_settings, dict) else ()):
+            if _text(kind) != "YSF":
+                notes["mode_settings"] += 1
+                continue
+            call = _untag(values.get("callsign")) if isinstance(values, dict) else None
+            call = "" if call is None else str(call).strip().upper()
+            if YSF_CALL_RE.match(call):
+                cp.general.ysf_callsign = call
+            else:
+                notes["bad_callsign"] += 1
+
+    for c, b in blocks:
+        if not b or b.get("mode") is None:
+            continue
+        mode = _untag(b.get("mode"))
+        kind = MODE_KINDS.get(_text(mode), mode if mode in MODE_KINDS.values() else None)
+        if kind != YSF_KIND:
+            notes["mode_unknown"] += 1
+            continue
+        if b.get("system") is not None:
+            notes["mode_system_ref"] += 1
+        tx = b.get("transmit")
+        settings = b.get("settings") if isinstance(b.get("settings"), dict) else {}
+        c.kind = YSF_KIND
+        c.tag_tx = True if tx is None else _untag(tx) is True
+        c.base_own = b.get("ownFrequencies") is True
+        fallback = b.get("fallback")
+        c.fallback = None if fallback is None else channel_by_id.get(_text(fallback))
+        c.tx_dgid = _dgid(settings.get("txDgid"))
+        c.rx_dgid = _dgid(settings.get("rxDgid"))
+        c.tx_vw = _untag(settings.get("txVw")) is True
+        # The record is the safe stand-in (channel-modes.md 2.3): DMR, receive only, unless the
+        # channel's own frequencies stand on their own
+        if not c.base_own:
+            c.dmr, c.rx_only = True, True
 
 
 # --- Encoding onto a blank image ---
@@ -721,10 +831,64 @@ def encode_channel(c: Channel) -> bytearray:
     else:
         r[0x27:0x2A] = b"\x00\x16\x00"
     r[0x30] = (c.alias_ts1 & 3) | ((c.alias_ts2 & 3) << 2)
+    r[0x2A] = 0x20 if c.accept_bad_crc else 0
     if c.location and (abs(c.location[0]) > 0.00005 or abs(c.location[1]) > 0.00005):
         r[0x1D], r[0x1C], r[0x1A] = coord_bytes(c.location[0])
         r[0x24], r[0x1F], r[0x1E] = coord_bytes(c.location[1])
     return r
+
+
+def name_check(name: str) -> int:
+    """FNV-1a 32 over the name as a channel record stores it (16 octets; 0x00 from the first
+    0x00 or 0xFF on), the halves XORed (channel-modes.md 2.2)."""
+    r = bytearray(16)
+    put_name(r, 0, 16, name)
+    h, end = 0x811C9DC5, False
+    for x in r:
+        end = end or x in (0x00, 0xFF)
+        h = ((h ^ (0 if end else x)) * 0x01000193) & 0xFFFFFFFF
+    return (h ^ (h >> 16)) & 0xFFFF
+
+
+def encode_tag(c: Channel) -> bytes:
+    """A YSF channel's tag (channel-modes.md 2.1): kind, system, name check, flags, the
+    fallback's number and check when there is one, then the kind's params."""
+    fb = c.fallback.number if c.fallback is not None and c.fallback.number else 0
+    flags = (TAG_TX if c.tag_tx else 0) | (TAG_BASE_OWN if c.base_own else 0) | (TAG_FALLBACK if fb else 0)
+    v = bytearray([c.kind, NO_SYSTEM, 0, 0, flags])
+    put16(v, 2, name_check(c.name))
+    if fb:
+        v += bytes(4)
+        put16(v, 5, fb)
+        put16(v, 7, name_check(c.fallback.name))
+    v += bytes([c.tx_dgid, c.rx_dgid, YSF_VW if c.tx_vw else 0])
+    return bytes(v)
+
+
+def encode_area(entries: list[tuple[int, bytes]]) -> bytes:
+    """The settings area's sector: header, the entries, 0xFF to the end (codeplug-settings.md)."""
+    data = b"".join(key.to_bytes(2, "little") + len(v).to_bytes(2, "little") + v for key, v in entries)
+    if KV_HDR + len(data) > KV_SIZE:
+        raise ValueError("the channel modes do not fit the codeplug settings area")
+    s = bytearray(b"\xff" * KV_SIZE)
+    s[0:4] = KV_MAGIC
+    s[4] = KV_VERSION
+    s[5] = KV_HDR
+    s[6:8] = len(data).to_bytes(2, "little")
+    s[8:12] = zlib.crc32(data).to_bytes(4, "little")
+    s[12:KV_HDR] = bytes(KV_HDR - 12)
+    s[KV_HDR:KV_HDR + len(data)] = data
+    return bytes(s)
+
+
+def mode_entries(cp: Codeplug) -> list[tuple[int, bytes]]:
+    """The settings area's entries: a tag for each YSF channel at its number, in channel order,
+    then the YSF callsign record when one is set."""
+    out = [(MODE_KEY_TAG + c.number - 1, encode_tag(c)) for c in cp.channels if c.kind and c.number]
+    call = cp.general.ysf_callsign
+    if call:
+        out.append((MODE_KEY_SETTING + YSF_KIND, call.encode("ascii").ljust(YSF_CALL_LEN, b"\0")))
+    return out
 
 
 def encode(cp: Codeplug) -> bytearray:
@@ -796,6 +960,10 @@ def encode(cp: Codeplug) -> bytearray:
         put_name(b, BOOT_TEXT, 16, g.boot_line1)
     if g.boot_line2:
         put_name(b, BOOT_TEXT + 16, 16, g.boot_line2)
+    # the modes after the records they name (channel-modes.md 2.4); no area when there are none
+    entries = mode_entries(cp)
+    if entries:
+        b[KV_ADDR:KV_ADDR + KV_SIZE] = encode_area(entries)
     return b
 
 

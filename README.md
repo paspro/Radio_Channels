@@ -108,6 +108,44 @@ and sending it to the radio, save the radio's current contents. Each file
 holds only one zone, and sending can replace the zones, channels and other
 data already on the radio.
 
+## RadioFoundry channels
+
+`RadioFoundry-Channels/` holds the DM-32UV qDMR codeplug of 16 December 2026,
+split into one qDMR file per zone. The 22 files are numbered in the
+codeplug's zone order, from `01 - pmr446.yaml` to `22 - hotspots.yaml`, and
+each file is named after its zone.
+
+Each file holds one zone, that zone's channels, and the DMR contacts and
+receive group lists those channels use. Channels are copied as qdmr wrote
+them, so the files use qdmr's own syntax: frequencies with units
+(`446.00625 MHz`), `!default` values, `vox: off`, and the `openGD77`,
+`extended` and `radioFoundry` channel settings. Contact and channel IDs come
+from the codeplug and are unique across the files. The channel APRS
+references, the APRS positioning systems, the radio ID and the radio settings
+(boot text and default ID) are not included.
+
+The zones differ from the lists in `qDMR-Channels/` in a few ways:
+
+- The VHF and UHF simplex channels share one zone each for FM
+  (`10 - fm-simplex.yaml`) and DMR (`11 - dmr-simplex.yaml`).
+- `21 - str-ysf-repts.yaml` holds the six Stuttgart YSF repeaters. qdmr has
+  no YSF channel type, so they are receive-only DMR channels whose
+  `radioFoundry` block sets YSF mode, transmit, and the DG-ID and VW
+  settings.
+- `22 - hotspots.yaml` holds one YSF hotspot channel, set up the same way.
+
+To combine the files into one codeplug and convert it to a RadioFoundry image:
+
+```sh
+python Scripts/merge_qdmr_yaml.py RadioFoundry-Channels
+python Scripts/qdmr_to_radiofoundry.py RadioFoundry-Channels/combined_qdmr.yaml
+```
+
+The merger keeps the `!default` values, `vox: off` and the channels'
+`radioFoundry` blocks. The converter turns each YSF channel into its YSF
+mode, with transmit and DG-ID settings. The merged files hold no radio ID,
+so set the DMR ID on the radio before transmitting.
+
 ## Merge the channel files
 
 The merger requires Python 3 and PyYAML:
@@ -140,7 +178,10 @@ In directory mode, the utility sorts input files by name; selected-file mode
 uses the order provided. Both modes combine channel and zone entries, rename
 colliding IDs and update their references. Identical DMR contacts and group
 lists are deduplicated; conflicting same-name definitions or settings are
-reported as errors. The output file is excluded from subsequent directory
+reported as errors. RadioFoundry's `radioFoundry` blocks are kept: a
+channel's fallback channel and system follow renamed IDs, the top-level
+blocks' systems are combined with unique IDs, and their mode settings (such
+as the YSF callsign) must agree. The output file is excluded from subsequent directory
 scans, so rerunning the command does not merge the previous output back in.
 
 ## Merge the AnyTone CSV files
@@ -231,6 +272,18 @@ The script converts channels, DMR and DTMF contacts, receive group lists and
 zones. It also converts the default radio ID and name, the boot text and the
 call hang times. A zone with A and B lists becomes two zones. Scan lists, APRS
 positioning and roaming are not part of this codeplug and are dropped.
+
+From RadioFoundry's `radioFoundry` blocks, the script converts YSF channels
+and Accept Invalid CRC. A channel's block sets YSF mode, whether it transmits
+(`transmit`, default true), its TX and RX DG-IDs (0-99), DN or VW voice
+(`txVw`), a fallback channel and `ownFrequencies`. Without `ownFrequencies`,
+the channel record is a receive-only DMR stand-in, as RadioFoundry stores it.
+The top-level block's YSF callsign (`modeSettings: {YSF: {callsign: ...}}`)
+is converted too. These go to the codeplug settings area (0xE000), which
+stays erased when a file has none. The block's systems and other channel
+modes (T3, P25, NXDN, AES) are not converted and are reported. The YSF
+encoding follows RadioFoundry's published codeplug source; it has not been
+compared byte for byte with RadioFoundry's own converter.
 Channels in the air band (108-137 MHz) or broadcast FM band (65-108 MHz) are
 made receive-only. Names are cut to 16 characters, and zones to 80 channels;
 the radio holds up to 1024 channels, 68 zones, 1024 contacts and 76 group
