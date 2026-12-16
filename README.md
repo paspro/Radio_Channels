@@ -1,7 +1,8 @@
 # Radio Channels
 
 This repository contains radio channel definitions in various formats as well as
-various merging and conversion Python utilities.
+various merging and conversion Python utilities. These are applicable to Europe 
+with the local repeaters being around Stuttgart, Germany.
 
 ## Channel files
 
