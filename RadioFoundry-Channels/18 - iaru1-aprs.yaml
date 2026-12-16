@@ -1,0 +1,57 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone IARU1-APRS from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+channels:
+  - fm:
+      id: ch575
+      name: IARU1-APRS-VHF
+      rxFrequency: 144.8 MHz
+      txFrequency: 144.8 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch576
+      name: IARU1-APRS-UHF
+      rxFrequency: 432.5 MHz
+      txFrequency: 432.5 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+zones:
+  - id: zone18
+    name: IARU1-APRS
+    A: [ch575, ch576]
+    B: []
+...

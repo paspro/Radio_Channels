@@ -1,0 +1,187 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone STR-YSF-REPTS from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+channels:
+  - dmr:
+      id: ch622
+      name: YSF-DB0MTZ
+      rxFrequency: 439.1625 MHz
+      txFrequency: 431.5625 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      extended:
+        talkaround: false
+      power: Max
+      radioFoundry:
+        {
+          mode: YSF,
+          transmit: true,
+          settings: { txDgid: 0, rxDgid: 0, txVw: false },
+        }
+  - dmr:
+      id: ch623
+      name: YSF-DB0GK
+      rxFrequency: 438.7375 MHz
+      txFrequency: 431.1375 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      extended:
+        talkaround: false
+      power: Max
+      radioFoundry:
+        {
+          mode: YSF,
+          transmit: true,
+          settings: { txDgid: 0, rxDgid: 0, txVw: false },
+        }
+  - dmr:
+      id: ch624
+      name: YSF-DB0TEK
+      rxFrequency: 438.2875 MHz
+      txFrequency: 430.6875 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      extended:
+        talkaround: false
+      power: Max
+      radioFoundry:
+        {
+          mode: YSF,
+          transmit: true,
+          settings: { txDgid: 0, rxDgid: 0, txVw: false },
+        }
+  - dmr:
+      id: ch625
+      name: YSF-DB0BAC-V
+      rxFrequency: 145.6875 MHz
+      txFrequency: 145.0875 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      extended:
+        talkaround: false
+      power: Max
+      radioFoundry:
+        {
+          mode: YSF,
+          transmit: true,
+          settings: { txDgid: 0, rxDgid: 0, txVw: false },
+        }
+  - dmr:
+      id: ch626
+      name: YSF-DB0BAC-U
+      rxFrequency: 439.975 MHz
+      txFrequency: 430.575 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      extended:
+        talkaround: false
+      power: Max
+      radioFoundry:
+        {
+          mode: YSF,
+          transmit: true,
+          settings: { txDgid: 0, rxDgid: 0, txVw: false },
+        }
+  - dmr:
+      id: ch627
+      name: YSF-DB0ROB
+      rxFrequency: 438.4125 MHz
+      txFrequency: 430.8125 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      extended:
+        talkaround: false
+      power: Max
+      radioFoundry:
+        {
+          mode: YSF,
+          transmit: true,
+          settings: { txDgid: 0, rxDgid: 0, txVw: false },
+        }
+zones:
+  - id: zone21
+    name: STR-YSF-REPTS
+    A: [ch622, ch623, ch624, ch625, ch626, ch627]
+    B: []
+...

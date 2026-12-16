@@ -1,0 +1,429 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone FM-VHF-REPTS from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+channels:
+  - fm:
+      id: ch323
+      name: FM-RV46
+      rxFrequency: 145.575 MHz
+      txFrequency: 144.975 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch324
+      name: FM-RV47
+      rxFrequency: 145.5875 MHz
+      txFrequency: 144.9875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch325
+      name: FM-RV48
+      rxFrequency: 145.6 MHz
+      txFrequency: 145 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch326
+      name: FM-RV49
+      rxFrequency: 145.6125 MHz
+      txFrequency: 145.0125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch327
+      name: FM-RV50
+      rxFrequency: 145.625 MHz
+      txFrequency: 145.025 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch328
+      name: FM-RV51
+      rxFrequency: 145.6375 MHz
+      txFrequency: 145.0375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch329
+      name: FM-RV52
+      rxFrequency: 145.65 MHz
+      txFrequency: 145.05 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch330
+      name: FM-RV53
+      rxFrequency: 145.6625 MHz
+      txFrequency: 145.0625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch331
+      name: FM-RV54
+      rxFrequency: 145.675 MHz
+      txFrequency: 145.075 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch332
+      name: FM-RV55
+      rxFrequency: 145.6875 MHz
+      txFrequency: 145.0875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch333
+      name: FM-RV56
+      rxFrequency: 145.7 MHz
+      txFrequency: 145.1 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch334
+      name: FM-RV57
+      rxFrequency: 145.7125 MHz
+      txFrequency: 145.1125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch335
+      name: FM-RV58
+      rxFrequency: 145.725 MHz
+      txFrequency: 145.125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch336
+      name: FM-RV59
+      rxFrequency: 145.7375 MHz
+      txFrequency: 145.1375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch337
+      name: FM-RV60
+      rxFrequency: 145.75 MHz
+      txFrequency: 145.15 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch338
+      name: FM-RV61
+      rxFrequency: 145.7625 MHz
+      txFrequency: 145.1625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch339
+      name: FM-RV62
+      rxFrequency: 145.775 MHz
+      txFrequency: 145.175 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch340
+      name: FM-RV63
+      rxFrequency: 145.7875 MHz
+      txFrequency: 145.1875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+zones:
+  - id: zone12
+    name: FM-VHF-REPTS
+    A:
+      [
+        ch323,
+        ch324,
+        ch325,
+        ch326,
+        ch327,
+        ch328,
+        ch329,
+        ch330,
+        ch331,
+        ch332,
+        ch333,
+        ch334,
+        ch335,
+        ch336,
+        ch337,
+        ch338,
+        ch339,
+        ch340,
+      ]
+    B: []
+...

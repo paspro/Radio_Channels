@@ -1,0 +1,42 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone HOTSPOTS from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+channels:
+  - dmr:
+      id: ch628
+      name: HOTSPOT-YSF
+      rxFrequency: 439.45 MHz
+      txFrequency: 431.85 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      extended:
+        talkaround: false
+      power: Mid
+      radioFoundry:
+        {
+          mode: YSF,
+          transmit: true,
+          settings: { txDgid: 0, rxDgid: 0, txVw: false },
+        }
+zones:
+  - id: zone22
+    name: HOTSPOTS
+    A: [ch628]
+    B: []
+...

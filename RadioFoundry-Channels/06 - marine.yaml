@@ -1,0 +1,1625 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone MARINE from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+channels:
+  - fm:
+      id: ch126
+      name: MARINE-01
+      rxFrequency: 160.65 MHz
+      txFrequency: 156.05 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch127
+      name: MARINE-02
+      rxFrequency: 160.7 MHz
+      txFrequency: 156.1 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch128
+      name: MARINE-03
+      rxFrequency: 160.75 MHz
+      txFrequency: 156.15 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch129
+      name: MARINE-04
+      rxFrequency: 160.8 MHz
+      txFrequency: 156.2 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch130
+      name: MARINE-05
+      rxFrequency: 160.85 MHz
+      txFrequency: 156.25 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch131
+      name: MARINE-06
+      rxFrequency: 156.3 MHz
+      txFrequency: 156.3 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch132
+      name: MARINE-07
+      rxFrequency: 160.95 MHz
+      txFrequency: 156.35 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch133
+      name: MARINE-08
+      rxFrequency: 156.4 MHz
+      txFrequency: 156.4 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch134
+      name: MARINE-09
+      rxFrequency: 156.45 MHz
+      txFrequency: 156.45 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch135
+      name: MARINE-10
+      rxFrequency: 156.5 MHz
+      txFrequency: 156.5 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch136
+      name: MARINE-11
+      rxFrequency: 156.55 MHz
+      txFrequency: 156.55 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch137
+      name: MARINE-12
+      rxFrequency: 156.6 MHz
+      txFrequency: 156.6 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch138
+      name: MARINE-13
+      rxFrequency: 156.65 MHz
+      txFrequency: 156.65 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch139
+      name: MARINE-14
+      rxFrequency: 156.7 MHz
+      txFrequency: 156.7 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch140
+      name: MARINE-15
+      rxFrequency: 156.75 MHz
+      txFrequency: 156.75 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch141
+      name: MARINE-16
+      rxFrequency: 156.8 MHz
+      txFrequency: 156.8 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch142
+      name: MARINE-17
+      rxFrequency: 156.85 MHz
+      txFrequency: 156.85 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch143
+      name: MARINE-18
+      rxFrequency: 161.5 MHz
+      txFrequency: 156.9 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch144
+      name: MARINE-19
+      rxFrequency: 161.55 MHz
+      txFrequency: 156.95 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch145
+      name: MARINE-20
+      rxFrequency: 161.6 MHz
+      txFrequency: 157 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch146
+      name: MARINE-21
+      rxFrequency: 161.65 MHz
+      txFrequency: 157.05 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch147
+      name: MARINE-22
+      rxFrequency: 161.7 MHz
+      txFrequency: 157.1 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch148
+      name: MARINE-23
+      rxFrequency: 161.75 MHz
+      txFrequency: 157.15 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch149
+      name: MARINE-24
+      rxFrequency: 161.8 MHz
+      txFrequency: 157.2 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch150
+      name: MARINE-25
+      rxFrequency: 161.85 MHz
+      txFrequency: 157.25 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch151
+      name: MARINE-26
+      rxFrequency: 161.9 MHz
+      txFrequency: 157.3 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch152
+      name: MARINE-27-OLD
+      rxFrequency: 161.95 MHz
+      txFrequency: 157.35 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch153
+      name: MARINE-28-OLD
+      rxFrequency: 162 MHz
+      txFrequency: 157.4 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch154
+      name: MARINE-60
+      rxFrequency: 160.625 MHz
+      txFrequency: 156.025 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch155
+      name: MARINE-61
+      rxFrequency: 160.675 MHz
+      txFrequency: 156.075 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch156
+      name: MARINE-62
+      rxFrequency: 160.725 MHz
+      txFrequency: 156.125 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch157
+      name: MARINE-63
+      rxFrequency: 160.775 MHz
+      txFrequency: 156.175 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch158
+      name: MARINE-64
+      rxFrequency: 160.825 MHz
+      txFrequency: 156.225 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch159
+      name: MARINE-65
+      rxFrequency: 160.875 MHz
+      txFrequency: 156.275 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch160
+      name: MARINE-66
+      rxFrequency: 160.925 MHz
+      txFrequency: 156.325 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch161
+      name: MARINE-67
+      rxFrequency: 156.375 MHz
+      txFrequency: 156.375 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch162
+      name: MARINE-68
+      rxFrequency: 156.425 MHz
+      txFrequency: 156.425 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch163
+      name: MARINE-69
+      rxFrequency: 156.475 MHz
+      txFrequency: 156.475 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch164
+      name: MARINE-70-DSC
+      rxFrequency: 156.525 MHz
+      txFrequency: 156.525 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch165
+      name: MARINE-71
+      rxFrequency: 156.575 MHz
+      txFrequency: 156.575 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch166
+      name: MARINE-72
+      rxFrequency: 156.625 MHz
+      txFrequency: 156.625 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch167
+      name: MARINE-73
+      rxFrequency: 156.675 MHz
+      txFrequency: 156.675 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch168
+      name: MARINE-74
+      rxFrequency: 156.725 MHz
+      txFrequency: 156.725 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch169
+      name: MARINE-75
+      rxFrequency: 156.775 MHz
+      txFrequency: 156.775 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch170
+      name: MARINE-76
+      rxFrequency: 156.825 MHz
+      txFrequency: 156.825 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch171
+      name: MARINE-77
+      rxFrequency: 156.875 MHz
+      txFrequency: 156.875 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch172
+      name: MARINE-78
+      rxFrequency: 161.525 MHz
+      txFrequency: 156.925 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch173
+      name: MARINE-79
+      rxFrequency: 161.575 MHz
+      txFrequency: 156.975 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch174
+      name: MARINE-80
+      rxFrequency: 161.625 MHz
+      txFrequency: 157.025 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch175
+      name: MARINE-81
+      rxFrequency: 161.675 MHz
+      txFrequency: 157.075 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch176
+      name: MARINE-82
+      rxFrequency: 161.725 MHz
+      txFrequency: 157.125 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch177
+      name: MARINE-83
+      rxFrequency: 161.775 MHz
+      txFrequency: 157.175 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch178
+      name: MARINE-84
+      rxFrequency: 161.825 MHz
+      txFrequency: 157.225 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch179
+      name: MARINE-85
+      rxFrequency: 161.875 MHz
+      txFrequency: 157.275 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch180
+      name: MARINE-86
+      rxFrequency: 161.925 MHz
+      txFrequency: 157.325 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch181
+      name: MARINE-87
+      rxFrequency: 157.375 MHz
+      txFrequency: 157.375 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch182
+      name: MARINE-88
+      rxFrequency: 157.425 MHz
+      txFrequency: 157.425 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch183
+      name: MARINE-1027
+      rxFrequency: 157.35 MHz
+      txFrequency: 157.35 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch184
+      name: MARINE-1028
+      rxFrequency: 157.4 MHz
+      txFrequency: 157.4 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch185
+      name: MARINE-00-UK
+      rxFrequency: 156 MHz
+      txFrequency: 156 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch186
+      name: MARINE-31-BE
+      rxFrequency: 157.75 MHz
+      txFrequency: 157.75 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch187
+      name: MARINE-31-NL
+      rxFrequency: 162.15 MHz
+      txFrequency: 157.55 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch188
+      name: MARINE-37-NL
+      rxFrequency: 157.85 MHz
+      txFrequency: 157.85 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch189
+      name: MARINE-M1-UK
+      rxFrequency: 157.85 MHz
+      txFrequency: 157.85 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch190
+      name: MARINE-M2-UK
+      rxFrequency: 161.425 MHz
+      txFrequency: 161.425 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch191
+      name: MARINE-L1
+      rxFrequency: 155.5 MHz
+      txFrequency: 155.5 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch192
+      name: MARINE-L2
+      rxFrequency: 155.525 MHz
+      txFrequency: 155.525 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch193
+      name: MARINE-F1
+      rxFrequency: 155.625 MHz
+      txFrequency: 155.625 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch194
+      name: MARINE-F2
+      rxFrequency: 155.775 MHz
+      txFrequency: 155.775 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+  - fm:
+      id: ch195
+      name: MARINE-F3
+      rxFrequency: 155.825 MHz
+      txFrequency: 155.825 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Low
+zones:
+  - id: zone6
+    name: MARINE
+    A:
+      [
+        ch126,
+        ch127,
+        ch128,
+        ch129,
+        ch130,
+        ch131,
+        ch132,
+        ch133,
+        ch134,
+        ch135,
+        ch136,
+        ch137,
+        ch138,
+        ch139,
+        ch140,
+        ch141,
+        ch142,
+        ch143,
+        ch144,
+        ch145,
+        ch146,
+        ch147,
+        ch148,
+        ch149,
+        ch150,
+        ch151,
+        ch152,
+        ch153,
+        ch154,
+        ch155,
+        ch156,
+        ch157,
+        ch158,
+        ch159,
+        ch160,
+        ch161,
+        ch162,
+        ch163,
+        ch164,
+        ch165,
+        ch166,
+        ch167,
+        ch168,
+        ch169,
+        ch170,
+        ch171,
+        ch172,
+        ch173,
+        ch174,
+        ch175,
+        ch176,
+        ch177,
+        ch178,
+        ch179,
+        ch180,
+        ch181,
+        ch182,
+        ch183,
+        ch184,
+        ch185,
+        ch186,
+        ch187,
+        ch188,
+        ch189,
+        ch190,
+        ch191,
+        ch192,
+        ch193,
+        ch194,
+        ch195,
+      ]
+    B: []
+...

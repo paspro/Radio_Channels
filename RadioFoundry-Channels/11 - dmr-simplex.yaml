@@ -1,0 +1,1197 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone DMR-SIMPLEX from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+contacts:
+  - dmr:
+      {
+        id: cont1,
+        name: DMR-Simplex,
+        ring: false,
+        type: GroupCall,
+        number: 99,
+        openGD77: { timeSlotOverride: None },
+      }
+groupLists:
+  - { id: grp1, name: DMR-SIMPLEX, contacts: [cont1] }
+channels:
+  - dmr:
+      id: ch263
+      name: DMR-V16
+      rxFrequency: 145.2 MHz
+      txFrequency: 145.2 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch264
+      name: DMR-V17
+      rxFrequency: 145.2125 MHz
+      txFrequency: 145.2125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch265
+      name: DMR-V18
+      rxFrequency: 145.225 MHz
+      txFrequency: 145.225 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch266
+      name: DMR-V19
+      rxFrequency: 145.2375 MHz
+      txFrequency: 145.2375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch267
+      name: DMR-V20
+      rxFrequency: 145.25 MHz
+      txFrequency: 145.25 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch268
+      name: DMR-V21
+      rxFrequency: 145.2625 MHz
+      txFrequency: 145.2625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch269
+      name: DMR-V22
+      rxFrequency: 145.275 MHz
+      txFrequency: 145.275 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch270
+      name: DMR-V23
+      rxFrequency: 145.2875 MHz
+      txFrequency: 145.2875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch271
+      name: DMR-V24
+      rxFrequency: 145.3 MHz
+      txFrequency: 145.3 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch272
+      name: DMR-V25
+      rxFrequency: 145.3125 MHz
+      txFrequency: 145.3125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch273
+      name: DMR-V26
+      rxFrequency: 145.325 MHz
+      txFrequency: 145.325 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch274
+      name: DMR-V27
+      rxFrequency: 145.3375 MHz
+      txFrequency: 145.3375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch275
+      name: DMR-V28
+      rxFrequency: 145.35 MHz
+      txFrequency: 145.35 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch276
+      name: DMR-V29
+      rxFrequency: 145.3625 MHz
+      txFrequency: 145.3625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch277
+      name: DMR-V30
+      rxFrequency: 145.375 MHz
+      txFrequency: 145.375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch278
+      name: DMR-V31
+      rxFrequency: 145.3875 MHz
+      txFrequency: 145.3875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch279
+      name: DMR-V32
+      rxFrequency: 145.4 MHz
+      txFrequency: 145.4 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch280
+      name: DMR-V33
+      rxFrequency: 145.4125 MHz
+      txFrequency: 145.4125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch281
+      name: DMR-V34
+      rxFrequency: 145.425 MHz
+      txFrequency: 145.425 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch282
+      name: DMR-V35
+      rxFrequency: 145.4375 MHz
+      txFrequency: 145.4375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch283
+      name: DMR-V36
+      rxFrequency: 145.45 MHz
+      txFrequency: 145.45 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch284
+      name: DMR-V37
+      rxFrequency: 145.4625 MHz
+      txFrequency: 145.4625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch285
+      name: DMR-V38
+      rxFrequency: 145.475 MHz
+      txFrequency: 145.475 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch286
+      name: DMR-V39
+      rxFrequency: 145.4875 MHz
+      txFrequency: 145.4875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch287
+      name: DMR-V40
+      rxFrequency: 145.5 MHz
+      txFrequency: 145.5 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch288
+      name: DMR-V41
+      rxFrequency: 145.5125 MHz
+      txFrequency: 145.5125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch289
+      name: DMR-V42
+      rxFrequency: 145.525 MHz
+      txFrequency: 145.525 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch290
+      name: DMR-V43
+      rxFrequency: 145.5375 MHz
+      txFrequency: 145.5375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch291
+      name: DMR-V44
+      rxFrequency: 145.55 MHz
+      txFrequency: 145.55 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch292
+      name: DMR-V45
+      rxFrequency: 145.5625 MHz
+      txFrequency: 145.5625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch308
+      name: DMR-U272
+      rxFrequency: 433.4 MHz
+      txFrequency: 433.4 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch309
+      name: DMR-U273
+      rxFrequency: 433.4125 MHz
+      txFrequency: 433.4125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch310
+      name: DMR-U274
+      rxFrequency: 433.425 MHz
+      txFrequency: 433.425 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch311
+      name: DMR-U275
+      rxFrequency: 433.4375 MHz
+      txFrequency: 433.4375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch312
+      name: DMR-U276
+      rxFrequency: 433.45 MHz
+      txFrequency: 433.45 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch313
+      name: DMR-U277
+      rxFrequency: 433.4625 MHz
+      txFrequency: 433.4625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch314
+      name: DMR-U278
+      rxFrequency: 433.475 MHz
+      txFrequency: 433.475 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch315
+      name: DMR-U279
+      rxFrequency: 433.4875 MHz
+      txFrequency: 433.4875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch316
+      name: DMR-U280
+      rxFrequency: 433.5 MHz
+      txFrequency: 433.5 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch317
+      name: DMR-U281
+      rxFrequency: 433.5125 MHz
+      txFrequency: 433.5125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch318
+      name: DMR-U282
+      rxFrequency: 433.525 MHz
+      txFrequency: 433.525 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch319
+      name: DMR-U283
+      rxFrequency: 433.5375 MHz
+      txFrequency: 433.5375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch320
+      name: DMR-U284
+      rxFrequency: 433.55 MHz
+      txFrequency: 433.55 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch321
+      name: DMR-U285
+      rxFrequency: 433.5625 MHz
+      txFrequency: 433.5625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch322
+      name: DMR-U286
+      rxFrequency: 433.575 MHz
+      txFrequency: 433.575 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Max
+zones:
+  - id: zone11
+    name: DMR-SIMPLEX
+    A:
+      [
+        ch263,
+        ch264,
+        ch265,
+        ch266,
+        ch267,
+        ch268,
+        ch269,
+        ch270,
+        ch271,
+        ch272,
+        ch273,
+        ch274,
+        ch275,
+        ch276,
+        ch277,
+        ch278,
+        ch279,
+        ch280,
+        ch281,
+        ch282,
+        ch283,
+        ch284,
+        ch285,
+        ch286,
+        ch287,
+        ch288,
+        ch289,
+        ch290,
+        ch291,
+        ch292,
+        ch308,
+        ch309,
+        ch310,
+        ch311,
+        ch312,
+        ch313,
+        ch314,
+        ch315,
+        ch316,
+        ch317,
+        ch318,
+        ch319,
+        ch320,
+        ch321,
+        ch322,
+      ]
+    B: []
+...

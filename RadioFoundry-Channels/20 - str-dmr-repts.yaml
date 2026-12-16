@@ -1,0 +1,588 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone STR-DMR-REPTS from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+contacts:
+  - dmr:
+      {
+        id: cont2,
+        name: Germany,
+        ring: false,
+        type: GroupCall,
+        number: 262,
+        openGD77: { timeSlotOverride: None },
+      }
+  - dmr:
+      {
+        id: cont3,
+        name: Stuttgart,
+        ring: false,
+        type: GroupCall,
+        number: 26270,
+        openGD77: { timeSlotOverride: None },
+      }
+  - dmr:
+      {
+        id: cont4,
+        name: Local,
+        ring: false,
+        type: GroupCall,
+        number: 1,
+        openGD77: { timeSlotOverride: None },
+      }
+  - dmr:
+      {
+        id: cont6,
+        name: " Regional",
+        ring: false,
+        type: GroupCall,
+        number: 8,
+        openGD77: { timeSlotOverride: None },
+      }
+  - dmr:
+      {
+        id: cont8,
+        name: Worldwide,
+        ring: false,
+        type: GroupCall,
+        number: 91,
+        openGD77: { timeSlotOverride: None },
+      }
+  - dmr:
+      {
+        id: cont9,
+        name: Europe,
+        ring: false,
+        type: GroupCall,
+        number: 92,
+        openGD77: { timeSlotOverride: None },
+      }
+  - dmr:
+      {
+        id: cont28,
+        name: Multimode DL,
+        ring: false,
+        type: GroupCall,
+        number: 263,
+        openGD77: { timeSlotOverride: None },
+      }
+  - dmr:
+      {
+        id: cont45,
+        name: Baden-Wurtt/erg,
+        ring: false,
+        type: GroupCall,
+        number: 2627,
+        openGD77: { timeSlotOverride: None },
+      }
+groupLists:
+  - {
+      id: grp2,
+      name: Stuttgart DMR,
+      contacts: [cont4, cont6, cont8, cont9, cont2, cont45, cont3, cont28],
+    }
+channels:
+  - dmr:
+      id: ch603
+      name: DMR-DB0ST
+      rxFrequency: 439.1875 MHz
+      txFrequency: 431.5875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch604
+      name: DMR-DB0LBG
+      rxFrequency: 438.3375 MHz
+      txFrequency: 430.7375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch605
+      name: DMR-DB0TST-VHF
+      rxFrequency: 144.875 MHz
+      txFrequency: 144.875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch606
+      name: DMR-DB0TST-UHF
+      rxFrequency: 438.5 MHz
+      txFrequency: 430.9 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch607
+      name: DMR-DB0BP
+      rxFrequency: 438.925 MHz
+      txFrequency: 431.325 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch608
+      name: DMR-DB0RBB
+      rxFrequency: 439.9125 MHz
+      txFrequency: 430.5125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch609
+      name: DMR-DB0HZG
+      rxFrequency: 438.5875 MHz
+      txFrequency: 430.9875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch610
+      name: DMR-DB0NZZ
+      rxFrequency: 438.4 MHz
+      txFrequency: 430.8 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch611
+      name: DMR-DB0GK
+      rxFrequency: 438.3625 MHz
+      txFrequency: 430.7625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch612
+      name: DMR-DB0ARH
+      rxFrequency: 439.85 MHz
+      txFrequency: 430.45 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch613
+      name: DMR-DB0SDO
+      rxFrequency: 439.95 MHz
+      txFrequency: 430.55 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch614
+      name: DMR-DO0SG
+      rxFrequency: 430.3875 MHz
+      txFrequency: 430.3875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch615
+      name: DMR-DB0FMS
+      rxFrequency: 439.3375 MHz
+      txFrequency: 431.7375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch616
+      name: DMR-DB0HER
+      rxFrequency: 438.325 MHz
+      txFrequency: 430.725 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch617
+      name: DMR-DB0SAQ
+      rxFrequency: 438.3 MHz
+      txFrequency: 430.7 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch618
+      name: DMR-DB0HM
+      rxFrequency: 439.95 MHz
+      txFrequency: 430.55 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch619
+      name: DMR-DB0UHF
+      rxFrequency: 438.6 MHz
+      txFrequency: 431 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch620
+      name: DMR-DB0WTL
+      rxFrequency: 439.2125 MHz
+      txFrequency: 431.6125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+  - dmr:
+      id: ch621
+      name: DMR-DB0ROB
+      rxFrequency: 438.225 MHz
+      txFrequency: 430.625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      groupList: grp2
+      contact: cont3
+      extended:
+        talkaround: false
+      power: Max
+zones:
+  - id: zone20
+    name: STR-DMR-REPTS
+    A:
+      [
+        ch603,
+        ch604,
+        ch605,
+        ch606,
+        ch607,
+        ch608,
+        ch609,
+        ch610,
+        ch611,
+        ch612,
+        ch613,
+        ch614,
+        ch615,
+        ch616,
+        ch617,
+        ch618,
+        ch619,
+        ch620,
+        ch621,
+      ]
+    B: []
+...

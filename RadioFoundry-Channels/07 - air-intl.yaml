@@ -1,0 +1,79 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone AIR-INTL from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+channels:
+  - fm:
+      id: ch196
+      name: AIR-GUARD
+      rxFrequency: 121.5 MHz
+      txFrequency: 121.5 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch197
+      name: AIR-SAR
+      rxFrequency: 123.1 MHz
+      txFrequency: 123.1 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch198
+      name: AIR-AIR2AIR
+      rxFrequency: 123.45 MHz
+      txFrequency: 123.45 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+zones:
+  - id: zone7
+    name: AIR-INTL
+    A: [ch196, ch197, ch198]
+    B: []
+...

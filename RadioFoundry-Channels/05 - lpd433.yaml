@@ -1,0 +1,1602 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone LPD433 from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+channels:
+  - fm:
+      id: ch57
+      name: LPD433-01
+      rxFrequency: 433.075 MHz
+      txFrequency: 433.075 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch58
+      name: LPD433-02
+      rxFrequency: 433.1 MHz
+      txFrequency: 433.1 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch59
+      name: LPD433-03
+      rxFrequency: 433.125 MHz
+      txFrequency: 433.125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch60
+      name: LPD433-04
+      rxFrequency: 433.15 MHz
+      txFrequency: 433.15 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch61
+      name: LPD433-05
+      rxFrequency: 433.175 MHz
+      txFrequency: 433.175 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch62
+      name: LPD433-06
+      rxFrequency: 433.2 MHz
+      txFrequency: 433.2 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch63
+      name: LPD433-07
+      rxFrequency: 433.225 MHz
+      txFrequency: 433.225 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch64
+      name: LPD433-08
+      rxFrequency: 433.25 MHz
+      txFrequency: 433.25 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch65
+      name: LPD433-09
+      rxFrequency: 433.275 MHz
+      txFrequency: 433.275 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch66
+      name: LPD433-10
+      rxFrequency: 433.3 MHz
+      txFrequency: 433.3 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch67
+      name: LPD433-11
+      rxFrequency: 433.325 MHz
+      txFrequency: 433.325 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch68
+      name: LPD433-12
+      rxFrequency: 433.35 MHz
+      txFrequency: 433.35 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch69
+      name: LPD433-13
+      rxFrequency: 433.375 MHz
+      txFrequency: 433.375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch70
+      name: LPD433-14
+      rxFrequency: 433.4 MHz
+      txFrequency: 433.4 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch71
+      name: LPD433-15
+      rxFrequency: 433.425 MHz
+      txFrequency: 433.425 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch72
+      name: LPD433-16
+      rxFrequency: 433.45 MHz
+      txFrequency: 433.45 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch73
+      name: LPD433-17
+      rxFrequency: 433.475 MHz
+      txFrequency: 433.475 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch74
+      name: LPD433-18
+      rxFrequency: 433.5 MHz
+      txFrequency: 433.5 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch75
+      name: LPD433-19
+      rxFrequency: 433.525 MHz
+      txFrequency: 433.525 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch76
+      name: LPD433-20
+      rxFrequency: 433.55 MHz
+      txFrequency: 433.55 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch77
+      name: LPD433-21
+      rxFrequency: 433.575 MHz
+      txFrequency: 433.575 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch78
+      name: LPD433-22
+      rxFrequency: 433.6 MHz
+      txFrequency: 433.6 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch79
+      name: LPD433-23
+      rxFrequency: 433.625 MHz
+      txFrequency: 433.625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch80
+      name: LPD433-24
+      rxFrequency: 433.65 MHz
+      txFrequency: 433.65 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch81
+      name: LPD433-25
+      rxFrequency: 433.675 MHz
+      txFrequency: 433.675 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch82
+      name: LPD433-26
+      rxFrequency: 433.7 MHz
+      txFrequency: 433.7 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch83
+      name: LPD433-27
+      rxFrequency: 433.725 MHz
+      txFrequency: 433.725 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch84
+      name: LPD433-28
+      rxFrequency: 433.75 MHz
+      txFrequency: 433.75 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch85
+      name: LPD433-29
+      rxFrequency: 433.775 MHz
+      txFrequency: 433.775 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch86
+      name: LPD433-30
+      rxFrequency: 433.8 MHz
+      txFrequency: 433.8 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch87
+      name: LPD433-31
+      rxFrequency: 433.825 MHz
+      txFrequency: 433.825 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch88
+      name: LPD433-32
+      rxFrequency: 433.85 MHz
+      txFrequency: 433.85 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch89
+      name: LPD433-33
+      rxFrequency: 433.875 MHz
+      txFrequency: 433.875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch90
+      name: LPD433-34
+      rxFrequency: 433.9 MHz
+      txFrequency: 433.9 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch91
+      name: LPD433-35
+      rxFrequency: 433.925 MHz
+      txFrequency: 433.925 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch92
+      name: LPD433-36
+      rxFrequency: 433.95 MHz
+      txFrequency: 433.95 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch93
+      name: LPD433-37
+      rxFrequency: 433.975 MHz
+      txFrequency: 433.975 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch94
+      name: LPD433-38
+      rxFrequency: 434 MHz
+      txFrequency: 434 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch95
+      name: LPD433-39
+      rxFrequency: 434.025 MHz
+      txFrequency: 434.025 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch96
+      name: LPD433-40
+      rxFrequency: 434.05 MHz
+      txFrequency: 434.05 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch97
+      name: LPD433-41
+      rxFrequency: 434.075 MHz
+      txFrequency: 434.075 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch98
+      name: LPD433-42
+      rxFrequency: 434.1 MHz
+      txFrequency: 434.1 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch99
+      name: LPD433-43
+      rxFrequency: 434.125 MHz
+      txFrequency: 434.125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch100
+      name: LPD433-44
+      rxFrequency: 434.15 MHz
+      txFrequency: 434.15 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch101
+      name: LPD433-45
+      rxFrequency: 434.175 MHz
+      txFrequency: 434.175 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch102
+      name: LPD433-46
+      rxFrequency: 434.2 MHz
+      txFrequency: 434.2 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch103
+      name: LPD433-47
+      rxFrequency: 434.225 MHz
+      txFrequency: 434.225 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch104
+      name: LPD433-48
+      rxFrequency: 434.25 MHz
+      txFrequency: 434.25 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch105
+      name: LPD433-49
+      rxFrequency: 434.275 MHz
+      txFrequency: 434.275 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch106
+      name: LPD433-50
+      rxFrequency: 434.3 MHz
+      txFrequency: 434.3 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch107
+      name: LPD433-51
+      rxFrequency: 434.325 MHz
+      txFrequency: 434.325 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch108
+      name: LPD433-52
+      rxFrequency: 434.35 MHz
+      txFrequency: 434.35 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch109
+      name: LPD433-53
+      rxFrequency: 434.375 MHz
+      txFrequency: 434.375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch110
+      name: LPD433-54
+      rxFrequency: 434.4 MHz
+      txFrequency: 434.4 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch111
+      name: LPD433-55
+      rxFrequency: 434.425 MHz
+      txFrequency: 434.425 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch112
+      name: LPD433-56
+      rxFrequency: 434.45 MHz
+      txFrequency: 434.45 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch113
+      name: LPD433-57
+      rxFrequency: 434.475 MHz
+      txFrequency: 434.475 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch114
+      name: LPD433-58
+      rxFrequency: 434.5 MHz
+      txFrequency: 434.5 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch115
+      name: LPD433-59
+      rxFrequency: 434.525 MHz
+      txFrequency: 434.525 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch116
+      name: LPD433-60
+      rxFrequency: 434.55 MHz
+      txFrequency: 434.55 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch117
+      name: LPD433-61
+      rxFrequency: 434.575 MHz
+      txFrequency: 434.575 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch118
+      name: LPD433-62
+      rxFrequency: 434.6 MHz
+      txFrequency: 434.6 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch119
+      name: LPD433-63
+      rxFrequency: 434.625 MHz
+      txFrequency: 434.625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch120
+      name: LPD433-64
+      rxFrequency: 434.65 MHz
+      txFrequency: 434.65 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch121
+      name: LPD433-65
+      rxFrequency: 434.675 MHz
+      txFrequency: 434.675 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch122
+      name: LPD433-66
+      rxFrequency: 434.7 MHz
+      txFrequency: 434.7 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch123
+      name: LPD433-67
+      rxFrequency: 434.725 MHz
+      txFrequency: 434.725 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch124
+      name: LPD433-68
+      rxFrequency: 434.75 MHz
+      txFrequency: 434.75 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch125
+      name: LPD433-69
+      rxFrequency: 434.775 MHz
+      txFrequency: 434.775 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+zones:
+  - id: zone5
+    name: LPD433
+    A:
+      [
+        ch57,
+        ch58,
+        ch59,
+        ch60,
+        ch61,
+        ch62,
+        ch63,
+        ch64,
+        ch65,
+        ch66,
+        ch67,
+        ch68,
+        ch69,
+        ch70,
+        ch71,
+        ch72,
+        ch73,
+        ch74,
+        ch75,
+        ch76,
+        ch77,
+        ch78,
+        ch79,
+        ch80,
+        ch81,
+        ch82,
+        ch83,
+        ch84,
+        ch85,
+        ch86,
+        ch87,
+        ch88,
+        ch89,
+        ch90,
+        ch91,
+        ch92,
+        ch93,
+        ch94,
+        ch95,
+        ch96,
+        ch97,
+        ch98,
+        ch99,
+        ch100,
+        ch101,
+        ch102,
+        ch103,
+        ch104,
+        ch105,
+        ch106,
+        ch107,
+        ch108,
+        ch109,
+        ch110,
+        ch111,
+        ch112,
+        ch113,
+        ch114,
+        ch115,
+        ch116,
+        ch117,
+        ch118,
+        ch119,
+        ch120,
+        ch121,
+        ch122,
+        ch123,
+        ch124,
+        ch125,
+      ]
+    B: []
+...

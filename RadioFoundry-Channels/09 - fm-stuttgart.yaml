@@ -1,0 +1,429 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone FM-STUTTGART from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+channels:
+  - fm:
+      id: ch215
+      name: DLF-KULTUR
+      rxFrequency: 87.9 MHz
+      txFrequency: 87.9 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch216
+      name: HORADS
+      rxFrequency: 88.6 MHz
+      txFrequency: 88.6 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch217
+      name: BIGFM
+      rxFrequency: 89.5 MHz
+      txFrequency: 89.5 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch218
+      name: SWR4
+      rxFrequency: 90.1 MHz
+      txFrequency: 90.1 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch219
+      name: DASDING
+      rxFrequency: 90.8 MHz
+      txFrequency: 90.8 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch220
+      name: SWR-AKTUELL
+      rxFrequency: 91.5 MHz
+      txFrequency: 91.5 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch221
+      name: SWR3
+      rxFrequency: 92.2 MHz
+      txFrequency: 92.2 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch222
+      name: SWR1-947
+      rxFrequency: 94.7 MHz
+      txFrequency: 94.7 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch223
+      name: METROPOL
+      rxFrequency: 95.4 MHz
+      txFrequency: 95.4 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch224
+      name: DLF-960
+      rxFrequency: 96 MHz
+      txFrequency: 96 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch225
+      name: FREIES
+      rxFrequency: 99.2 MHz
+      txFrequency: 99.2 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch226
+      name: SWR1-996
+      rxFrequency: 99.6 MHz
+      txFrequency: 99.6 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch227
+      name: ENERGY
+      rxFrequency: 100.7 MHz
+      txFrequency: 100.7 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch228
+      name: ANTENNE1
+      rxFrequency: 101.3 MHz
+      txFrequency: 101.3 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch229
+      name: AFN-EAGLE
+      rxFrequency: 102.3 MHz
+      txFrequency: 102.3 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch230
+      name: SWR-KULTUR
+      rxFrequency: 105.7 MHz
+      txFrequency: 105.7 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch231
+      name: DLF-1063
+      rxFrequency: 106.3 MHz
+      txFrequency: 106.3 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+  - fm:
+      id: ch232
+      name: NEUE-1077
+      rxFrequency: 107.7 MHz
+      txFrequency: 107.7 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Min
+zones:
+  - id: zone9
+    name: FM-STUTTGART
+    A:
+      [
+        ch215,
+        ch216,
+        ch217,
+        ch218,
+        ch219,
+        ch220,
+        ch221,
+        ch222,
+        ch223,
+        ch224,
+        ch225,
+        ch226,
+        ch227,
+        ch228,
+        ch229,
+        ch230,
+        ch231,
+        ch232,
+      ]
+    B: []
+...

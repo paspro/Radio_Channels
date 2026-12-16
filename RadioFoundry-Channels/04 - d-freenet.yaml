@@ -1,0 +1,495 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone D-FREENET from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+contacts:
+  - dmr:
+      {
+        id: cont1,
+        name: DMR-Simplex,
+        ring: false,
+        type: GroupCall,
+        number: 99,
+        openGD77: { timeSlotOverride: None },
+      }
+groupLists:
+  - { id: grp1, name: DMR-SIMPLEX, contacts: [cont1] }
+channels:
+  - dmr:
+      id: ch39
+      name: D-FNET-01
+      rxFrequency: 149.02188 MHz
+      txFrequency: 149.02188 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch40
+      name: D-FNET-02
+      rxFrequency: 149.025 MHz
+      txFrequency: 149.025 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch41
+      name: D-FNET-03
+      rxFrequency: 149.02812 MHz
+      txFrequency: 149.02812 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch42
+      name: D-FNET-04
+      rxFrequency: 149.03438 MHz
+      txFrequency: 149.03438 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch43
+      name: D-FNET-05
+      rxFrequency: 149.0375 MHz
+      txFrequency: 149.0375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch44
+      name: D-FNET-06
+      rxFrequency: 149.04063 MHz
+      txFrequency: 149.04063 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch45
+      name: D-FNET-07
+      rxFrequency: 149.04688 MHz
+      txFrequency: 149.04688 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch46
+      name: D-FNET-08
+      rxFrequency: 149.05 MHz
+      txFrequency: 149.05 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch47
+      name: D-FNET-09
+      rxFrequency: 149.05313 MHz
+      txFrequency: 149.05313 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch48
+      name: D-FNET-10
+      rxFrequency: 149.08438 MHz
+      txFrequency: 149.08438 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch49
+      name: D-FNET-11
+      rxFrequency: 149.0875 MHz
+      txFrequency: 149.0875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch50
+      name: D-FNET-12
+      rxFrequency: 149.09062 MHz
+      txFrequency: 149.09062 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch51
+      name: D-FNET-13
+      rxFrequency: 149.09688 MHz
+      txFrequency: 149.09688 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch52
+      name: D-FNET-14
+      rxFrequency: 149.1 MHz
+      txFrequency: 149.1 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch53
+      name: D-FNET-15
+      rxFrequency: 149.10313 MHz
+      txFrequency: 149.10313 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch54
+      name: D-FNET-16
+      rxFrequency: 149.10938 MHz
+      txFrequency: 149.10938 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch55
+      name: D-FNET-17
+      rxFrequency: 149.1125 MHz
+      txFrequency: 149.1125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch56
+      name: D-FNET-18
+      rxFrequency: 149.11563 MHz
+      txFrequency: 149.11563 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+zones:
+  - id: zone4
+    name: D-FREENET
+    A:
+      [
+        ch39,
+        ch40,
+        ch41,
+        ch42,
+        ch43,
+        ch44,
+        ch45,
+        ch46,
+        ch47,
+        ch48,
+        ch49,
+        ch50,
+        ch51,
+        ch52,
+        ch53,
+        ch54,
+        ch55,
+        ch56,
+      ]
+    B: []
+...

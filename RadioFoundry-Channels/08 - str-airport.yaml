@@ -1,0 +1,383 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone STR-AIRPORT from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+channels:
+  - fm:
+      id: ch199
+      name: EDDS-TWR1
+      rxFrequency: 118.8 MHz
+      txFrequency: 118.8 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch200
+      name: EDDS-TWR2
+      rxFrequency: 119.05 MHz
+      txFrequency: 119.05 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch201
+      name: EDDS-TWR-ALT
+      rxFrequency: 119.06667 MHz
+      txFrequency: 119.06667 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch202
+      name: EDDS-GROUND
+      rxFrequency: 118.6 MHz
+      txFrequency: 118.6 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch203
+      name: EDDS-DELIVERY
+      rxFrequency: 121.91667 MHz
+      txFrequency: 121.91667 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch204
+      name: EDDS-ATIS
+      rxFrequency: 126.125 MHz
+      txFrequency: 126.125 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch205
+      name: EDDS-APP1
+      rxFrequency: 119.2 MHz
+      txFrequency: 119.2 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch206
+      name: EDDS-APP2
+      rxFrequency: 125.05 MHz
+      txFrequency: 125.05 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch207
+      name: EDDS-DIRECTOR
+      rxFrequency: 119.85 MHz
+      txFrequency: 119.85 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch208
+      name: EDDS-APRON
+      rxFrequency: 121.7 MHz
+      txFrequency: 121.7 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch209
+      name: EDDS-DEICE1
+      rxFrequency: 121.625 MHz
+      txFrequency: 121.625 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch210
+      name: EDDS-DEICE2
+      rxFrequency: 121.95 MHz
+      txFrequency: 121.95 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch211
+      name: EDDS-DEICE3
+      rxFrequency: 121.65833 MHz
+      txFrequency: 121.65833 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch212
+      name: EDDS-DEICE4
+      rxFrequency: 121.85 MHz
+      txFrequency: 121.85 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch213
+      name: EDDS-INFO
+      rxFrequency: 128.95 MHz
+      txFrequency: 128.95 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+  - fm:
+      id: ch214
+      name: EDDS-VOLMET
+      rxFrequency: 135.775 MHz
+      txFrequency: 135.775 MHz
+      timeout: !default ""
+      rxOnly: true
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Min
+zones:
+  - id: zone8
+    name: STR-AIRPORT
+    A:
+      [
+        ch199,
+        ch200,
+        ch201,
+        ch202,
+        ch203,
+        ch204,
+        ch205,
+        ch206,
+        ch207,
+        ch208,
+        ch209,
+        ch210,
+        ch211,
+        ch212,
+        ch213,
+        ch214,
+      ]
+    B: []
+...

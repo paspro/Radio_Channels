@@ -1,0 +1,613 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone STR-FM-REPTS from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+channels:
+  - fm:
+      id: ch577
+      name: FM-DB0ST-VHF
+      rxFrequency: 145.75 MHz
+      txFrequency: 145.15 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch578
+      name: FM-DB0ST-UHF
+      rxFrequency: 438.7 MHz
+      txFrequency: 431.1 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch579
+      name: FM-DB0LBG
+      rxFrequency: 438.5625 MHz
+      txFrequency: 430.9625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch580
+      name: FM-DB0LBX
+      rxFrequency: 439.275 MHz
+      txFrequency: 431.675 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch581
+      name: FM-DB0BO
+      rxFrequency: 438.775 MHz
+      txFrequency: 431.175 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: { ctcss: 88.5 Hz }
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch582
+      name: FM-DB0OFI
+      rxFrequency: 439.9375 MHz
+      txFrequency: 430.5375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: { ctcss: 88.5 Hz }
+      txTone: { ctcss: 88.5 Hz }
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch583
+      name: FM-DB0YY
+      rxFrequency: 145.7125 MHz
+      txFrequency: 145.1125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch584
+      name: FM-DB0RBB
+      rxFrequency: 439.3875 MHz
+      txFrequency: 431.7875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch585
+      name: FM-DB0HZG
+      rxFrequency: 438.6375 MHz
+      txFrequency: 431.0375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch586
+      name: FM-DB0RMK
+      rxFrequency: 438.9875 MHz
+      txFrequency: 431.3875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: { ctcss: 127.3 Hz }
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch587
+      name: FM-DO0TEK
+      rxFrequency: 439.25 MHz
+      txFrequency: 431.65 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: { ctcss: 123 Hz }
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch588
+      name: FM-DB0AI
+      rxFrequency: 438.6125 MHz
+      txFrequency: 431.0125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch589
+      name: FM-DB0TUE
+      rxFrequency: 438.8875 MHz
+      txFrequency: 431.2875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch590
+      name: FM-DB0MTZ
+      rxFrequency: 439.1625 MHz
+      txFrequency: 431.5625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: { dcs: 23 }
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch591
+      name: FM-DB0NZZ
+      rxFrequency: 439.1 MHz
+      txFrequency: 431.5 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: { dcs: 23 }
+      txTone: { dcs: 23 }
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch592
+      name: FM-DB0GK-UHF
+      rxFrequency: 439.425 MHz
+      txFrequency: 431.825 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: { ctcss: 131.8 Hz }
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch593
+      name: FM-DB0GK-VHF
+      rxFrequency: 145.7875 MHz
+      txFrequency: 145.1875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: { ctcss: 123 Hz }
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch594
+      name: FM-DB0TEK
+      rxFrequency: 145.65 MHz
+      txFrequency: 145.05 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: { ctcss: 123 Hz }
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch595
+      name: FM-DB0TI
+      rxFrequency: 438.95 MHz
+      txFrequency: 431.35 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch596
+      name: FM-DB0ISA
+      rxFrequency: 439.4125 MHz
+      txFrequency: 431.8125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch597
+      name: FM-DB0HM
+      rxFrequency: 439.375 MHz
+      txFrequency: 431.775 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: ~
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch598
+      name: FM-DB0STB
+      rxFrequency: 438.9 MHz
+      txFrequency: 431.3 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: { ctcss: 67 Hz }
+      txTone: ~
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch599
+      name: FM-DB0UP
+      rxFrequency: 145.575 MHz
+      txFrequency: 144.975 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone: { ctcss: 94.8 Hz }
+      bandwidth: Wide
+      power: Max
+  - fm:
+      id: ch600
+      name: FM-DB0LBY
+      rxFrequency: 438.4375 MHz
+      txFrequency: 430.8375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: { ctcss: 123 Hz }
+      txTone: { ctcss: 123 Hz }
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch601
+      name: FM-DB0WTL
+      rxFrequency: 145.6375 MHz
+      txFrequency: 145.0375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: { ctcss: 71.9 Hz }
+      txTone: { ctcss: 71.9 Hz }
+      bandwidth: Narrow
+      power: Max
+  - fm:
+      id: ch602
+      name: FM-DB0ROB
+      rxFrequency: 145.5875 MHz
+      txFrequency: 144.9875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      squelch: !default ""
+      admit: Always
+      rxTone: { ctcss: 114.8 Hz }
+      txTone: { ctcss: 114.8 Hz }
+      bandwidth: Narrow
+      power: Max
+zones:
+  - id: zone19
+    name: STR-FM-REPTS
+    A:
+      [
+        ch577,
+        ch578,
+        ch579,
+        ch580,
+        ch581,
+        ch582,
+        ch583,
+        ch584,
+        ch585,
+        ch586,
+        ch587,
+        ch588,
+        ch589,
+        ch590,
+        ch591,
+        ch592,
+        ch593,
+        ch594,
+        ch595,
+        ch596,
+        ch597,
+        ch598,
+        ch599,
+        ch600,
+        ch601,
+        ch602,
+      ]
+    B: []
+...

@@ -1,0 +1,443 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Zone DMR446 from the DM-32UV qDMR codeplug of 16 December 2026.
+# Channel APRS references, radio IDs and radio settings are not included.
+---
+version: 0.15.1
+contacts:
+  - dmr:
+      {
+        id: cont1,
+        name: DMR-Simplex,
+        ring: false,
+        type: GroupCall,
+        number: 99,
+        openGD77: { timeSlotOverride: None },
+      }
+groupLists:
+  - { id: grp1, name: DMR-SIMPLEX, contacts: [cont1] }
+channels:
+  - dmr:
+      id: ch17
+      name: DMR446-01
+      rxFrequency: 446.00625 MHz
+      txFrequency: 446.00625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch18
+      name: DMR446-02
+      rxFrequency: 446.01875 MHz
+      txFrequency: 446.01875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch19
+      name: DMR446-03
+      rxFrequency: 446.03125 MHz
+      txFrequency: 446.03125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch20
+      name: DMR446-04
+      rxFrequency: 446.04375 MHz
+      txFrequency: 446.04375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch21
+      name: DMR446-05
+      rxFrequency: 446.05625 MHz
+      txFrequency: 446.05625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch22
+      name: DMR446-06
+      rxFrequency: 446.06875 MHz
+      txFrequency: 446.06875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch23
+      name: DMR446-07
+      rxFrequency: 446.08125 MHz
+      txFrequency: 446.08125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch24
+      name: DMR446-08
+      rxFrequency: 446.09375 MHz
+      txFrequency: 446.09375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch25
+      name: DMR446-09
+      rxFrequency: 446.10625 MHz
+      txFrequency: 446.10625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch26
+      name: DMR446-10
+      rxFrequency: 446.11875 MHz
+      txFrequency: 446.11875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch27
+      name: DMR446-11
+      rxFrequency: 446.13125 MHz
+      txFrequency: 446.13125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch28
+      name: DMR446-12
+      rxFrequency: 446.14375 MHz
+      txFrequency: 446.14375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch29
+      name: DMR446-13
+      rxFrequency: 446.15625 MHz
+      txFrequency: 446.15625 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch30
+      name: DMR446-14
+      rxFrequency: 446.16875 MHz
+      txFrequency: 446.16875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch31
+      name: DMR446-15
+      rxFrequency: 446.18125 MHz
+      txFrequency: 446.18125 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+  - dmr:
+      id: ch32
+      name: DMR446-16
+      rxFrequency: 446.19375 MHz
+      txFrequency: 446.19375 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: off
+      openGD77:
+        scanZoneSkip: false
+        scanAllSkip: false
+        beep: true
+        powerSave: true
+        location: ""
+        talkerAliasTS1: None
+        talkerAliasTS2: None
+      admit: Always
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      groupList: grp1
+      contact: cont1
+      extended:
+        talkaround: false
+      power: Low
+zones:
+  - id: zone2
+    name: DMR446
+    A:
+      [
+        ch17,
+        ch18,
+        ch19,
+        ch20,
+        ch21,
+        ch22,
+        ch23,
+        ch24,
+        ch25,
+        ch26,
+        ch27,
+        ch28,
+        ch29,
+        ch30,
+        ch31,
+        ch32,
+      ]
+    B: []
+...
