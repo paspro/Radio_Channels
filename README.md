@@ -1,10 +1,7 @@
 # Radio Channels
 
-This repository contains QDMR-compatible YAML channel definitions, the same
-channel lists as AnyTone AT-D890UV CPS CSV files and WaveX DM-32 channel
-manager JSON files, and
-Python utilities to merge them and to convert a YAML codeplug to a
-RadioFoundry codeplug image.
+This repository contains radio channel definitions in various formats as well as
+various merging and conversion Python utilities.
 
 ## Channel files
 
